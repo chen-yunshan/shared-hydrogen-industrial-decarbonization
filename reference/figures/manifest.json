@@ -1,0 +1,170 @@
+[
+  {
+    "figure": "figure_1",
+    "preview_file": "Figure1_preview.png",
+    "pdf_file": "Figure1.pdf",
+    "preview_pixels": [
+      2125,
+      1889
+    ],
+    "preview_rgb_sha256": "f3cf3811eb14a6d8ed2b984f92ce22c4c2154c7052c9951062a9992863f1f771",
+    "pdf_rectangle_points": [
+      0.0,
+      0.0,
+      510.2362060546875,
+      453.5433044433594
+    ],
+    "svg_file": "Figure1.svg",
+    "png_file": "Figure1_600dpi.png",
+    "tiff_file": "Figure1_600dpi.tiff",
+    "png_pixels": [
+      4251,
+      3779
+    ],
+    "png_rgb_sha256": "8c03994c487fdbb0b468de46c7280b7f95591ae17802ce68d094a05d4f2e29b6"
+  },
+  {
+    "figure": "figure_2",
+    "preview_file": "Figure2_preview.png",
+    "pdf_file": "Figure2.pdf",
+    "preview_pixels": [
+      2125,
+      1866
+    ],
+    "preview_rgb_sha256": "36b5a56af4a316873b0fc900ba00cf3c3088fefe05554b864d6de4d13ae9c54f",
+    "pdf_rectangle_points": [
+      0.0,
+      0.0,
+      510.2362060546875,
+      447.8740234375
+    ],
+    "svg_file": "Figure2.svg",
+    "png_file": "Figure2_600dpi.png",
+    "tiff_file": "Figure2_600dpi.tiff",
+    "png_pixels": [
+      4251,
+      3732
+    ],
+    "png_rgb_sha256": "b60d6ca257084e0d24cc0bf8fe33d801da468b5a06f0a4c401419b388f7eb6bf"
+  },
+  {
+    "figure": "figure_3",
+    "preview_file": "Figure3_preview.png",
+    "pdf_file": "Figure3.pdf",
+    "preview_pixels": [
+      2125,
+      2007
+    ],
+    "preview_rgb_sha256": "9577103036c7717db20e1b44a7ae2d72fa4425bb10a477a1192ca9a27b93f297",
+    "pdf_rectangle_points": [
+      0.0,
+      0.0,
+      510.2362060546875,
+      481.8897705078125
+    ],
+    "svg_file": "Figure3.svg",
+    "png_file": "Figure3_600dpi.png",
+    "tiff_file": "Figure3_600dpi.tiff",
+    "png_pixels": [
+      4251,
+      4015
+    ],
+    "png_rgb_sha256": "bfa8d6cb5c0dd217d09b1263c4494533f31b1d7d0525e5fadceb8fdfe4d58b18"
+  },
+  {
+    "figure": "figure_4",
+    "preview_file": "Figure4_preview.png",
+    "pdf_file": "Figure4.pdf",
+    "preview_pixels": [
+      2125,
+      2125
+    ],
+    "preview_rgb_sha256": "80e81ca71b69f483b87d601cd8b7c248d3639a1406fc7e377231e5439b5e05a4",
+    "pdf_rectangle_points": [
+      0.0,
+      0.0,
+      510.2362060546875,
+      510.2362060546875
+    ],
+    "svg_file": "Figure4.svg",
+    "png_file": "Figure4_600dpi.png",
+    "tiff_file": "Figure4_600dpi.tiff",
+    "png_pixels": [
+      4251,
+      4251
+    ],
+    "png_rgb_sha256": "568b8103612eb6e2b4b0014500dacfdbae98549eb25b47bb29896a619f152bc6"
+  },
+  {
+    "figure": "figure_5",
+    "preview_file": "Figure5_preview.png",
+    "pdf_file": "Figure5.pdf",
+    "preview_pixels": [
+      2125,
+      1866
+    ],
+    "preview_rgb_sha256": "c9bc1a2987c1ee70e25ea791c45b83e690c7e453c18d20a003e37a48c068bb88",
+    "pdf_rectangle_points": [
+      0.0,
+      0.0,
+      510.2362060546875,
+      447.8740234375
+    ],
+    "svg_file": "Figure5.svg",
+    "png_file": "Figure5_600dpi.png",
+    "tiff_file": "Figure5_600dpi.tiff",
+    "png_pixels": [
+      4251,
+      3732
+    ],
+    "png_rgb_sha256": "a6de5e5bc4e792040e95e756c31cdf3497980a386d200f1eef07f139ccea4ddc"
+  },
+  {
+    "figure": "supplementary_figure_1",
+    "preview_file": "Supplementary_Figure1_preview.png",
+    "pdf_file": "Supplementary_Figure1.pdf",
+    "preview_pixels": [
+      1559,
+      1290
+    ],
+    "preview_rgb_sha256": "f1d6f27e3da27d9168e06de6d6d9493820ed4ce43562ab4a180413647b3d49d4",
+    "pdf_rectangle_points": [
+      0.0,
+      0.0,
+      510.2362060546875,
+      422.3622131347656
+    ],
+    "svg_file": "Supplementary_Figure1.svg",
+    "png_file": "Supplementary_Figure1_600dpi.png",
+    "tiff_file": "Supplementary_Figure1_600dpi.tiff",
+    "png_pixels": [
+      4251,
+      3519
+    ],
+    "png_rgb_sha256": "160499ba0967b252e5bedef19849abff7ada9b78a6523765739b8ed344cc05d1"
+  },
+  {
+    "figure": "supplementary_figure_2",
+    "preview_file": "Supplementary_Figure2_preview.png",
+    "pdf_file": "Supplementary_Figure2.pdf",
+    "preview_pixels": [
+      2125,
+      1807
+    ],
+    "preview_rgb_sha256": "83da77595226b296551b1b249c6ac05a7f250830704ee02fe2229833bbad6c4f",
+    "pdf_rectangle_points": [
+      0.0,
+      0.0,
+      510.2362060546875,
+      433.7007751464844
+    ],
+    "svg_file": "Supplementary_Figure2.svg",
+    "png_file": "Supplementary_Figure2_600dpi.png",
+    "tiff_file": "Supplementary_Figure2_600dpi.tiff",
+    "png_pixels": [
+      4251,
+      3614
+    ],
+    "png_rgb_sha256": "d32ae5f7635d6caf1adfc0682eedccfd0074189177208d4c5d3ddec258500401"
+  }
+]

@@ -1,0 +1,10 @@
+name: shared-hydrogen-industrial-decarbonization
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11.15
+  - pip
+  - ghostscript
+  - font-ttf-liberation
+  - pip:
+      - -r requirements-models.txt

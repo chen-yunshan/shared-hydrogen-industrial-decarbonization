@@ -1,0 +1,59 @@
+{
+  "schema_id": "V6_RAW_REFERENCE_ROUTE_INPUT_1",
+  "entry": "raw_eight_mode_interface_v6.py::DevelopmentRawExecutor(validation_only=True)",
+  "stable_key": "Context.stable_key plus candidate_input_hash; all formula dependencies and exact inputs are bound",
+  "required_common": [
+    "schema",
+    "mode",
+    "supply_id",
+    "demand_id",
+    "production_contract_sha256",
+    "route_identity_sha256",
+    "electricity_usd2024_kwh",
+    "power_contracts",
+    "source_pressure_bar_absolute",
+    "demand_pressure_bar_absolute",
+    "diesel_usd2024_l"
+  ],
+  "land_additional_required": [
+    "direct_distance_km"
+  ],
+  "sea_additional_required": [
+    "export_port_id",
+    "import_port_id",
+    "origin_access",
+    "destination_access",
+    "vessel_id",
+    "origin_access_km",
+    "sea_km",
+    "destination_access_km"
+  ],
+  "price_sites": [
+    "SUPPLY",
+    "EXPORT_PORT",
+    "IMPORT_PORT",
+    "DEMAND"
+  ],
+  "reference_net_flows_kg_y": [
+    10000000,
+    30000000,
+    100000000
+  ],
+  "marine_vessel_selection": "EXPLICIT_SOURCE_CANDIDATE_ENUMERATION_NO_NATIVE_I3_WINNER_PREFILTER",
+  "source_pressure_bar_absolute": 30,
+  "demand_pressure_bar_absolute": 30,
+  "distance_semantics": "Road distance is 1.30 times great-circle distance; pipeline distance is 1.20 times great-circle distance; maritime distance follows MARNET. The candidate builder supplies physical eligibility and distance evidence.",
+  "cost_output": "USD2024/y transportation only, including adopted transport inventory finance; annual production purchase added once by objective_cost",
+  "output_statuses": [
+    "EVALUATED_RAW",
+    "cost_method_unresolved"
+  ],
+  "tolerance": "Reference search tolerance: 2e-7 USD2024/kg; component and mass tolerances are separate.",
+  "missing_sources": "A hash alone does not establish electricity prices or candidate eligibility.",
+  "scope": "Route-level reference-cost evaluation",
+  "required_external_inputs": [
+    "production and electricity contracts",
+    "geographic eligibility and route distances",
+    "explicit carrier and equipment options"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "policy_id": "GH2_INDUSTRIAL_DROP_SWAP_RECEIVER_V6",
+  "classification": "SOURCE_SUPPORTED_PROJECT_SPECIFIC_INDUSTRIAL_HARMONISATION",
+  "source_primary": "https://www.energy.gov/eere/fuelcells/downloads/final-report-hydrogen-delivery-infrastructure-options-analysis section1.6.4.3",
+  "source_industry_presented_at_DOE_workshop": "https://www.energy.gov/sites/default/files/2022-03/Bulk%20Storage%20Workshop_Day2_04.pdf PDFpage18 drop-and-swap; industry evidence, not a DOE-mandated universal rule",
+  "receiver_storage_days": 1,
+  "storage_days_basis": "INHERITED_OLD_INDUSTRIAL_RECEIVER_SERVICE_BOUNDARY_NOT_NEW_AUTONOMY_TARGET",
+  "receiver_storage_asset": "ADDITIONAL_HELD_TUBE_TRAILERS; DO_NOT_ADD_DUPLICATE_FIXED_CYLINDER_BANK",
+  "additional_trailer_count": "ceil(annual_pre_receiver_H2/365/795.5021201)",
+  "trailer_pressure_atm_abs": {
+    "max": 350,
+    "residual": 50
+  },
+  "demand_gate_bar_abs": 30,
+  "minimum_source_pressure_bar_abs": 50.6625,
+  "extra_receiver_boost": "NONE; REGULATE_DOWN_TO30BAR; DO_NOT_ADOPT_WORKSHOP500BAR_OR95PERCENT_PAYLOAD",
+  "receiver_loss_fraction": 0.002,
+  "retained_receiver_auxiliary_kwh_kg": 0.05,
+  "inventory_rule": "Retained trailer heels valued under adopted rV rule. Source stationary buffer cushion uses same recoverable-capital identity, valued after storage compression only. Neither becomes recurrent production loss. Ordinary saleable throughput working capital remains outside all hydrogen cargo chains.",
+  "cost_basis": "Existing873380.9658USD2022 trailer,15year life; additional holding assets1percent storage maintenance and2.1percent policy fees; industrial receiver connection bays/building/land/indirect and labor use same frozen HDSAM terminal basis",
+  "nonoptimised_reference_design": true,
+  "micro_dispatch_or_new_global_sensitivity_required": false
+}

@@ -1,0 +1,285 @@
+[
+  {
+    "number": 1,
+    "title": "The industrial inventory represents current hydrogen inputs.",
+    "headers": [
+      "Sector",
+      "Facilities",
+      "Demand(Mt yr−1)",
+      "Allocation basis"
+    ],
+    "note": "Demand denotes gross hydrogen inputs or hydrogen equivalents in current processes. It is the modelled denominator, rather than an independent census of measured facility consumption. Refining, ammonia and methanol use Climate TRACE records[3]. Direct reduced iron combines Global Energy Monitor and World Steel Association data[6,7]. Sector calibration uses International Energy Agency statistics[2].",
+    "rows": [
+      [
+        "Refining",
+        "673",
+        "44.0",
+        "Regional hydrogen demand allocated by facility activity"
+      ],
+      [
+        "Ammonia",
+        "227",
+        "34.2",
+        "Global sector demand allocated by facility activity"
+      ],
+      [
+        "Methanol",
+        "126",
+        "17.1",
+        "Global sector demand allocated by facility activity"
+      ],
+      [
+        "Direct reduced iron",
+        "122",
+        "5.7",
+        "National or regional output, current hydrogen reduction shares and sector calibration"
+      ],
+      [
+        "Total",
+        "1,148",
+        "101.0",
+        "Four existing industrial sectors"
+      ]
+    ]
+  },
+  {
+    "number": 2,
+    "title": "Production parameters distinguish technology and equipment requirements.",
+    "headers": [
+      "Parameter",
+      "ALK",
+      "PEM",
+      "AEM",
+      "SOEC"
+    ],
+    "note": "Costs are in constant 2024 US dollars. ALK, alkaline electrolysis. PEM, proton exchange membrane electrolysis. AEM, anion exchange membrane electrolysis. SOEC, solid oxide electrolysis. The analysis uses a 7.6% real cost of capital and a 30-year horizon. Water use is 11.9067 l kg−1 and water costs 1 USD m−3. Compressor life is 15 years, with annual fixed maintenance of 4% of compressor capital. The plant-gate condition is 30 bar absolute. ALK and PEM capital costs use International Energy Agency estimates as benchmarks; the values adopted for China are representative assumptions. AEM uses PEM capital and stack-life proxies. SOEC installed capital includes a factor of two applied to the cited uninstalled estimate. Stack lives draw on Department of Energy technology assessments. The PEM replacement and maintenance shares are applied consistently across technologies[8,9,11–14].",
+    "rows": [
+      [
+        "Specific electricity use (kWh kg−1)",
+        "51.6854",
+        "58.4270",
+        "50.5618",
+        "42.6966"
+      ],
+      [
+        "Installed capital outside China (USD kW−1)",
+        "2,000",
+        "2,450",
+        "2,450",
+        "5,000"
+      ],
+      [
+        "Installed capital in China (USD kW−1)",
+        "900",
+        "1,080",
+        "1,080",
+        "5,000"
+      ],
+      [
+        "Annual electrolyser fixed maintenance (% of capital)",
+        "5",
+        "5",
+        "5",
+        "5"
+      ],
+      [
+        "Stack replacement (% of electrolyser capital)",
+        "11",
+        "11",
+        "11",
+        "11"
+      ],
+      [
+        "Stack operating life (h)",
+        "60,000",
+        "40,000",
+        "40,000",
+        "20,000"
+      ],
+      [
+        "Electrolyser outlet pressure (bar absolute)",
+        "1",
+        "30",
+        "30",
+        "1"
+      ],
+      [
+        "Additional plant-gate compression (kWh kg−1)",
+        "1.5367",
+        "0",
+        "0",
+        "1.5367"
+      ],
+      [
+        "Production-stage loss (%)",
+        "0.5",
+        "0",
+        "0",
+        "0.5"
+      ]
+    ]
+  },
+  {
+    "number": 3,
+    "title": "Project-specific records determine annual capacity and equivalent operating hours.",
+    "headers": [
+      "Project and country",
+      "Tech.",
+      "Gross H₂(t yr−1)",
+      "Operating power(MW)",
+      "Equivalent hours(h yr−1)",
+      "Parameter basis"
+    ],
+    "note": "Paired values refer to the ALK and PEM imputation scenarios, respectively. Known technologies remain unchanged. Annual quantities precede production-stage losses. Equivalent hours relate annual hydrogen capacity to operating power and specific electricity use. Equivalent power is inferred where an independent electrical rating is unavailable. Annual gas volumes are converted at 0.089 kg Nm−3. Narisong has 75 MW operating power and an equivalent 5 MW standby unit, giving 80 MW for capital and stack rotation. These records explain the adopted parameters. Nine of the 15 projects have equivalent hours different from 3,750 h yr−1."
+  },
+  {
+    "number": 4,
+    "title": "Eight complete delivery chains share a common hydrogen delivery boundary.",
+    "headers": [
+      "Delivery chain",
+      "Selected design assumptions",
+      "Cost components and sources"
+    ],
+    "note": "All chains deliver pure hydrogen at 30 bar absolute. Native monetary inputs are converted to 2024 US dollars before annualization. Road distance is 1.30 times great-circle distance for reference pricing. Actual-flow accounting uses shortest eligible OpenStreetMap road routes[21]. Sea transport uses shortest navigable MARNET routes and eligible World Port Index ports[22,23]. Each maritime chain compares three access options at each end, giving nine combinations per carrier. Conversion costs are assigned to their physical location and counted once. Referenced models supply component relationships, adapted to this common delivery boundary.",
+    "rows": [
+      [
+        "Gaseous hydrogen by road",
+        "350 bar composite trailers; usable hydrogen 759.746 kg; 50.6625 bar residual pressure; compression and receiving losses 0.5% and 0.2%.",
+        "Source, transit and receiving trailer pools; compressors; vehicle and trailer costs; receiving buffer [18,14]."
+      ],
+      [
+        "Liquid hydrogen by road",
+        "Liquefaction loss 0.5%; vehicle and unloading loss 5%; liquefier life 20 years; annual fixed maintenance 2.5%.",
+        "Liquefaction, storage, loaded and return trips, vaporization and delivery conditioning [14,17]."
+      ],
+      [
+        "Ammonia by road",
+        "Recovered hydrogen 0.1316 kg per kg ammonia; recovery electricity 3.445 kWh per kg hydrogen.",
+        "Synthesis, air separation, trucking, storage, recovery and compression from 20 to 30 bar [16,17]."
+      ],
+      [
+        "Organic carrier by road",
+        "Dibenzyltoluene loop; electric process heat; hydrogen recovery followed by conditioning from 7 to 30 bar.",
+        "Hydrogenation, carrier inventory and replacement, outward and return transport, dehydrogenation and purification [17,18]."
+      ],
+      [
+        "Gaseous hydrogen pipeline",
+        "New dedicated lines; length 1.20 times great-circle distance; hydraulic sizing and integer parallel lines.",
+        "Pipe and land capital, compression, maintenance, inspection and indirect costs [14,24]."
+      ],
+      [
+        "Liquid hydrogen by sea",
+        "Ship capacities 4,200 and 8,700 t; corresponding combined terminal storage 17,300 and 34,000 t.",
+        "Access legs, liquefaction, terminals, voyage losses, shipping and recovery at the destination [19,20]."
+      ],
+      [
+        "Ammonia by sea",
+        "Ship volumes 38,000, 85,000 and 160,000 m³; origin storage equal to 1.1 shiploads.",
+        "Synthesis, air separation, terminals, shipping, recovery and port access [17,16,19,20]."
+      ],
+      [
+        "Organic carrier by sea",
+        "Both published ship configurations are compared; loaded and lean carrier circulation is retained.",
+        "Hydrogenation, terminals, shipping, carrier inventory and return, dehydrogenation, purification and access legs [19,20,17]."
+      ]
+    ]
+  },
+  {
+    "number": 5,
+    "title": "Common thresholds separate the extent of cost opportunities from potential supply adequacy.",
+    "headers": [
+      "Tech.",
+      "Percentile",
+      "Threshold(USD kg−1)",
+      "Candidate facilities",
+      "Demand within threshold(%)",
+      "Potential ≥ demand(facilities)",
+      "Median supply-to-demand ratio"
+    ],
+    "note": "All rows allow cross-border connections and use 30 kt yr−1 reference delivery. Thresholds come from the demand-weighted distribution of technology-open reference costs. Demand coverage uses all 101 Mt yr−1. Candidate facilities have at least one source within the threshold. Medians use this connected subset, with equal facility weights. Potential supply is evaluated for each facility separately. The same source may serve as a candidate for several facilities."
+  },
+  {
+    "number": 6,
+    "title": "Reference transport scale changes the geographical extent of low-cost opportunities.",
+    "headers": [
+      "Tech.",
+      "Boundary",
+      "Scale(kt yr−1)",
+      "Finite costs(facilities)",
+      "Median cost(USD kg−1)",
+      "Within common threshold",
+      "Demand within threshold(%)"
+    ],
+    "note": "C0 permits domestic connections and C1 also permits cross-border connections under the stated physical eligibility rules. Median reference cost gives equal weight to facilities with finite costs. The threshold is fixed at 7.57 USD kg−1. Demand coverage uses all 101 Mt yr−1. Reference delivery rates standardize transport costs and do not enlarge registered supply capacities."
+  },
+  {
+    "number": 7,
+    "title": "Shared sources dominate candidate capacity under both operating-hour assumptions.",
+    "headers": [
+      "Configuration",
+      "Hours",
+      "Candidate facilities",
+      "Demand within threshold(%)",
+      "Median potential(kt yr−1)",
+      "Median supply-to-demand ratio",
+      "Shared / active sources",
+      "Shared capacity(%)"
+    ],
+    "note": "All rows use the original common threshold and 30 kt yr−1 reference delivery. An active source has at least one candidate facility. A shared source has at least two. Shared capacity is the plant-gate capacity of shared sources divided by the capacity of all active sources. Each source enters these totals once. Facility medians use only facilities with at least one candidate. Demand coverage uses all 101 Mt yr−1. Technology scenarios change only unspecified technologies."
+  },
+  {
+    "number": 8,
+    "title": "Joint pipeline cost and distance changes shift reference costs while retaining their broad ranking.",
+    "headers": [
+      "Configuration",
+      "Paired finite costs",
+      "Median cost change(USD kg−1)",
+      "Rank correlation",
+      "Baseline coverage(%)",
+      "Joint-case coverage(%)"
+    ],
+    "note": "The joint case multiplies pipe-body and land capital by 1.5 and increases the pipeline distance factor from 1.20 to 1.40. Associated maintenance and distance-dependent terms are updated consistently. Other delivery-chain assumptions remain unchanged. All rows use 30 kt yr−1. Correlations are descriptive Spearman coefficients across matched facilities, using average ranks for ties. Coverage is demand within the unchanged common threshold divided by 101 Mt yr−1. The set of facilities with finite reference costs is unchanged."
+  },
+  {
+    "number": 9,
+    "title": "Allocated delivery remains concentrated across pipeline assumptions.",
+    "headers": [
+      "Configuration",
+      "Pipeline case",
+      "Supplied facilities",
+      "Net delivery(kt yr−1)",
+      "Mean cost(USD kg−1)",
+      "Net below 10 USD kg−1(%)",
+      "Top-three countries(%)"
+    ],
+    "note": "Allocation is solved separately for every technology, boundary and pipeline case. Baseline uses a distance factor of 1.20. Capital multiplies pipe-body and land capital by 1.5. Distance raises only the pipeline distance factor to 1.40. Joint applies both changes. Mean cost is total annual complete-chain expenditure divided by net delivery. Both concentration shares use total net delivery. China, the United States and Germany rank first, second and third in every row. Supplied facilities receive positive net delivery. Allocation uses project and facility capacities to determine its pricing scales."
+  },
+  {
+    "number": 10,
+    "title": "Uniform operating hours change production levels and reference costs.",
+    "headers": [
+      "Configuration",
+      "Hours",
+      "Finite costs(facilities)",
+      "Median cost(USD kg−1)",
+      "Below 5 USD kg−1(facilities)",
+      "Rank correlation"
+    ],
+    "note": "Reference costs use 30 kt yr−1. Medians and rank correlations use matched facilities with finite costs. Production-side totals are reported in Supplementary Note 3. The original 143-project inventory is retained in both technology scenarios. In the uniform-hours cases, all projects are evaluated at 3,750 h yr−1, with operating equipment, standby equipment and technology-specific electricity use fixed. Cost ranks are compared with the corresponding baseline."
+  },
+  {
+    "number": 11,
+    "title": "Low-cost delivery remains concentrated under uniform operating hours.",
+    "headers": [
+      "Configuration",
+      "Hours",
+      "Supplied facilities",
+      "Net delivery(kt yr−1)",
+      "Mean cost(USD kg−1)",
+      "Facilities below 10(%)",
+      "Net below 10(%)",
+      "Top three(%)"
+    ],
+    "note": "The two below-10 columns use allocated delivery cost in USD kg−1. The facility share uses all supplied facilities as its denominator. The net-delivery share uses total net delivery. Mean cost is net-delivery weighted. Top three denotes China, the United States and Germany, in that order, using total net delivery as the denominator. Each technology–boundary combination is solved independently under the corresponding project capacities and production costs."
+  }
+]

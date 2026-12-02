@@ -1,0 +1,28 @@
+{
+  "release_id": "EIGHT_MODE_RAW_GH2_VTT_NH3_ASU_V1_20260920",
+  "component_id": "NH3_AIR_SEPARATION_UNIT",
+  "source": "Hampp costs_2030.csv, DEA103; investment confirmed in corrected2025 S3",
+  "source_parameter_scenario": "2030 technology/scale assumption, NOT monetary base year or asset observation year",
+  "currency_base": "EUR2020",
+  "asu_eur_per_tN2_per_hour": 729306.18,
+  "nitrogen_kg_per_kg_nh3": 0.825,
+  "annual_hours": 8760,
+  "life_years": 30,
+  "fixed_om_fraction": 0.03,
+  "variable_om_eur_per_tN2": 0.01,
+  "eur2020_to_usd2024": 1.307,
+  "real_wacc": 0.076,
+  "added_electricity_kwh": 0,
+  "existing_asu_electricity_kwh_per_kg_nh3": 0.33,
+  "additional_annual_h2_purchase": 0,
+  "source_storage_policy": "RETAIN_EXISTING_AGGREGATED_CAPEX_AND_EXPLICIT_STORAGE; SOURCE_COVERAGE_UNCERTAINTY_DISCLOSED; NO_NEW_TERMINAL_FEE",
+  "reference_scales_kg_y": [
+    10000000,
+    30000000,
+    100000000
+  ],
+  "cost_tolerance_usd2024_kg": 2e-07,
+  "validation_relative_tolerance": 1e-12,
+  "validation_annual_absolute_tolerance_usd": 1e-08,
+  "evaluation_scope": "route_cost"
+}

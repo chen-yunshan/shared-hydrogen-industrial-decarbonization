@@ -1,0 +1,18 @@
+{
+  "policy_id": "RECOVERABLE_GH2_LH2_RETURN_INVENTORY_FINANCING_V6_20260918",
+  "classification": "ADAPTED_FROM_FINANCE_IDENTITY_PROJECT_SPECIFIC_HARMONISATION",
+  "source_claim": "Recoverable inventory is valued using the initial hydrogen and processing costs.",
+  "scope": [
+    "GH2_RETURNED_TRAILER_HYDROGEN",
+    "LH2_RETURNED_TANKER_COLD_HEEL"
+  ],
+  "real_wacc": 0.076,
+  "terminal_recovery_fraction": 1.0,
+  "annual_carrying_cost": "real_wacc * initial_inventory_value_usd2024",
+  "equivalent_discounted_cashflow": "V invested at t=0, V recovered at asset closure; CRF(r,T)*(V-V/(1+r)^T)=r*V",
+  "valuation": "initial_upstream_h2_kg * corresponding_plant_gate_LCOH + initial_incremental_filling_and_conversion_utility_cost",
+  "startup_processing": "Use the mass ledger backwards from retained inventory, with registered true processing losses and sourced specific electricity. Include initial charging/compression and, for LH2, liquefaction. Annual already-installed equipment CAPEX/FOM is not charged again as initial utilities.",
+  "production_cost_cache_dependency_required": true,
+  "transport_cost_boundary": "Transportation working-capital financing, including the valuation of hydrogen tied up in the transport asset; annual hydrogen production purchases remain excluded. Transport cost can therefore depend on the inventory valuation derived from LCOH.",
+  "delivery_cost_boundary": "c_prod/eta includes only annual throughput; add transport carrying cost once through TC_RAW. Inventory is not an annual mass loss."
+}

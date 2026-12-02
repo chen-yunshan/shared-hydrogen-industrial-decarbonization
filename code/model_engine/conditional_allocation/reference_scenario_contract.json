@@ -1,0 +1,6 @@
+{
+  "scope": "route_pricing",
+  "reference_rule": "CAPACITY_1",
+  "alpha": 1,
+  "certifies_allocation_optimality": false
+}

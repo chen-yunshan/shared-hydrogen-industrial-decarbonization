@@ -1,0 +1,32 @@
+{
+  "policy_id": "V6_PHYSICAL_SEA_ACCESS_COMPONENT_ASSEMBLY",
+  "classification": "ADAPTED_FROM_LITERATURE / PROJECT_SPECIFIC_HARMONISATION",
+  "scope": "Three carriers, nine origin/destination access pairs, all seven native vessel alternatives. Standardized accessibility cost, not a terminal siting or scheduling design.",
+  "assembly": "Backward annual mass from net demand; one conversion and one recovery; gas access uses actual source pressure; carrier access adds logistics only",
+  "four_power_prices": "SUPPLY, EXPORT_PORT, IMPORT_PORT, DEMAND; each process uses its actual site; LH2 terminal reliquefaction uses the two port prices",
+  "NH3": {
+    "recovery": 0.1316,
+    "road_recovery": 0.95,
+    "storage": "Keep native origin1.1cargo and exactly one complete Option2 recovery/storage bundle. For off-port recovery, regard the destination storage part as one integrated import-and-recovery system, geographically aggregated across the port and recovery site; no extra three-day shell or second complete cracker.",
+    "boundary_disclosure": "Bundle costs stay at actual recovery throughput using the inherited formula. Spatial allocation is not a source-certified off-port terminal layout or unloading-capacity design. No claim of site-level storage or dispatch feasibility."
+  },
+  "LH2": {
+    "road_recovery": 0.95,
+    "road_cold_heel_fraction": 0.05,
+    "storage": "One unchanged fixed two-port terminal per native vessel case; no multiplication by fleet or resizing to flow",
+    "conversion_and_recovery": "Replace native process rows at their actual flows/sites; currency repair once; 70bar outlet bridge; terminal reliquefaction is not a second net annual H2 loss",
+    "returned_road_inventory": "Use adopted recoverable inventory financing, installed liquefier specific energy, and no second capital plant"
+  },
+  "LOHC": {
+    "carrier_road_loss_of_contained_H2": 0,
+    "road_leg_rows": [
+      "DBT_ROAD_TRACTORS",
+      "DBT_ROAD_TRAILERS_AND_PORTABLE_TANKS"
+    ],
+    "inventory": "Keep native closed marine/process/storage circulation inventory; add only additional road-fleet carrier occupancy for each active land leg. One regeneration/replacement term per complete chemical cycle, not per road leg.",
+    "buffer": "The inherited process/storage buffers and two-shipload tankage form one aggregate closed chain. Do not add a second four-day complete-road-chain buffer at each interface.",
+    "boundary_disclosure": "Additional road occupancy is an explicit engineering extension of the source fleet-payload inventory rule, not a new JRC native case or detailed remote-buffer scheduling certificate."
+  },
+  "inventory_valuation": "Retain adopted factory-cost-plus-initial-processing convention; do not introduce an different all-route purchase price into returned-H2 inventory valuation",
+  "zero_flow": "No active components, fixed cost or inventory"
+}

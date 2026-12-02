@@ -1,0 +1,24 @@
+{
+  "policy_id": "ANNUAL_MATCHED_REGIONAL_RENEWABLE_POWER_SERVICE_PROXY_V6",
+  "classification": "PROJECT_SPECIFIC_HARMONISATION",
+  "source_priority": [
+    "PROJECT_DOCUMENTED_DELIVERED_RENEWABLE_SERVICE_PRICE",
+    "SOURCED_LOCAL_OR_REGIONAL_DELIVERED_RENEWABLE_SERVICE_PROXY"
+  ],
+  "annual_energy_matching_not_hourly_certification": true,
+  "cost_boundary": [
+    "energy",
+    "network",
+    "balancing",
+    "green_attributes"
+  ],
+  "coverage_statuses": [
+    "PRICED",
+    "INCLUDED_IN_OTHER_COMPONENT",
+    "SOURCE_CERTIFIED_NOT_APPLICABLE",
+    "UNRESOLVED"
+  ],
+  "coverage_rule": "Every boundary component requires a source locator and hash, including zero/not-applicable or inclusion in a bundle. Inclusion references must terminate at a priced component; cycles and uncovered components fail closed.",
+  "currency_unit": "USD2024_PER_KWH_AT_ELECTROLYSER_METER",
+  "fallback": "COST_METHOD_UNRESOLVED_RETAIN_ACCEPTED_DESIGN_SUPPLY"
+}

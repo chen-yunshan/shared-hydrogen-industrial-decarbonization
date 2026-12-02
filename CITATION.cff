@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: Please cite the accompanying study and the version of this archive used in your analysis.
+type: software
+title: Industrial decarbonization opportunities compete for shared green hydrogen supply — code and data
+version: 1.0.0
+authors:
+- family-names: Chen
+  given-names: Yunshan
+  affiliation: School of Urban Planning and Design, Peking University, Shenzhen, 518055, Guangdong, China;
+    Guangdong Provincial Key Laboratory of Risk Perception and Sustainable Governance in Energy Transition,
+    Shenzhen 518055, Guangdong, China
+- family-names: Zhang
+  given-names: Haoran
+  affiliation: School of Urban Planning and Design, Peking University, Shenzhen, 518055, Guangdong, China;
+    Guangdong Provincial Key Laboratory of Risk Perception and Sustainable Governance in Energy Transition,
+    Shenzhen 518055, Guangdong, China
+keywords:
+- green hydrogen
+- industrial transition
+- delivery costs
+- shared supply allocation
+license: MIT
+repository-code: https://github.com/chen-yunshan/shared-hydrogen-industrial-decarbonization
+doi: 10.5281/zenodo.24757044

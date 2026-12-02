@@ -1,0 +1,628 @@
+{
+  "files": [
+    {
+      "path": "code/model_engine/cost_components/c0_service_region_policy.json",
+      "bytes": 4061,
+      "sha256": "59034294927fed39df354db240b54b25e64c5cb854184455a452d11e171f490c",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/c0_service_regions_v6.py",
+      "bytes": 5152,
+      "sha256": "f1e865c146b9692ba350cf39c6b63a2d3ad7613467906d7da636435ebf9f31f0",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/carrier_road_assembly_v6.py",
+      "bytes": 4207,
+      "sha256": "0a828f5d1c1d59636aed0c1e60a9356bb03b2972ba1290e31b6083aa727ca87a",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/conditioning_cost_v6.py",
+      "bytes": 3656,
+      "sha256": "c8ffd1ff4fffa595a72c198013cc395e79bdda0b00f2ad1b0f9a2ed5adfa2fd9",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/consumer_startup_gate_v6.py",
+      "bytes": 1549,
+      "sha256": "2f49feef8d521d57097c9b0df8e8bd3f3fbef6a1c82a84baed7a605b1b1fabba",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/delivery_pressure_policy.json",
+      "bytes": 1235,
+      "sha256": "6116abeea22196179a382475037777548a9f70b7cc0aca170bb496bdb341bdcc",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/gas_terminal_capex_v6.py",
+      "bytes": 2809,
+      "sha256": "f182d6babbdc1237f0c01a92164e7a3d30f671c1320d32e317cdf464bccc86dc",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/gateway_domain_v6.py",
+      "bytes": 5855,
+      "sha256": "6323ecf49e665d3691bb262fd337caac9d0a871879548e0b0b72868372e4722a",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/gh2_dispatch_v6.py",
+      "bytes": 9157,
+      "sha256": "8dd3c2f0e80fd2e98d620a4f805a373b076dbff8f8d5a132d6045bde40892069",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/gh2_receiver_policy.json",
+      "bytes": 1829,
+      "sha256": "6c6a73b963493a4f21e2c6fb9253a198cce38f60d673d652860a383d9bd910a5",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/gh2_road_assembly_v6.py",
+      "bytes": 7543,
+      "sha256": "7afc1139c5d12cecb05bb287c30c0cdb531ec638a55f804ba04fcf0b980ea1c6",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/gh2_terminal_topology_policy.json",
+      "bytes": 2409,
+      "sha256": "49bbf406943e7182658ec207bbd930be61ae69dd8dc33eaa83f3b8085cf50faa",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/industrial_conditioning_policy.json",
+      "bytes": 1362,
+      "sha256": "82e457d19490f21e0ff0c7c8c6d4d73e716ebe01d0ecc3bc85e55112f26fa617",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/land_domain_v6.py",
+      "bytes": 3251,
+      "sha256": "417c99f1c9e82690b7f5fed9bca4ffa175b6a0a687cb9676067ede6ec2f05600",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/lazy_reference_search_v6.py",
+      "bytes": 7901,
+      "sha256": "7040ed4a83a1979ba556cc5f3a12cef472413f6da96821466cece8e6217655c3",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/lcm_consumer_policy.json",
+      "bytes": 467,
+      "sha256": "85cd8d99bdc6857ea85cab1fa3b6a6e4258ad52a6c81f60b9395a623e1d9c95f",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/lh2_pressure_bridge_activation.json",
+      "bytes": 102,
+      "sha256": "dd8bb9f27f95cd59e98aa1d5b554930a164bc5501bff61ecc0e6737ea1340058",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/lh2_pressure_bridge_policy.json",
+      "bytes": 1117,
+      "sha256": "cd25c25744d93e52fc21999ca5d03e40491177d28832032cf548961188d61d9e",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/lh2_pressure_bridge_v6.py",
+      "bytes": 2601,
+      "sha256": "359768c587b897eda4cbf80314bd08d4b4dc73d7c5943c28cafddcf797ff5bb5",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/lh2_road_assembly_v6.py",
+      "bytes": 5374,
+      "sha256": "a40c7a9aa17bbd4e045cffb292f859f0ecf5e756ff60527f24a81e7b893c8976",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/liquefaction_currency_policy.json",
+      "bytes": 1121,
+      "sha256": "82d769f8cd460f07b6aed8115248e8e42b8c72967c80b3ea98e9aeeac0fed31c",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/liquefaction_currency_repair_v6.py",
+      "bytes": 4501,
+      "sha256": "60f91afef1ebcaefb740be046c1ffb08c7c304c620e119ac891d7f4f1769d5ce",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/marnet_nearest_node_policy.json",
+      "bytes": 861,
+      "sha256": "f3c3053b59f64a4d7ac746edd71f5198d853ffab1603ac2ab4eb8fd708224ac7",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/marnet_nearest_node_v6.py",
+      "bytes": 7425,
+      "sha256": "fb49151c90f96cbe2450719be41ca0c70d23f853665a239bc48b9b05c501bdc6",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/method_contract.json",
+      "bytes": 1161,
+      "sha256": "28654bcc27922badc92d293bda0f12df045e1c79f2917da641cd7f70e49eb905",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/native_transport_adapter_v6.py",
+      "bytes": 8408,
+      "sha256": "3674f847d2c90ec63ebc23d44dbe637cf96f751178d02fdaaea7ae78d27784bf",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/pipeline_body_v6.py",
+      "bytes": 4632,
+      "sha256": "db2ab45e4d28b51b56ef229a9357a6c36ac2656dc009aa02af669a60b8871bad",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/pipeline_chain_v6.py",
+      "bytes": 2716,
+      "sha256": "02a8cb10e6712ac6a7e29018f3acc86115392ce5b46b4e3beee49ed9b731769b",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/power_service_contract_v6.py",
+      "bytes": 5096,
+      "sha256": "d1d3e34743e63001da683a0b6d8808655bdc0b69cdf9cb9cd0708974c6d01b65",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/power_service_proxy_policy.json",
+      "bytes": 948,
+      "sha256": "a47ebc2a3852d8c563f5ad70920fe3448d778397d271967e3920a7348601cf37",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/pressure_interface_v6.py",
+      "bytes": 3074,
+      "sha256": "2e518cb59eb90f26f77ea0b6816525acccded1fe8de6446dbd64a1cf54dfe66f",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/pressure_sources.json",
+      "bytes": 540,
+      "sha256": "19a0bf9a2f2cd730ef70dd1f0351d8814c7400d6fd185076e7a176fe7adc0bc1",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/raw_eight_mode_interface_v6.py",
+      "bytes": 6278,
+      "sha256": "a91bcaf2e55acef3194044c2cb982e63f7ef7b4073ffc814f8ecd412837fa5db",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/raw_interface_schema.json",
+      "bytes": 2086,
+      "sha256": "6e0dbe4e8a94750de420cc17bbeae07472717b64089edb83b3389a5afd5a6fb7",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/reference_candidate_domain_v6.py",
+      "bytes": 7829,
+      "sha256": "a3c1559e85f496f4c3a81a84a4fef84bd8b9fc2cccab4abaa1de1a114a3dd1b4",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/reference_distance_v6.py",
+      "bytes": 9495,
+      "sha256": "04cd7695fc0ae0f535686ea7d5018af289ee70fca7b0fedb372e3fc0d8261033",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/reference_dual_minimum_v6.py",
+      "bytes": 7441,
+      "sha256": "f1bcb67ef3b449e46622b298290c45d6e8828362340ea8e7355062d7dbc561c4",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/reference_execution_session_v6.py",
+      "bytes": 1777,
+      "sha256": "1889409db2e8e62c5d367b3665ffbf8ef88f1d5312070afdb985f1d6b26302c0",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/reference_run_store_v6.py",
+      "bytes": 8298,
+      "sha256": "97186718284e0a70356f03e1cf7f848919281df9db9d3fb8c9eea795796c9055",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/reference_scale_search_v6.py",
+      "bytes": 7774,
+      "sha256": "357a225791a1d1d5224fdc6afb1e6b21795a1f5fde1fa2d103030b21a133ba02",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/road_vehicle_components_v6.py",
+      "bytes": 2684,
+      "sha256": "38ca8f54d483bb4e0824aa4157c08f4c7a6bb59b1cc9d44ac77b0709823d5661",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/sea_access_assembly_policy.json",
+      "bytes": 2891,
+      "sha256": "e674e5aab3cbf28611b4289cf93dab36b8469aa2f8188b485fe54833b2f13518",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/sea_access_assembly_v6.py",
+      "bytes": 15543,
+      "sha256": "ace62e47ffe4f752815f85601e9412b988b42bcfba871002991b0b191a641fff",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/sea_access_mass_plan_v6.py",
+      "bytes": 8238,
+      "sha256": "1c4f0f3e08f1c66b3e5730794fbfe304cfff058d92975c9b15f240dd08da5bb8",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/threshold_reference_v6.py",
+      "bytes": 7099,
+      "sha256": "479e64f8ecf7674fb86f97100f0e428d08f2ad6ef24efb6c2f3d97c65a6e4768",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/transport_fee_basis_v6.py",
+      "bytes": 3293,
+      "sha256": "427a41cfac330d59ddfda5e00723e68aae6cf191cbb9d6dad7b43748465febba",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/transport_mass_pressure_v6.py",
+      "bytes": 4803,
+      "sha256": "6da29df2e2d28ab5e56cfeecebb4a31cdcc1acec708a153dccf08a0aca586b5d",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/transport_utility_scope_resolution.json",
+      "bytes": 1340,
+      "sha256": "5ced95ad80714708b0a85f1df6f934845de5dce43dc6cb14109ce35665a9c3b5",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/working_inventory_policy.json",
+      "bytes": 1536,
+      "sha256": "ad234806e0305fbfffd4ecc715fa1bf471e98722d6a1295d9ef3a39f7b896809",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/cost_components/working_inventory_v6.py",
+      "bytes": 4440,
+      "sha256": "e6dc1d9968493b25e1dd565b9e6aa71388a21d95473056b5709a74f2368af3b6",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/delivery_cost/cache.py",
+      "bytes": 1929,
+      "sha256": "ce83f473b6c9e06cc241b78867df8fe7b4fd6310364359b2f4cd5e9e8d410ea8",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/delivery_cost/executor.py",
+      "bytes": 3412,
+      "sha256": "759148c93d8bac8edf6883726f09e2929c146f15d53a804b00dda2dfec100f7f",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/delivery_cost/nh3_asu.py",
+      "bytes": 3978,
+      "sha256": "35afeef62d2f6747c8e407d87c4141983879fb2aee0e54e3dd7de01db3529a0d",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/delivery_cost/policy.json",
+      "bytes": 1088,
+      "sha256": "4f8503719ac510beca3cb045ff8a3573837fe73dc88929dce69221e7f631c55f",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/delivery_cost/schema.json",
+      "bytes": 3700,
+      "sha256": "2a1e1bbea5cd3b41a3f6e2f175ffe47d25e603ab2857ca97754356c9d645195f",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/facility_domain/bootstrap.py",
+      "bytes": 875,
+      "sha256": "34b909107fb1c01eeea4dc86ca7ab8f2da8d8397b15cb043a0dc10ec0814501d",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/facility_domain/common.py",
+      "bytes": 1578,
+      "sha256": "0bd8ff09a16f3b60d66f9de4aa07727bc46785c8a05bdc6cd9a2ce44962fd8d1",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/facility_domain/domain.py",
+      "bytes": 4070,
+      "sha256": "a58d3888e297ef16a7b7143313f335a9a8d95405a42067d706df06272d64bc37",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/gas_transport/adapter.py",
+      "bytes": 839,
+      "sha256": "a5311f94312c0583b55d958035013adbbf14f17c59ed86d7d5a3ad2d5407edaa",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/gas_transport/gh2_model.py",
+      "bytes": 10626,
+      "sha256": "13b19e2337a3378fc70492ab83229198482e08af27aac4bd63f62ca99e29fdfc",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/gas_transport/policy.json",
+      "bytes": 4730,
+      "sha256": "c9f1cd8323bb61906e516d3287428e108172cf57b4f0a06262cd83f7b9ce0e9f",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/native/source_native_models/source_native_models.py",
+      "bytes": 28103,
+      "sha256": "afdddeabb18426f48f3e5d9fa99d411808ce75ab36ff5ea1c9a368592c441834",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/native/source_native_models_v2/source_native_models_v2.py",
+      "bytes": 14139,
+      "sha256": "156e43bbf0eee7143c3d0155cb1f08e88aaee95da86788495c18d163653106f9",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/native/source_native_models_v3/source_native_models_v3.py",
+      "bytes": 20426,
+      "sha256": "3560b594eeec6a7aee2f716e6c307973d0908588624c12b22b01ceee4be27d22",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/native/source_native_models_v3_1/source_native_models_v3_1.py",
+      "bytes": 11066,
+      "sha256": "19f368e3fb171ef4666d0b3ef3147fd2e2b397b8ecb4e3d9bed27a34b1066c6b",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/native/source_native_models_v3_2/source_native_models_v3_2.py",
+      "bytes": 16439,
+      "sha256": "ca3c094d478689a5923f02812d9e8cef1412e9af3a1af27e33861da55a84dc47",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/native/source_native_models_v3_3/source_native_models_v3_3.py",
+      "bytes": 4856,
+      "sha256": "9b5ffa0c6a311e5630ba6371823aac494b534d4bacd5a94cbae9b7914a033cd0",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/native/transport_parameters/transport_cost_evaluator.py",
+      "bytes": 24496,
+      "sha256": "c6ec97a32623d457da14ca7adc32586bedb8db3916a2f1699696615eab532fee",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/reference_search/access_bound.py",
+      "bytes": 3208,
+      "sha256": "504babc8df0772d2e92de9b1d9b3141a0e0e311682cf815bdc1cbe547ea93f90",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/reference_search/bounded_search.py",
+      "bytes": 9808,
+      "sha256": "c90b815fa1e68ecfee408166a68788b296a92adaaf1307637c973c5c54ade473",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/reference_search/clone_backend.py",
+      "bytes": 1128,
+      "sha256": "65f380de4055de9696f75097763c22a1bf353f16e9ea07199ef7d2c78eb398d2",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/reference_search/core_bound.py",
+      "bytes": 7088,
+      "sha256": "2135996115644d27ec31fca70be994e1c76aebb585bd6681ded57b5a54ee5b56",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/reference_search/core_table.py",
+      "bytes": 3505,
+      "sha256": "f41c150b1ce550852bcbf375eaa981ec83007d8a6b6e4351e995a007e357eec2",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/reference_search/hotpath_backend.py",
+      "bytes": 1791,
+      "sha256": "94a38a3cdad0a78f0b52e2d48649c1858c03e79e98d8ee6855030c11e50e0be4",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/reference_search/pipeline_overlay.py",
+      "bytes": 2365,
+      "sha256": "42bcc379ce65b599cf671abc86490d2676cbb4ed428a3419303b5d6d9f209aae",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/reference_search/primitive_cache.py",
+      "bytes": 2040,
+      "sha256": "1403d4f4e2dddd80c04f9a01cf623c0cc68150f5e4f9df06c64b9a949e8893e5",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/reference_search/record_adapter.py",
+      "bytes": 2601,
+      "sha256": "94c5b95731dc79dacd1d79d6ad0c427ee3e8c7c118de42bd52d28f83125f933c",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/reference_search/ref_common.py",
+      "bytes": 1988,
+      "sha256": "a96f4190297b902cb2aea6ee2526c43d53db76317c8dea8a3324fadb23f708ce",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/reference_search/sea_matrix.py",
+      "bytes": 5562,
+      "sha256": "2b277ed4949fb752e7430386cd123bd4230112275d2bba645b09fb5ecf8b8fe0",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/release_paths.py",
+      "bytes": 93,
+      "sha256": "19fe0608f8aef01d7257ac80db567e7324efd504b60fea58c4d374c2e8bdb322",
+      "group": "code"
+    },
+    {
+      "path": "code/model_engine/transport_integrity.py",
+      "bytes": 1002,
+      "sha256": "ae5179d22c87ac0eecf42357c6a2a4304edebfc57a0b930579bb8a9da67a4de2",
+      "group": "code"
+    },
+    {
+      "path": "code/pipeline_sensitivity.py",
+      "bytes": 6371,
+      "sha256": "6b05a13ca36d35365c4d8925c6d3ef8a5bce485a4a4e997d00787516ecf9769e",
+      "group": "code"
+    },
+    {
+      "path": "code/run_reference_costs.py",
+      "bytes": 9765,
+      "sha256": "6421e3a6ba083db5fca0d294fdfabbd11f8cc467809b8b3384f24004132b03d1",
+      "group": "code"
+    },
+    {
+      "path": "code/transport_model.py",
+      "bytes": 9364,
+      "sha256": "9df29cf3613bc1493c6630a0e4c6d0f18071b213d55875ff14b9df7969927669",
+      "group": "code"
+    },
+    {
+      "path": "code/uniform_production.py",
+      "bytes": 2601,
+      "sha256": "81301935ab92dbf709112ba6b4151253d0c2ad21562b4608e4e3e4690333cae7",
+      "group": "code"
+    },
+    {
+      "path": "config/scenarios.json",
+      "bytes": 1133,
+      "sha256": "12453c2c2a1ac278cfdd8b5a957183dff546614916650a830bb2ccde12729769",
+      "group": "code"
+    },
+    {
+      "path": "data/model_inputs/industrial_demand.csv",
+      "bytes": 86078,
+      "sha256": "7d4f832b4ac38fcb8f62e83f96c29dd4ae504e904288f296fa8b03bba64e3c84",
+      "group": "code"
+    },
+    {
+      "path": "data/model_inputs/production_evidence_uniform.json",
+      "bytes": 2337705,
+      "sha256": "16a58c18fd652e3799ea25e56ca3a378b55a784d752f9ba80de26fcdc49d02d5",
+      "group": "code"
+    },
+    {
+      "path": "data/reference_model/gateway_catalog.json",
+      "bytes": 1320657,
+      "sha256": "460bbde487e0fc809524f084484685ecb0834f757d231adafd42671f69146e80",
+      "group": "reference"
+    },
+    {
+      "path": "data/reference_model/industrial_facilities.csv",
+      "bytes": 263496,
+      "sha256": "3497c25f3db91d0402b7a9cf9326378a808d8c800cff22c80b666f7585e0a2fb",
+      "group": "reference"
+    },
+    {
+      "path": "data/reference_model/marine_lower_bounds/annual_core_cost.npy",
+      "bytes": 135777896,
+      "sha256": "bcff7fd8a2dac9fdbee3236b9227579c562f33485a36b4aa60cd9c237a01ece1",
+      "group": "reference"
+    },
+    {
+      "path": "data/reference_model/marine_lower_bounds/metadata.json",
+      "bytes": 28309,
+      "sha256": "b67c1149f61e2b6aa7cb6b48dee80530a26cf52d606f01648b661ffca7fcf017",
+      "group": "reference"
+    },
+    {
+      "path": "data/reference_model/marine_lower_bounds/upstream_floor.npy",
+      "bytes": 135777896,
+      "sha256": "8ed2af2e0724c053de40fcb5c54657403e8e4d85339a91206d8313c9ac5c2607",
+      "group": "reference"
+    },
+    {
+      "path": "data/reference_model/network/marnet_edge_source_mapping.parquet",
+      "bytes": 4818186,
+      "sha256": "1902a03f74e1f766ddaa235a1d9d25fcd78f8ee8412e7d3b768ed7f35345c586",
+      "group": "reference"
+    },
+    {
+      "path": "data/reference_model/network/port_physical_location_audit.parquet",
+      "bytes": 496830,
+      "sha256": "ecc835c1a7f63a2c518b3dd21eca5bf95096aed829eea53df0b194e942aaff24",
+      "group": "reference"
+    },
+    {
+      "path": "data/reference_model/production_evidence.json",
+      "bytes": 2353935,
+      "sha256": "5ad082fb1d1ca2e0f733745c21d42348845d7d3830b4cd42f18a764d3c074cd2",
+      "group": "reference"
+    },
+    {
+      "path": "data/reference_model/sea_distances/anchor_nodes.npy",
+      "bytes": 7320,
+      "sha256": "4db861ed078cb28fdfc304f273906d50e793ee9a1a6a3b430bab0567e3563f1c",
+      "group": "reference"
+    },
+    {
+      "path": "data/reference_model/sea_distances/components.npy",
+      "bytes": 7320,
+      "sha256": "5c8d349ca43ebde30d3825c8fd080d4bd7dd94de1930884d07b0e87deaa966c6",
+      "group": "reference"
+    },
+    {
+      "path": "data/reference_model/sea_distances/connectors_km.npy",
+      "bytes": 7320,
+      "sha256": "703382180a1eb0ef3c79d382a2734e875d610f62b2322f0e3cfc2aac710d48e0",
+      "group": "reference"
+    },
+    {
+      "path": "data/reference_model/sea_distances/metadata.json",
+      "bytes": 28288,
+      "sha256": "af9ab709b1ab68f6a4a792c922ad5f732a32ef7d23e7f8a83f34bb8a92558a3a",
+      "group": "reference"
+    },
+    {
+      "path": "data/reference_model/sea_distances/middle_km.npy",
+      "bytes": 6465736,
+      "sha256": "a2a7ecce3cc496b106cf026ccc4185af2ca78982095da6286e2c443b24517473",
+      "group": "reference"
+    },
+    {
+      "path": "docs/reference_output_fields.csv",
+      "bytes": 1980,
+      "sha256": "7d92ec07be35954a73a4e58fff0f05c8e1357244f737b0062da1a315a0f520aa",
+      "group": "code"
+    },
+    {
+      "path": "docs/transport_sources.csv",
+      "bytes": 1159,
+      "sha256": "e0ec6c9e83ce4c0944653a51268172ba02c1655a39fdb7de447f186bd6095f3f",
+      "group": "code"
+    },
+    {
+      "path": "config/reference_array_compatibility.json",
+      "bytes": 816,
+      "sha256": "5541f223989aab4058121186fd6d1c14d2db3c27f102c0d4c75b65b5662666b1",
+      "group": "reference"
+    }
+  ]
+}

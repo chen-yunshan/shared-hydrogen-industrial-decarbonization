@@ -1,0 +1,18 @@
+{
+  "policy_id": "COMMON_I3_I4_PURE_HYDROGEN_DEMAND_GATE_30BAR_ABSOLUTE_V6",
+  "classification": "PROJECT_SPECIFIC_HARMONISATION",
+  "demand_gate_pressure_bar_absolute": 30.0,
+  "supply_gate_pressure_bar_absolute": 30.0,
+  "scope": [
+    "REFERENCE_SCALE_I3",
+    "REFERENCE_SCALE_I4",
+    "I5_I6_COSTS_DERIVED_FROM_NEW_I4"
+  ],
+  "conversion_outlet_pressure": "SOURCE_BOUND_PROCESS_OUTLET_REQUIRED; NEVER_DEFAULT_TO_20_ATM_OR_SUPPLY_30_BAR",
+  "conditioning": "If source-certified outlet is below 30 bar absolute, append an independently costed compressor with sourced loss and propagate its actual input flow backwards. At or above 30 bar no duplicate compression; no unregistered pressure energy recovery credit.",
+  "cost_boundary": "Additional application-specific pressure beyond 30 bar is excluded equally across modes. Marine vessel case A/B never silently selects an automotive 500-bar demand specification.",
+  "V33_modified": false,
+  "historic_native_centers_are_final_new_costs": false,
+  "I7_reuse_gate": "Before reusing corrected RAW/LCM for I7, explicitly certify the delivery-pressure and actual-flow contract. The existing I7 LCM startup gate remains closed.",
+  "missing_pressure_status": "cost_method_unresolved"
+}

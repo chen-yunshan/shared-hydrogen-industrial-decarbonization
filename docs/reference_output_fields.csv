@@ -1,0 +1,25 @@
+field,unit,definition
+stable_key,identifier,Unique source-facility and configuration record identity
+technology_imputation,category,ALK or PEM for projects with unspecified electrolysis technology
+technology_case,category,Same technology assumption used by the model interface
+boundary_case,category,C0 domestic connections or C1 cross-border connections
+q_ref_net_kg_y,kg/year,Fixed net delivery used to evaluate reference costs
+supply_id,identifier,Registered hydrogen production project
+demand_id,identifier,Industrial receiving facility
+operating_hours,category,Baseline or uniform3750 production assumption
+pipeline_case,category,Baseline or joint_stress reference pipeline assumption
+reference_cost_status,category,finite_cost or no_eligible_route or unresolved
+reference_cost_usd2024_kg,2024 USD/kg,Established minimum complete delivery cost including production
+minimum_tied_recovery,ratio,Minimum net-to-input recovery among cost-equivalent delivery minima
+minimum_certified,boolean,Delivery minimum satisfies the original search stopping rule
+tied_recovery_certified,boolean,Equivalent delivery minima have been resolved under the original cost tolerance
+unresolved_count,count,Unresolved evaluated routes retained by the original search
+transport_cost_status,category,Status of the independent transport-cost minimum
+transport_cost_usd2024_kg,2024 USD/kg,Established minimum transport cost excluding recurring production purchases
+minimum_transport_tied_recovery,ratio,Minimum recovery among equivalent transport-cost minima
+transport_minimum_certified,boolean,Transport minimum satisfies the original search stopping rule
+transport_tied_recovery_certified,boolean,Equivalent transport minima have been resolved
+delivery_winner_id,identifier,Winning complete-delivery route
+transport_winner_id,identifier,Winning transport route
+eligible_route_count,count,Number of eligible routes in the search domain
+evaluated_route_count,count,Number of routes evaluated explicitly

@@ -1,0 +1,38 @@
+figure,panel,evidence,tables,script
+figure_1,a,Study inputs and eligible connections,data/figures/figure_1/illustrative_nodes.csv,code/figures/figure_1.py
+figure_1,b,Reference costs and shared potential supply,data/figures/figure_1/illustrative_nodes.csv;data/figures/figure_1/illustrative_connections.csv,code/figures/figure_1.py
+figure_1,c,Allocation with shared capacity,data/figures/figure_1/illustrative_nodes.csv;data/figures/figure_1/illustrative_connections.csv,code/figures/figure_1.py
+figure_1,d,Reference-scale and connection-scope comparisons,,code/figures/figure_1.py
+figure_2,a,Facility reference costs,data/figures/figure_2/all_facilities.csv;data/figures/figure_2/finite_cost_facilities.csv,code/figures/figure_2.py
+figure_2,b,Facility cost cumulative distribution,data/figures/figure_2/reference_cost_ecdf.csv;data/figures/figure_2/finite_cost_facilities.csv,code/figures/figure_2.py
+figure_2,c,Country cost distributions,data/figures/figure_2/country_cost_summary.csv;data/figures/figure_2/finite_cost_facilities.csv,code/figures/figure_2.py
+figure_2,d,Sector cost distributions,data/figures/figure_2/sector_cost_summary.csv;data/figures/figure_2/finite_cost_facilities.csv,code/figures/figure_2.py
+figure_2,e,Cost-group mean components,data/figures/figure_2/cost_group_components.csv,code/figures/figure_2.py
+figure_2,f,Country mean components,data/figures/figure_2/country_cost_components.csv,code/figures/figure_2.py
+figure_3,a,Reference cost and potential supply-to-demand ratio,data/figures/figure_3/connected_facilities.csv;data/figures/figure_3/rank_correlations.csv,code/figures/figure_3.py
+figure_3,b,Candidate counts and potential supply,data/figures/figure_3/connected_facilities.csv,code/figures/figure_3.py
+figure_3,c,Country compositions and ratio distributions,data/figures/figure_3/country_summary.csv;data/figures/figure_3/country_supply_comparison.csv;data/figures/figure_3/connected_facilities.csv,code/figures/figure_3.py
+figure_3,d,Six common thresholds under both technologies,data/figures/figure_3/threshold_response.csv,code/figures/figure_3.py
+figure_3,e,Binary shared-source incidence matrix,data/figures/figure_3/candidate_connections.csv;data/figures/figure_3/connection_matrix.csv;data/figures/figure_3/facility_order.csv;data/figures/figure_3/project_order.csv,code/figures/figure_3.py
+figure_3,f,Shared project capacity and candidate facilities,data/figures/figure_3/candidate_supply_projects.csv,code/figures/figure_3.py
+figure_4,a,Allocated-cost cumulative distributions,data/figures/figure_4/allocated_cost_cdf.csv,code/figures/figure_4.py
+figure_4,b,Sector composition below 10 USD per kg,data/figures/figure_4/low_cost_sectors.csv;data/figures/figure_4/all_facilities.csv,code/figures/figure_4.py
+figure_4,c,Demand satisfaction by sector,data/figures/figure_4/allocated_cost_cdf.csv,code/figures/figure_4.py
+figure_4,d,Reference costs and demand satisfaction,data/figures/figure_4/reference_cost_and_service.csv,code/figures/figure_4.py
+figure_4,e,Potential supply and demand satisfaction,data/figures/figure_4/potential_supply_and_service.csv,code/figures/figure_4.py
+figure_4,f,Spatial allocation and graduated delivery bubbles,data/figures/figure_4/all_facilities.csv,code/figures/figure_4.py
+figure_4,g,Country composition below 10 USD per kg,data/figures/figure_4/low_cost_countries.csv,code/figures/figure_4.py
+figure_5,a,Spatial reference-cost boundary comparison,data/figures/figure_5/reference_cost_boundary_comparison.csv,code/figures/figure_5.py
+figure_5,b,Net-delivery change decomposition,data/figures/figure_5/allocation_boundary_comparison.csv,code/figures/figure_5.py
+figure_5,c,Demand coverage by reference scale,data/figures/figure_5/scale_coverage.csv,code/figures/figure_5.py
+figure_5,d,Paired demand satisfaction,data/figures/figure_5/service_comparison.csv;data/figures/figure_5/service_palette.csv,code/figures/figure_5.py
+figure_5,e,Positive reference-cost reduction distribution,data/figures/figure_5/paired_reference_costs.csv,code/figures/figure_5.py
+figure_5,f,Transport-scale cohorts and country composition,data/figures/figure_5/transport_scale_cohorts.csv;data/figures/figure_5/scale_country_composition.csv,code/figures/figure_5.py
+supplementary_figure_1,a,Pipeline joint-stress cost increments,data/figures/supplementary_figure_1/cost_increase_ecdf.csv;data/figures/supplementary_figure_1/paired_reference_costs.csv;data/figures/supplementary_figure_1/reference_cost_summary.csv,code/figures/supplementary_figure_1.py
+supplementary_figure_1,b,Paired cost rankings,data/figures/supplementary_figure_1/cost_rank_pairs.csv,code/figures/supplementary_figure_1.py
+supplementary_figure_1,c,Allocated-cost and delivery changes,data/figures/supplementary_figure_1/allocation_changes.csv,code/figures/supplementary_figure_1.py
+supplementary_figure_1,d,Country concentration across pipeline cases,data/figures/supplementary_figure_1/country_cumulative_shares.csv;data/figures/supplementary_figure_1/country_deliveries.csv,code/figures/supplementary_figure_1.py
+supplementary_figure_2,a,Reference-cost distributions under operating-hour assumptions,data/figures/supplementary_figure_2/reference_cost_ecdf.csv,code/figures/supplementary_figure_2.py
+supplementary_figure_2,b,Cost-potential rank correlations,data/figures/supplementary_figure_2/cost_supply_rank_correlation.csv,code/figures/supplementary_figure_2.py
+supplementary_figure_2,c,Country shares of net delivery,data/figures/supplementary_figure_2/country_net_delivery.csv,code/figures/supplementary_figure_2.py
+supplementary_figure_2,d,Low-cost shares of facilities and net delivery,data/figures/supplementary_figure_2/low_cost_concentration.csv,code/figures/supplementary_figure_2.py

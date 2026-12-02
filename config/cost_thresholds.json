@@ -1,0 +1,15 @@
+{
+  "thresholds_usd2024_kg": {
+    "p10": 4.1373695576284195,
+    "p25": 4.894294478813689,
+    "p50": 7.569046522207265,
+    "p75": 8.122225646730557,
+    "p90": 9.043803308267767,
+    "p95": 9.618157898701991
+  },
+  "threshold_identity": "THRESHOLD-0d6f405ac487dd15153f39be6ecd69a1cba30a0ab49dc3cffd960fa748bff415",
+  "reference_connections": "C1",
+  "reference_net_transport_kg_y": 30000000,
+  "weight": "industrial hydrogen demand",
+  "technology_selection": "Minimum facility reference cost across the two technology cases"
+}

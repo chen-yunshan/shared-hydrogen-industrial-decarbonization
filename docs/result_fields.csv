@@ -1,0 +1,548 @@
+file,column,dtype,unit
+data/results/baseline/facility_reference_costs.parquet,technology_imputation,str,category
+data/results/baseline/facility_reference_costs.parquet,technology_case,str,category
+data/results/baseline/facility_reference_costs.parquet,boundary_case,str,category
+data/results/baseline/facility_reference_costs.parquet,demand_id,str,identifier
+data/results/baseline/facility_reference_costs.parquet,q_ref_net_kg_y,int64,kg H2 yr-1
+data/results/baseline/facility_reference_costs.parquet,reference_cost_status,str,category
+data/results/baseline/facility_reference_costs.parquet,reference_cost_usd2024_kg,float64,2024 USD per kg H2
+data/results/baseline/facility_reference_costs.parquet,least_cost_supply_id,str,identifier
+data/results/baseline/facility_reference_costs.parquet,least_cost_candidate_id,str,identifier
+data/results/baseline/facility_reference_costs.parquet,tied_minimum_count,int64,count
+data/results/baseline/facility_reference_costs.parquet,minimum_tied_recovery,float64,dimensionless
+data/results/baseline/facility_reference_costs.parquet,facility_id,str,identifier
+data/results/baseline/facility_reference_costs.parquet,facility_name,str,text
+data/results/baseline/facility_reference_costs.parquet,country_iso3,str,ISO 3166-1 alpha-3
+data/results/baseline/facility_reference_costs.parquet,sector,str,category
+data/results/baseline/facility_reference_costs.parquet,process_type,str,category
+data/results/baseline/facility_reference_costs.parquet,lon,float64,degrees east
+data/results/baseline/facility_reference_costs.parquet,lat,float64,degrees north
+data/results/baseline/facility_reference_costs.parquet,model_demand_kg_y,float64,kg H2 yr-1
+data/results/baseline/facility_reference_costs.parquet,gross_demand_kg_y,float64,kg H2 yr-1
+data/results/baseline/bilateral_reference_costs.parquet,technology_imputation,str,category
+data/results/baseline/bilateral_reference_costs.parquet,technology_case,str,category
+data/results/baseline/bilateral_reference_costs.parquet,boundary_case,str,category
+data/results/baseline/bilateral_reference_costs.parquet,demand_id,str,identifier
+data/results/baseline/bilateral_reference_costs.parquet,q_ref_net_kg_y,int64,kg H2 yr-1
+data/results/baseline/bilateral_reference_costs.parquet,stable_key,str,identifier
+data/results/baseline/bilateral_reference_costs.parquet,unresolved_count,int64,count
+data/results/baseline/bilateral_reference_costs.parquet,minimum_certified,int64,boolean (0/1)
+data/results/baseline/bilateral_reference_costs.parquet,tied_recovery_certified,int64,boolean (0/1)
+data/results/baseline/bilateral_reference_costs.parquet,supply_id,str,identifier
+data/results/baseline/bilateral_reference_costs.parquet,reference_cost_status,str,category
+data/results/baseline/bilateral_reference_costs.parquet,reference_cost_usd2024_kg,float64,2024 USD per kg H2
+data/results/baseline/bilateral_reference_costs.parquet,least_cost_candidate_id,str,identifier
+data/results/baseline/bilateral_reference_costs.parquet,tied_minimum_count,int64,count
+data/results/baseline/bilateral_reference_costs.parquet,minimum_tied_recovery,float64,dimensionless
+data/results/baseline/bilateral_reference_costs.parquet,annual_transport_usd2024_y,float64,2024 USD yr-1
+data/results/baseline/bilateral_reference_costs.parquet,upstream_hydrogen_kg_y,float64,kg H2 yr-1
+data/results/baseline/bilateral_reference_costs.parquet,net_delivery_kg_y,float64,kg H2 yr-1
+data/results/baseline/reference_cost_composition.parquet,technology_imputation,str,category
+data/results/baseline/reference_cost_composition.parquet,technology_case,str,category
+data/results/baseline/reference_cost_composition.parquet,boundary_case,str,category
+data/results/baseline/reference_cost_composition.parquet,demand_id,str,identifier
+data/results/baseline/reference_cost_composition.parquet,q_ref_net_kg_y,int64,kg H2 yr-1
+data/results/baseline/reference_cost_composition.parquet,supply_id,str,identifier
+data/results/baseline/reference_cost_composition.parquet,candidate_id,str,identifier
+data/results/baseline/reference_cost_composition.parquet,mode,str,category
+data/results/baseline/reference_cost_composition.parquet,transport_usd2024_kg,float64,2024 USD per kg H2
+data/results/baseline/reference_cost_composition.parquet,production_with_loss_usd2024_kg,float64,2024 USD per kg H2
+data/results/baseline/reference_cost_composition.parquet,total_usd2024_kg,float64,2024 USD per kg H2
+data/results/baseline/reference_cost_composition.parquet,route_recovery,float64,dimensionless
+data/results/baseline/reference_cost_composition.parquet,upstream_h2_kg_y,float64,kg H2 yr-1
+data/results/baseline/reference_cost_composition.parquet,net_delivery_kg_y,float64,kg H2 yr-1
+data/results/baseline/reference_cost_composition.parquet,origin_port_id,object,identifier
+data/results/baseline/reference_cost_composition.parquet,destination_port_id,object,identifier
+data/results/baseline/reference_cost_composition.parquet,origin_access,str,category
+data/results/baseline/reference_cost_composition.parquet,destination_access,str,category
+data/results/baseline/reference_cost_composition.parquet,vessel_id,str,identifier
+data/results/baseline/reference_cost_composition.parquet,distance_km,object,km
+data/results/uniform_hours/facility_reference_costs.parquet,technology_imputation,str,category
+data/results/uniform_hours/facility_reference_costs.parquet,technology_case,str,category
+data/results/uniform_hours/facility_reference_costs.parquet,boundary_case,str,category
+data/results/uniform_hours/facility_reference_costs.parquet,demand_id,str,identifier
+data/results/uniform_hours/facility_reference_costs.parquet,q_ref_net_kg_y,int64,kg H2 yr-1
+data/results/uniform_hours/facility_reference_costs.parquet,reference_cost_status,str,category
+data/results/uniform_hours/facility_reference_costs.parquet,reference_cost_usd2024_kg,float64,2024 USD per kg H2
+data/results/uniform_hours/facility_reference_costs.parquet,least_cost_supply_id,str,identifier
+data/results/uniform_hours/facility_reference_costs.parquet,least_cost_candidate_id,str,identifier
+data/results/uniform_hours/facility_reference_costs.parquet,tied_minimum_count,int64,count
+data/results/uniform_hours/facility_reference_costs.parquet,minimum_tied_recovery,float64,dimensionless
+data/results/uniform_hours/facility_reference_costs.parquet,facility_id,str,identifier
+data/results/uniform_hours/facility_reference_costs.parquet,facility_name,str,text
+data/results/uniform_hours/facility_reference_costs.parquet,country_iso3,str,ISO 3166-1 alpha-3
+data/results/uniform_hours/facility_reference_costs.parquet,sector,str,category
+data/results/uniform_hours/facility_reference_costs.parquet,process_type,str,category
+data/results/uniform_hours/facility_reference_costs.parquet,lon,float64,degrees east
+data/results/uniform_hours/facility_reference_costs.parquet,lat,float64,degrees north
+data/results/uniform_hours/facility_reference_costs.parquet,model_demand_kg_y,float64,kg H2 yr-1
+data/results/uniform_hours/facility_reference_costs.parquet,gross_demand_kg_y,float64,kg H2 yr-1
+data/results/uniform_hours/bilateral_reference_costs.parquet,technology_imputation,str,category
+data/results/uniform_hours/bilateral_reference_costs.parquet,technology_case,str,category
+data/results/uniform_hours/bilateral_reference_costs.parquet,boundary_case,str,category
+data/results/uniform_hours/bilateral_reference_costs.parquet,demand_id,str,identifier
+data/results/uniform_hours/bilateral_reference_costs.parquet,q_ref_net_kg_y,int64,kg H2 yr-1
+data/results/uniform_hours/bilateral_reference_costs.parquet,stable_key,str,identifier
+data/results/uniform_hours/bilateral_reference_costs.parquet,unresolved_count,int64,count
+data/results/uniform_hours/bilateral_reference_costs.parquet,minimum_certified,int64,boolean (0/1)
+data/results/uniform_hours/bilateral_reference_costs.parquet,tied_recovery_certified,int64,boolean (0/1)
+data/results/uniform_hours/bilateral_reference_costs.parquet,supply_id,str,identifier
+data/results/uniform_hours/bilateral_reference_costs.parquet,reference_cost_status,str,category
+data/results/uniform_hours/bilateral_reference_costs.parquet,reference_cost_usd2024_kg,float64,2024 USD per kg H2
+data/results/uniform_hours/bilateral_reference_costs.parquet,least_cost_candidate_id,str,identifier
+data/results/uniform_hours/bilateral_reference_costs.parquet,tied_minimum_count,int64,count
+data/results/uniform_hours/bilateral_reference_costs.parquet,minimum_tied_recovery,float64,dimensionless
+data/results/uniform_hours/bilateral_reference_costs.parquet,annual_transport_usd2024_y,float64,2024 USD yr-1
+data/results/uniform_hours/bilateral_reference_costs.parquet,upstream_hydrogen_kg_y,float64,kg H2 yr-1
+data/results/uniform_hours/bilateral_reference_costs.parquet,net_delivery_kg_y,float64,kg H2 yr-1
+data/results/uniform_hours/reference_cost_composition.parquet,technology_imputation,str,category
+data/results/uniform_hours/reference_cost_composition.parquet,technology_case,str,category
+data/results/uniform_hours/reference_cost_composition.parquet,boundary_case,str,category
+data/results/uniform_hours/reference_cost_composition.parquet,demand_id,str,identifier
+data/results/uniform_hours/reference_cost_composition.parquet,q_ref_net_kg_y,int64,kg H2 yr-1
+data/results/uniform_hours/reference_cost_composition.parquet,supply_id,str,identifier
+data/results/uniform_hours/reference_cost_composition.parquet,candidate_id,str,identifier
+data/results/uniform_hours/reference_cost_composition.parquet,mode,str,category
+data/results/uniform_hours/reference_cost_composition.parquet,transport_usd2024_kg,float64,2024 USD per kg H2
+data/results/uniform_hours/reference_cost_composition.parquet,production_with_loss_usd2024_kg,float64,2024 USD per kg H2
+data/results/uniform_hours/reference_cost_composition.parquet,total_usd2024_kg,float64,2024 USD per kg H2
+data/results/uniform_hours/reference_cost_composition.parquet,route_recovery,float64,dimensionless
+data/results/uniform_hours/reference_cost_composition.parquet,upstream_h2_kg_y,float64,kg H2 yr-1
+data/results/uniform_hours/reference_cost_composition.parquet,net_delivery_kg_y,float64,kg H2 yr-1
+data/results/uniform_hours/reference_cost_composition.parquet,origin_port_id,str,identifier
+data/results/uniform_hours/reference_cost_composition.parquet,destination_port_id,str,identifier
+data/results/uniform_hours/reference_cost_composition.parquet,origin_access,str,category
+data/results/uniform_hours/reference_cost_composition.parquet,destination_access,str,category
+data/results/uniform_hours/reference_cost_composition.parquet,vessel_id,str,identifier
+data/results/uniform_hours/reference_cost_composition.parquet,distance_km,float64,km
+data/results/baseline/facility_potential_supply.parquet,technology_imputation,str,category
+data/results/baseline/facility_potential_supply.parquet,technology_case,str,category
+data/results/baseline/facility_potential_supply.parquet,boundary_case,str,category
+data/results/baseline/facility_potential_supply.parquet,demand_id,str,identifier
+data/results/baseline/facility_potential_supply.parquet,q_ref_net_kg_y,int64,kg H2 yr-1
+data/results/baseline/facility_potential_supply.parquet,country_iso3,str,ISO 3166-1 alpha-3
+data/results/baseline/facility_potential_supply.parquet,sector,str,category
+data/results/baseline/facility_potential_supply.parquet,lon,float64,degrees east
+data/results/baseline/facility_potential_supply.parquet,lat,float64,degrees north
+data/results/baseline/facility_potential_supply.parquet,model_demand_kg_y,float64,kg H2 yr-1
+data/results/baseline/facility_potential_supply.parquet,threshold_label,str,category
+data/results/baseline/facility_potential_supply.parquet,threshold_usd2024_kg,float64,2024 USD per kg H2
+data/results/baseline/facility_potential_supply.parquet,reachable_supply_count,int64,count
+data/results/baseline/facility_potential_supply.parquet,potential_deliverable_supply_kg_y,float64,kg H2 yr-1
+data/results/baseline/facility_potential_supply.parquet,potential_supply_to_demand_ratio,float64,dimensionless
+data/results/baseline/facility_potential_supply.parquet,status,str,category
+data/results/baseline/source_candidate_demand.parquet,supply_id,str,identifier
+data/results/baseline/source_candidate_demand.parquet,country_iso3,str,ISO 3166-1 alpha-3
+data/results/baseline/source_candidate_demand.parquet,lon,float64,degrees east
+data/results/baseline/source_candidate_demand.parquet,lat,float64,degrees north
+data/results/baseline/source_candidate_demand.parquet,model_available_kg_y,float64,kg H2 yr-1
+data/results/baseline/source_candidate_demand.parquet,technology_imputation,str,category
+data/results/baseline/source_candidate_demand.parquet,technology_case,str,category
+data/results/baseline/source_candidate_demand.parquet,boundary_case,str,category
+data/results/baseline/source_candidate_demand.parquet,q_ref_net_kg_y,int64,kg H2 yr-1
+data/results/baseline/source_candidate_demand.parquet,threshold_label,str,category
+data/results/baseline/source_candidate_demand.parquet,threshold_usd2024_kg,float64,2024 USD per kg H2
+data/results/baseline/source_candidate_demand.parquet,reachable_demand_count,int64,count
+data/results/baseline/source_candidate_demand.parquet,potential_demand_kg_y,float64,kg H2 yr-1
+data/results/baseline/source_candidate_demand.parquet,potential_source_equivalent_demand_kg_y,float64,kg H2 yr-1
+data/results/baseline/source_candidate_demand.parquet,status,str,category
+data/results/baseline/candidate_connections.parquet,technology_imputation,str,category
+data/results/baseline/candidate_connections.parquet,technology_case,str,category
+data/results/baseline/candidate_connections.parquet,boundary_case,str,category
+data/results/baseline/candidate_connections.parquet,demand_id,str,identifier
+data/results/baseline/candidate_connections.parquet,q_ref_net_kg_y,int64,kg H2 yr-1
+data/results/baseline/candidate_connections.parquet,supply_id,str,identifier
+data/results/baseline/candidate_connections.parquet,reference_cost_usd2024_kg,float64,2024 USD per kg H2
+data/results/baseline/candidate_connections.parquet,minimum_tied_recovery,float64,dimensionless
+data/results/baseline/candidate_connections.parquet,in_p10,bool,boolean
+data/results/baseline/candidate_connections.parquet,in_p25,bool,boolean
+data/results/baseline/candidate_connections.parquet,in_p50,bool,boolean
+data/results/baseline/candidate_connections.parquet,in_p75,bool,boolean
+data/results/baseline/candidate_connections.parquet,in_p90,bool,boolean
+data/results/baseline/candidate_connections.parquet,in_p95,bool,boolean
+data/results/baseline/candidate_connections.parquet,first_included_threshold,str,category
+data/results/baseline/candidate_connections.parquet,activation_status,str,category
+data/results/uniform_hours/facility_potential_supply.parquet,technology_imputation,str,category
+data/results/uniform_hours/facility_potential_supply.parquet,technology_case,str,category
+data/results/uniform_hours/facility_potential_supply.parquet,boundary_case,str,category
+data/results/uniform_hours/facility_potential_supply.parquet,demand_id,str,identifier
+data/results/uniform_hours/facility_potential_supply.parquet,q_ref_net_kg_y,int64,kg H2 yr-1
+data/results/uniform_hours/facility_potential_supply.parquet,country_iso3,str,ISO 3166-1 alpha-3
+data/results/uniform_hours/facility_potential_supply.parquet,sector,str,category
+data/results/uniform_hours/facility_potential_supply.parquet,lon,float64,degrees east
+data/results/uniform_hours/facility_potential_supply.parquet,lat,float64,degrees north
+data/results/uniform_hours/facility_potential_supply.parquet,model_demand_kg_y,float64,kg H2 yr-1
+data/results/uniform_hours/facility_potential_supply.parquet,threshold_label,str,category
+data/results/uniform_hours/facility_potential_supply.parquet,threshold_usd2024_kg,float64,2024 USD per kg H2
+data/results/uniform_hours/facility_potential_supply.parquet,reachable_supply_count,int64,count
+data/results/uniform_hours/facility_potential_supply.parquet,potential_deliverable_supply_kg_y,float64,kg H2 yr-1
+data/results/uniform_hours/facility_potential_supply.parquet,potential_supply_to_demand_ratio,float64,dimensionless
+data/results/uniform_hours/facility_potential_supply.parquet,status,str,category
+data/results/uniform_hours/source_candidate_demand.parquet,supply_id,str,identifier
+data/results/uniform_hours/source_candidate_demand.parquet,country_iso3,str,ISO 3166-1 alpha-3
+data/results/uniform_hours/source_candidate_demand.parquet,lon,float64,degrees east
+data/results/uniform_hours/source_candidate_demand.parquet,lat,float64,degrees north
+data/results/uniform_hours/source_candidate_demand.parquet,model_available_kg_y,float64,kg H2 yr-1
+data/results/uniform_hours/source_candidate_demand.parquet,technology_imputation,str,category
+data/results/uniform_hours/source_candidate_demand.parquet,technology_case,str,category
+data/results/uniform_hours/source_candidate_demand.parquet,boundary_case,str,category
+data/results/uniform_hours/source_candidate_demand.parquet,q_ref_net_kg_y,int64,kg H2 yr-1
+data/results/uniform_hours/source_candidate_demand.parquet,threshold_label,str,category
+data/results/uniform_hours/source_candidate_demand.parquet,threshold_usd2024_kg,float64,2024 USD per kg H2
+data/results/uniform_hours/source_candidate_demand.parquet,reachable_demand_count,int64,count
+data/results/uniform_hours/source_candidate_demand.parquet,potential_demand_kg_y,float64,kg H2 yr-1
+data/results/uniform_hours/source_candidate_demand.parquet,potential_source_equivalent_demand_kg_y,float64,kg H2 yr-1
+data/results/uniform_hours/source_candidate_demand.parquet,status,str,category
+data/results/uniform_hours/candidate_connections.parquet,technology_imputation,str,category
+data/results/uniform_hours/candidate_connections.parquet,technology_case,str,category
+data/results/uniform_hours/candidate_connections.parquet,boundary_case,str,category
+data/results/uniform_hours/candidate_connections.parquet,demand_id,str,identifier
+data/results/uniform_hours/candidate_connections.parquet,q_ref_net_kg_y,int64,kg H2 yr-1
+data/results/uniform_hours/candidate_connections.parquet,supply_id,str,identifier
+data/results/uniform_hours/candidate_connections.parquet,reference_cost_usd2024_kg,float64,2024 USD per kg H2
+data/results/uniform_hours/candidate_connections.parquet,minimum_tied_recovery,float64,dimensionless
+data/results/uniform_hours/candidate_connections.parquet,in_p10,bool,boolean
+data/results/uniform_hours/candidate_connections.parquet,in_p25,bool,boolean
+data/results/uniform_hours/candidate_connections.parquet,in_p50,bool,boolean
+data/results/uniform_hours/candidate_connections.parquet,in_p75,bool,boolean
+data/results/uniform_hours/candidate_connections.parquet,in_p90,bool,boolean
+data/results/uniform_hours/candidate_connections.parquet,in_p95,bool,boolean
+data/results/uniform_hours/candidate_connections.parquet,first_included_threshold,str,category
+data/results/uniform_hours/candidate_connections.parquet,activation_status,str,category
+data/results/baseline/facility_allocated_delivery.parquet,boundary_case,str,category
+data/results/baseline/facility_allocated_delivery.parquet,technology_imputation,str,category
+data/results/baseline/facility_allocated_delivery.parquet,demand_id,str,identifier
+data/results/baseline/facility_allocated_delivery.parquet,actual_net_kg_y,float64,kg H2 yr-1
+data/results/baseline/facility_allocated_delivery.parquet,annual_complete_usd2024,float64,2024 USD yr-1
+data/results/baseline/facility_allocated_delivery.parquet,average_delivery_usd2024_kg,float64,2024 USD per kg H2
+data/results/baseline/facility_allocated_delivery.parquet,demand_cap_kg_y,float64,kg H2 yr-1
+data/results/baseline/facility_allocated_delivery.parquet,service_status,str,category
+data/results/baseline/facility_allocated_delivery.parquet,unserved_kg_y,float64,kg H2 yr-1
+data/results/baseline/facility_allocated_delivery.parquet,selected_net_kg_y,float64,kg H2 yr-1
+data/results/baseline/facility_allocated_delivery.parquet,selected_average_usd2024_kg,float64,2024 USD per kg H2
+data/results/baseline/facility_allocated_delivery.parquet,annual_transport_usd2024_y,float64,2024 USD yr-1
+data/results/baseline/facility_allocated_delivery.parquet,annual_production_usd2024_y,float64,2024 USD yr-1
+data/results/baseline/facility_allocated_delivery.parquet,actual_minus_selected_usd2024_kg,float64,2024 USD per kg H2
+data/results/baseline/facility_allocated_delivery.parquet,actual_minus_selected_relative,float64,dimensionless
+data/results/baseline/facility_allocated_delivery.parquet,lon,float64,degrees east
+data/results/baseline/facility_allocated_delivery.parquet,lat,float64,degrees north
+data/results/baseline/facility_allocated_delivery.parquet,iso3,str,ISO 3166-1 alpha-3
+data/results/baseline/project_allocated_supply.parquet,boundary_case,str,category
+data/results/baseline/project_allocated_supply.parquet,technology_imputation,str,category
+data/results/baseline/project_allocated_supply.parquet,supply_id,str,identifier
+data/results/baseline/project_allocated_supply.parquet,actual_gross_kg_y,float64,kg H2 yr-1
+data/results/baseline/project_allocated_supply.parquet,actual_net_kg_y,float64,kg H2 yr-1
+data/results/baseline/project_allocated_supply.parquet,actual_net_to_gross_ratio,float64,dimensionless
+data/results/baseline/project_allocated_supply.parquet,available_kg_y,float64,kg H2 yr-1
+data/results/baseline/project_allocated_supply.parquet,rho,float64,dimensionless
+data/results/baseline/project_allocated_supply.parquet,unused_kg_y,float64,kg H2 yr-1
+data/results/baseline/project_allocated_supply.parquet,utilization,float64,dimensionless
+data/results/baseline/project_allocated_supply.parquet,lon,float64,degrees east
+data/results/baseline/project_allocated_supply.parquet,lat,float64,degrees north
+data/results/baseline/project_allocated_supply.parquet,iso3,str,ISO 3166-1 alpha-3
+data/results/baseline/allocated_connections.parquet,boundary_case,str,category
+data/results/baseline/allocated_connections.parquet,technology_imputation,str,category
+data/results/baseline/allocated_connections.parquet,candidate_id,str,identifier
+data/results/baseline/allocated_connections.parquet,supply_id,str,identifier
+data/results/baseline/allocated_connections.parquet,demand_id,str,identifier
+data/results/baseline/allocated_connections.parquet,mode,str,category
+data/results/baseline/allocated_connections.parquet,net_kg_y,float64,kg H2 yr-1
+data/results/baseline/allocated_connections.parquet,gross_kg_y,float64,kg H2 yr-1
+data/results/baseline/allocated_connections.parquet,annual_true_loss_kg_y,float64,kg H2 yr-1
+data/results/baseline/allocated_connections.parquet,annual_production_usd2024_y,float64,2024 USD yr-1
+data/results/baseline/allocated_connections.parquet,annual_transport_usd2024_y,float64,2024 USD yr-1
+data/results/baseline/allocated_connections.parquet,annual_complete_usd2024_y,float64,2024 USD yr-1
+data/results/baseline/allocated_cost_components.parquet,boundary_case,str,category
+data/results/baseline/allocated_cost_components.parquet,technology_imputation,str,category
+data/results/baseline/allocated_cost_components.parquet,candidate_id,str,identifier
+data/results/baseline/allocated_cost_components.parquet,supply_id,str,identifier
+data/results/baseline/allocated_cost_components.parquet,demand_id,str,identifier
+data/results/baseline/allocated_cost_components.parquet,component_index,int64,index
+data/results/baseline/allocated_cost_components.parquet,component,str,category
+data/results/baseline/allocated_cost_components.parquet,annual_usd2024_y,float64,2024 USD yr-1
+data/results/baseline/allocated_cost_components.parquet,net_kg_y,float64,kg H2 yr-1
+data/results/baseline/allocated_cost_components.parquet,usd2024_per_net_kg,float64,2024 USD per kg H2
+data/results/uniform_hours/facility_allocated_delivery.parquet,boundary_case,str,category
+data/results/uniform_hours/facility_allocated_delivery.parquet,technology_imputation,str,category
+data/results/uniform_hours/facility_allocated_delivery.parquet,demand_id,str,identifier
+data/results/uniform_hours/facility_allocated_delivery.parquet,actual_net_kg_y,float64,kg H2 yr-1
+data/results/uniform_hours/facility_allocated_delivery.parquet,annual_complete_usd2024,float64,2024 USD yr-1
+data/results/uniform_hours/facility_allocated_delivery.parquet,average_delivery_usd2024_kg,float64,2024 USD per kg H2
+data/results/uniform_hours/facility_allocated_delivery.parquet,demand_cap_kg_y,float64,kg H2 yr-1
+data/results/uniform_hours/facility_allocated_delivery.parquet,service_status,str,category
+data/results/uniform_hours/facility_allocated_delivery.parquet,unserved_kg_y,float64,kg H2 yr-1
+data/results/uniform_hours/facility_allocated_delivery.parquet,selected_net_kg_y,float64,kg H2 yr-1
+data/results/uniform_hours/facility_allocated_delivery.parquet,selected_average_usd2024_kg,float64,2024 USD per kg H2
+data/results/uniform_hours/facility_allocated_delivery.parquet,annual_transport_usd2024_y,float64,2024 USD yr-1
+data/results/uniform_hours/facility_allocated_delivery.parquet,annual_production_usd2024_y,float64,2024 USD yr-1
+data/results/uniform_hours/facility_allocated_delivery.parquet,actual_minus_selected_usd2024_kg,float64,2024 USD per kg H2
+data/results/uniform_hours/facility_allocated_delivery.parquet,actual_minus_selected_relative,float64,dimensionless
+data/results/uniform_hours/facility_allocated_delivery.parquet,lon,float64,degrees east
+data/results/uniform_hours/facility_allocated_delivery.parquet,lat,float64,degrees north
+data/results/uniform_hours/facility_allocated_delivery.parquet,iso3,str,ISO 3166-1 alpha-3
+data/results/uniform_hours/project_allocated_supply.parquet,boundary_case,str,category
+data/results/uniform_hours/project_allocated_supply.parquet,technology_imputation,str,category
+data/results/uniform_hours/project_allocated_supply.parquet,supply_id,str,identifier
+data/results/uniform_hours/project_allocated_supply.parquet,actual_gross_kg_y,float64,kg H2 yr-1
+data/results/uniform_hours/project_allocated_supply.parquet,actual_net_kg_y,float64,kg H2 yr-1
+data/results/uniform_hours/project_allocated_supply.parquet,actual_net_to_gross_ratio,float64,dimensionless
+data/results/uniform_hours/project_allocated_supply.parquet,available_kg_y,float64,kg H2 yr-1
+data/results/uniform_hours/project_allocated_supply.parquet,rho,float64,dimensionless
+data/results/uniform_hours/project_allocated_supply.parquet,unused_kg_y,float64,kg H2 yr-1
+data/results/uniform_hours/project_allocated_supply.parquet,utilization,float64,dimensionless
+data/results/uniform_hours/project_allocated_supply.parquet,lon,float64,degrees east
+data/results/uniform_hours/project_allocated_supply.parquet,lat,float64,degrees north
+data/results/uniform_hours/project_allocated_supply.parquet,iso3,str,ISO 3166-1 alpha-3
+data/results/uniform_hours/allocated_connections.parquet,boundary_case,str,category
+data/results/uniform_hours/allocated_connections.parquet,technology_imputation,str,category
+data/results/uniform_hours/allocated_connections.parquet,candidate_id,str,identifier
+data/results/uniform_hours/allocated_connections.parquet,supply_id,str,identifier
+data/results/uniform_hours/allocated_connections.parquet,demand_id,str,identifier
+data/results/uniform_hours/allocated_connections.parquet,mode,str,category
+data/results/uniform_hours/allocated_connections.parquet,net_kg_y,float64,kg H2 yr-1
+data/results/uniform_hours/allocated_connections.parquet,gross_kg_y,float64,kg H2 yr-1
+data/results/uniform_hours/allocated_connections.parquet,annual_true_loss_kg_y,float64,kg H2 yr-1
+data/results/uniform_hours/allocated_connections.parquet,annual_production_usd2024_y,float64,2024 USD yr-1
+data/results/uniform_hours/allocated_connections.parquet,annual_transport_usd2024_y,float64,2024 USD yr-1
+data/results/uniform_hours/allocated_connections.parquet,annual_complete_usd2024_y,float64,2024 USD yr-1
+data/results/uniform_hours/allocated_cost_components.parquet,boundary_case,str,category
+data/results/uniform_hours/allocated_cost_components.parquet,technology_imputation,str,category
+data/results/uniform_hours/allocated_cost_components.parquet,candidate_id,str,identifier
+data/results/uniform_hours/allocated_cost_components.parquet,supply_id,str,identifier
+data/results/uniform_hours/allocated_cost_components.parquet,demand_id,str,identifier
+data/results/uniform_hours/allocated_cost_components.parquet,component_index,int64,index
+data/results/uniform_hours/allocated_cost_components.parquet,component,str,category
+data/results/uniform_hours/allocated_cost_components.parquet,annual_usd2024_y,float64,2024 USD yr-1
+data/results/uniform_hours/allocated_cost_components.parquet,net_kg_y,float64,kg H2 yr-1
+data/results/uniform_hours/allocated_cost_components.parquet,usd2024_per_net_kg,float64,2024 USD per kg H2
+data/results/pipeline_capital/facility_allocated_delivery.parquet,boundary_case,str,category
+data/results/pipeline_capital/facility_allocated_delivery.parquet,technology_imputation,str,category
+data/results/pipeline_capital/facility_allocated_delivery.parquet,demand_id,str,identifier
+data/results/pipeline_capital/facility_allocated_delivery.parquet,actual_net_kg_y,float64,kg H2 yr-1
+data/results/pipeline_capital/facility_allocated_delivery.parquet,annual_complete_usd2024,float64,2024 USD yr-1
+data/results/pipeline_capital/facility_allocated_delivery.parquet,average_delivery_usd2024_kg,float64,2024 USD per kg H2
+data/results/pipeline_capital/facility_allocated_delivery.parquet,demand_cap_kg_y,float64,kg H2 yr-1
+data/results/pipeline_capital/facility_allocated_delivery.parquet,service_status,str,category
+data/results/pipeline_capital/facility_allocated_delivery.parquet,unserved_kg_y,float64,kg H2 yr-1
+data/results/pipeline_capital/facility_allocated_delivery.parquet,selected_net_kg_y,float64,kg H2 yr-1
+data/results/pipeline_capital/facility_allocated_delivery.parquet,selected_average_usd2024_kg,float64,2024 USD per kg H2
+data/results/pipeline_capital/facility_allocated_delivery.parquet,annual_transport_usd2024_y,float64,2024 USD yr-1
+data/results/pipeline_capital/facility_allocated_delivery.parquet,annual_production_usd2024_y,float64,2024 USD yr-1
+data/results/pipeline_capital/facility_allocated_delivery.parquet,actual_minus_selected_usd2024_kg,float64,2024 USD per kg H2
+data/results/pipeline_capital/facility_allocated_delivery.parquet,actual_minus_selected_relative,float64,dimensionless
+data/results/pipeline_capital/facility_allocated_delivery.parquet,lon,float64,degrees east
+data/results/pipeline_capital/facility_allocated_delivery.parquet,lat,float64,degrees north
+data/results/pipeline_capital/facility_allocated_delivery.parquet,iso3,str,ISO 3166-1 alpha-3
+data/results/pipeline_capital/project_allocated_supply.parquet,boundary_case,str,category
+data/results/pipeline_capital/project_allocated_supply.parquet,technology_imputation,str,category
+data/results/pipeline_capital/project_allocated_supply.parquet,supply_id,str,identifier
+data/results/pipeline_capital/project_allocated_supply.parquet,actual_gross_kg_y,float64,kg H2 yr-1
+data/results/pipeline_capital/project_allocated_supply.parquet,actual_net_kg_y,float64,kg H2 yr-1
+data/results/pipeline_capital/project_allocated_supply.parquet,actual_net_to_gross_ratio,float64,dimensionless
+data/results/pipeline_capital/project_allocated_supply.parquet,available_kg_y,float64,kg H2 yr-1
+data/results/pipeline_capital/project_allocated_supply.parquet,rho,float64,dimensionless
+data/results/pipeline_capital/project_allocated_supply.parquet,unused_kg_y,float64,kg H2 yr-1
+data/results/pipeline_capital/project_allocated_supply.parquet,utilization,float64,dimensionless
+data/results/pipeline_capital/project_allocated_supply.parquet,lon,float64,degrees east
+data/results/pipeline_capital/project_allocated_supply.parquet,lat,float64,degrees north
+data/results/pipeline_capital/project_allocated_supply.parquet,iso3,str,ISO 3166-1 alpha-3
+data/results/pipeline_capital/allocated_connections.parquet,boundary_case,str,category
+data/results/pipeline_capital/allocated_connections.parquet,technology_imputation,str,category
+data/results/pipeline_capital/allocated_connections.parquet,candidate_id,str,identifier
+data/results/pipeline_capital/allocated_connections.parquet,supply_id,str,identifier
+data/results/pipeline_capital/allocated_connections.parquet,demand_id,str,identifier
+data/results/pipeline_capital/allocated_connections.parquet,mode,str,category
+data/results/pipeline_capital/allocated_connections.parquet,net_kg_y,float64,kg H2 yr-1
+data/results/pipeline_capital/allocated_connections.parquet,gross_kg_y,float64,kg H2 yr-1
+data/results/pipeline_capital/allocated_connections.parquet,annual_true_loss_kg_y,float64,kg H2 yr-1
+data/results/pipeline_capital/allocated_connections.parquet,annual_production_usd2024_y,float64,2024 USD yr-1
+data/results/pipeline_capital/allocated_connections.parquet,annual_transport_usd2024_y,float64,2024 USD yr-1
+data/results/pipeline_capital/allocated_connections.parquet,annual_complete_usd2024_y,float64,2024 USD yr-1
+data/results/pipeline_capital/allocated_cost_components.parquet,boundary_case,str,category
+data/results/pipeline_capital/allocated_cost_components.parquet,technology_imputation,str,category
+data/results/pipeline_capital/allocated_cost_components.parquet,candidate_id,str,identifier
+data/results/pipeline_capital/allocated_cost_components.parquet,supply_id,str,identifier
+data/results/pipeline_capital/allocated_cost_components.parquet,demand_id,str,identifier
+data/results/pipeline_capital/allocated_cost_components.parquet,component_index,int64,index
+data/results/pipeline_capital/allocated_cost_components.parquet,component,str,category
+data/results/pipeline_capital/allocated_cost_components.parquet,annual_usd2024_y,float64,2024 USD yr-1
+data/results/pipeline_capital/allocated_cost_components.parquet,net_kg_y,float64,kg H2 yr-1
+data/results/pipeline_capital/allocated_cost_components.parquet,usd2024_per_net_kg,float64,2024 USD per kg H2
+data/results/pipeline_distance/facility_allocated_delivery.parquet,boundary_case,str,category
+data/results/pipeline_distance/facility_allocated_delivery.parquet,technology_imputation,str,category
+data/results/pipeline_distance/facility_allocated_delivery.parquet,demand_id,str,identifier
+data/results/pipeline_distance/facility_allocated_delivery.parquet,actual_net_kg_y,float64,kg H2 yr-1
+data/results/pipeline_distance/facility_allocated_delivery.parquet,annual_complete_usd2024,float64,2024 USD yr-1
+data/results/pipeline_distance/facility_allocated_delivery.parquet,average_delivery_usd2024_kg,float64,2024 USD per kg H2
+data/results/pipeline_distance/facility_allocated_delivery.parquet,demand_cap_kg_y,float64,kg H2 yr-1
+data/results/pipeline_distance/facility_allocated_delivery.parquet,service_status,str,category
+data/results/pipeline_distance/facility_allocated_delivery.parquet,unserved_kg_y,float64,kg H2 yr-1
+data/results/pipeline_distance/facility_allocated_delivery.parquet,selected_net_kg_y,float64,kg H2 yr-1
+data/results/pipeline_distance/facility_allocated_delivery.parquet,selected_average_usd2024_kg,float64,2024 USD per kg H2
+data/results/pipeline_distance/facility_allocated_delivery.parquet,annual_transport_usd2024_y,float64,2024 USD yr-1
+data/results/pipeline_distance/facility_allocated_delivery.parquet,annual_production_usd2024_y,float64,2024 USD yr-1
+data/results/pipeline_distance/facility_allocated_delivery.parquet,actual_minus_selected_usd2024_kg,float64,2024 USD per kg H2
+data/results/pipeline_distance/facility_allocated_delivery.parquet,actual_minus_selected_relative,float64,dimensionless
+data/results/pipeline_distance/facility_allocated_delivery.parquet,lon,float64,degrees east
+data/results/pipeline_distance/facility_allocated_delivery.parquet,lat,float64,degrees north
+data/results/pipeline_distance/facility_allocated_delivery.parquet,iso3,str,ISO 3166-1 alpha-3
+data/results/pipeline_distance/project_allocated_supply.parquet,boundary_case,str,category
+data/results/pipeline_distance/project_allocated_supply.parquet,technology_imputation,str,category
+data/results/pipeline_distance/project_allocated_supply.parquet,supply_id,str,identifier
+data/results/pipeline_distance/project_allocated_supply.parquet,actual_gross_kg_y,float64,kg H2 yr-1
+data/results/pipeline_distance/project_allocated_supply.parquet,actual_net_kg_y,float64,kg H2 yr-1
+data/results/pipeline_distance/project_allocated_supply.parquet,actual_net_to_gross_ratio,float64,dimensionless
+data/results/pipeline_distance/project_allocated_supply.parquet,available_kg_y,float64,kg H2 yr-1
+data/results/pipeline_distance/project_allocated_supply.parquet,rho,float64,dimensionless
+data/results/pipeline_distance/project_allocated_supply.parquet,unused_kg_y,float64,kg H2 yr-1
+data/results/pipeline_distance/project_allocated_supply.parquet,utilization,float64,dimensionless
+data/results/pipeline_distance/project_allocated_supply.parquet,lon,float64,degrees east
+data/results/pipeline_distance/project_allocated_supply.parquet,lat,float64,degrees north
+data/results/pipeline_distance/project_allocated_supply.parquet,iso3,str,ISO 3166-1 alpha-3
+data/results/pipeline_distance/allocated_connections.parquet,boundary_case,str,category
+data/results/pipeline_distance/allocated_connections.parquet,technology_imputation,str,category
+data/results/pipeline_distance/allocated_connections.parquet,candidate_id,str,identifier
+data/results/pipeline_distance/allocated_connections.parquet,supply_id,str,identifier
+data/results/pipeline_distance/allocated_connections.parquet,demand_id,str,identifier
+data/results/pipeline_distance/allocated_connections.parquet,mode,str,category
+data/results/pipeline_distance/allocated_connections.parquet,net_kg_y,float64,kg H2 yr-1
+data/results/pipeline_distance/allocated_connections.parquet,gross_kg_y,float64,kg H2 yr-1
+data/results/pipeline_distance/allocated_connections.parquet,annual_true_loss_kg_y,float64,kg H2 yr-1
+data/results/pipeline_distance/allocated_connections.parquet,annual_production_usd2024_y,float64,2024 USD yr-1
+data/results/pipeline_distance/allocated_connections.parquet,annual_transport_usd2024_y,float64,2024 USD yr-1
+data/results/pipeline_distance/allocated_connections.parquet,annual_complete_usd2024_y,float64,2024 USD yr-1
+data/results/pipeline_distance/allocated_cost_components.parquet,boundary_case,str,category
+data/results/pipeline_distance/allocated_cost_components.parquet,technology_imputation,str,category
+data/results/pipeline_distance/allocated_cost_components.parquet,candidate_id,str,identifier
+data/results/pipeline_distance/allocated_cost_components.parquet,supply_id,str,identifier
+data/results/pipeline_distance/allocated_cost_components.parquet,demand_id,str,identifier
+data/results/pipeline_distance/allocated_cost_components.parquet,component_index,int64,index
+data/results/pipeline_distance/allocated_cost_components.parquet,component,str,category
+data/results/pipeline_distance/allocated_cost_components.parquet,annual_usd2024_y,float64,2024 USD yr-1
+data/results/pipeline_distance/allocated_cost_components.parquet,net_kg_y,float64,kg H2 yr-1
+data/results/pipeline_distance/allocated_cost_components.parquet,usd2024_per_net_kg,float64,2024 USD per kg H2
+data/results/pipeline_joint/facility_allocated_delivery.parquet,boundary_case,str,category
+data/results/pipeline_joint/facility_allocated_delivery.parquet,technology_imputation,str,category
+data/results/pipeline_joint/facility_allocated_delivery.parquet,demand_id,str,identifier
+data/results/pipeline_joint/facility_allocated_delivery.parquet,actual_net_kg_y,float64,kg H2 yr-1
+data/results/pipeline_joint/facility_allocated_delivery.parquet,annual_complete_usd2024,float64,2024 USD yr-1
+data/results/pipeline_joint/facility_allocated_delivery.parquet,average_delivery_usd2024_kg,float64,2024 USD per kg H2
+data/results/pipeline_joint/facility_allocated_delivery.parquet,demand_cap_kg_y,float64,kg H2 yr-1
+data/results/pipeline_joint/facility_allocated_delivery.parquet,service_status,str,category
+data/results/pipeline_joint/facility_allocated_delivery.parquet,unserved_kg_y,float64,kg H2 yr-1
+data/results/pipeline_joint/facility_allocated_delivery.parquet,selected_net_kg_y,float64,kg H2 yr-1
+data/results/pipeline_joint/facility_allocated_delivery.parquet,selected_average_usd2024_kg,float64,2024 USD per kg H2
+data/results/pipeline_joint/facility_allocated_delivery.parquet,annual_transport_usd2024_y,float64,2024 USD yr-1
+data/results/pipeline_joint/facility_allocated_delivery.parquet,annual_production_usd2024_y,float64,2024 USD yr-1
+data/results/pipeline_joint/facility_allocated_delivery.parquet,actual_minus_selected_usd2024_kg,float64,2024 USD per kg H2
+data/results/pipeline_joint/facility_allocated_delivery.parquet,actual_minus_selected_relative,float64,dimensionless
+data/results/pipeline_joint/facility_allocated_delivery.parquet,lon,float64,degrees east
+data/results/pipeline_joint/facility_allocated_delivery.parquet,lat,float64,degrees north
+data/results/pipeline_joint/facility_allocated_delivery.parquet,iso3,str,ISO 3166-1 alpha-3
+data/results/pipeline_joint/project_allocated_supply.parquet,boundary_case,str,category
+data/results/pipeline_joint/project_allocated_supply.parquet,technology_imputation,str,category
+data/results/pipeline_joint/project_allocated_supply.parquet,supply_id,str,identifier
+data/results/pipeline_joint/project_allocated_supply.parquet,actual_gross_kg_y,float64,kg H2 yr-1
+data/results/pipeline_joint/project_allocated_supply.parquet,actual_net_kg_y,float64,kg H2 yr-1
+data/results/pipeline_joint/project_allocated_supply.parquet,actual_net_to_gross_ratio,float64,dimensionless
+data/results/pipeline_joint/project_allocated_supply.parquet,available_kg_y,float64,kg H2 yr-1
+data/results/pipeline_joint/project_allocated_supply.parquet,rho,float64,dimensionless
+data/results/pipeline_joint/project_allocated_supply.parquet,unused_kg_y,float64,kg H2 yr-1
+data/results/pipeline_joint/project_allocated_supply.parquet,utilization,float64,dimensionless
+data/results/pipeline_joint/project_allocated_supply.parquet,lon,float64,degrees east
+data/results/pipeline_joint/project_allocated_supply.parquet,lat,float64,degrees north
+data/results/pipeline_joint/project_allocated_supply.parquet,iso3,str,ISO 3166-1 alpha-3
+data/results/pipeline_joint/allocated_connections.parquet,boundary_case,str,category
+data/results/pipeline_joint/allocated_connections.parquet,technology_imputation,str,category
+data/results/pipeline_joint/allocated_connections.parquet,candidate_id,str,identifier
+data/results/pipeline_joint/allocated_connections.parquet,supply_id,str,identifier
+data/results/pipeline_joint/allocated_connections.parquet,demand_id,str,identifier
+data/results/pipeline_joint/allocated_connections.parquet,mode,str,category
+data/results/pipeline_joint/allocated_connections.parquet,net_kg_y,float64,kg H2 yr-1
+data/results/pipeline_joint/allocated_connections.parquet,gross_kg_y,float64,kg H2 yr-1
+data/results/pipeline_joint/allocated_connections.parquet,annual_true_loss_kg_y,float64,kg H2 yr-1
+data/results/pipeline_joint/allocated_connections.parquet,annual_production_usd2024_y,float64,2024 USD yr-1
+data/results/pipeline_joint/allocated_connections.parquet,annual_transport_usd2024_y,float64,2024 USD yr-1
+data/results/pipeline_joint/allocated_connections.parquet,annual_complete_usd2024_y,float64,2024 USD yr-1
+data/results/pipeline_joint/allocated_cost_components.parquet,boundary_case,str,category
+data/results/pipeline_joint/allocated_cost_components.parquet,technology_imputation,str,category
+data/results/pipeline_joint/allocated_cost_components.parquet,candidate_id,str,identifier
+data/results/pipeline_joint/allocated_cost_components.parquet,supply_id,str,identifier
+data/results/pipeline_joint/allocated_cost_components.parquet,demand_id,str,identifier
+data/results/pipeline_joint/allocated_cost_components.parquet,component_index,int64,index
+data/results/pipeline_joint/allocated_cost_components.parquet,component,str,category
+data/results/pipeline_joint/allocated_cost_components.parquet,annual_usd2024_y,float64,2024 USD yr-1
+data/results/pipeline_joint/allocated_cost_components.parquet,net_kg_y,float64,kg H2 yr-1
+data/results/pipeline_joint/allocated_cost_components.parquet,usd2024_per_net_kg,float64,2024 USD per kg H2
+data/results/baseline/project_production.parquet,technology_imputation,str,category
+data/results/baseline/project_production.parquet,supply_id,str,identifier
+data/results/baseline/project_production.parquet,technology_effective,str,category
+data/results/baseline/project_production.parquet,iso3,str,ISO 3166-1 alpha-3
+data/results/baseline/project_production.parquet,lon,float64,degrees east
+data/results/baseline/project_production.parquet,lat,float64,degrees north
+data/results/baseline/project_production.parquet,input_gross_kg_y,float64,kg H2 yr-1
+data/results/baseline/project_production.parquet,plant_gate_kg_y,float64,kg H2 yr-1
+data/results/baseline/project_production.parquet,model_available_kg_y,float64,kg H2 yr-1
+data/results/baseline/project_production.parquet,annual_total_cost_usd2024_y,float64,2024 USD yr-1
+data/results/baseline/project_production.parquet,lcoh_full_usd2024_kg,float64,2024 USD per kg H2
+data/results/baseline/production_cost_components.parquet,technology_imputation,str,category
+data/results/baseline/production_cost_components.parquet,supply_id,str,identifier
+data/results/baseline/production_cost_components.parquet,component,str,category
+data/results/baseline/production_cost_components.parquet,annual_cost_usd2024_y,float64,2024 USD yr-1
+data/results/baseline/production_cost_components.parquet,denominator_kg_y,float64,kg H2 yr-1
+data/results/baseline/production_cost_components.parquet,unit_cost_usd2024_kg,float64,2024 USD per kg H2
+data/results/uniform_hours/project_production.parquet,technology_imputation,str,category
+data/results/uniform_hours/project_production.parquet,supply_id,str,identifier
+data/results/uniform_hours/project_production.parquet,technology_effective,str,category
+data/results/uniform_hours/project_production.parquet,iso3,str,ISO 3166-1 alpha-3
+data/results/uniform_hours/project_production.parquet,lon,float64,degrees east
+data/results/uniform_hours/project_production.parquet,lat,float64,degrees north
+data/results/uniform_hours/project_production.parquet,input_gross_kg_y,float64,kg H2 yr-1
+data/results/uniform_hours/project_production.parquet,plant_gate_kg_y,float64,kg H2 yr-1
+data/results/uniform_hours/project_production.parquet,model_available_kg_y,float64,kg H2 yr-1
+data/results/uniform_hours/project_production.parquet,annual_total_cost_usd2024_y,float64,2024 USD yr-1
+data/results/uniform_hours/project_production.parquet,lcoh_full_usd2024_kg,float64,2024 USD per kg H2
+data/results/uniform_hours/production_cost_components.parquet,technology_imputation,str,category
+data/results/uniform_hours/production_cost_components.parquet,supply_id,str,identifier
+data/results/uniform_hours/production_cost_components.parquet,component,str,category
+data/results/uniform_hours/production_cost_components.parquet,annual_cost_usd2024_y,float64,2024 USD yr-1
+data/results/uniform_hours/production_cost_components.parquet,denominator_kg_y,float64,kg H2 yr-1
+data/results/uniform_hours/production_cost_components.parquet,unit_cost_usd2024_kg,float64,2024 USD per kg H2
+data/results/pipeline_joint/bilateral_reference_costs.parquet,technology_imputation,str,category
+data/results/pipeline_joint/bilateral_reference_costs.parquet,technology_case,str,category
+data/results/pipeline_joint/bilateral_reference_costs.parquet,boundary_case,str,category
+data/results/pipeline_joint/bilateral_reference_costs.parquet,demand_id,str,identifier
+data/results/pipeline_joint/bilateral_reference_costs.parquet,q_ref_net_kg_y,int64,kg H2 yr-1
+data/results/pipeline_joint/bilateral_reference_costs.parquet,stable_key,str,identifier
+data/results/pipeline_joint/bilateral_reference_costs.parquet,unresolved_count,int64,count
+data/results/pipeline_joint/bilateral_reference_costs.parquet,minimum_certified,int64,boolean (0/1)
+data/results/pipeline_joint/bilateral_reference_costs.parquet,tied_recovery_certified,int64,boolean (0/1)
+data/results/pipeline_joint/bilateral_reference_costs.parquet,supply_id,str,identifier
+data/results/pipeline_joint/bilateral_reference_costs.parquet,reference_cost_status,str,category
+data/results/pipeline_joint/bilateral_reference_costs.parquet,reference_cost_usd2024_kg,float64,2024 USD per kg H2
+data/results/pipeline_joint/bilateral_reference_costs.parquet,least_cost_candidate_id,str,identifier
+data/results/pipeline_joint/bilateral_reference_costs.parquet,tied_minimum_count,int64,count
+data/results/pipeline_joint/bilateral_reference_costs.parquet,minimum_tied_recovery,float64,dimensionless
+data/results/pipeline_joint/bilateral_reference_costs.parquet,annual_transport_usd2024_y,float64,2024 USD yr-1
+data/results/pipeline_joint/bilateral_reference_costs.parquet,upstream_hydrogen_kg_y,float64,kg H2 yr-1
+data/results/pipeline_joint/bilateral_reference_costs.parquet,net_delivery_kg_y,float64,kg H2 yr-1
+data/results/pipeline_joint/facility_reference_costs.parquet,technology_imputation,str,category
+data/results/pipeline_joint/facility_reference_costs.parquet,technology_case,str,category
+data/results/pipeline_joint/facility_reference_costs.parquet,boundary_case,str,category
+data/results/pipeline_joint/facility_reference_costs.parquet,demand_id,str,identifier
+data/results/pipeline_joint/facility_reference_costs.parquet,q_ref_net_kg_y,int64,kg H2 yr-1
+data/results/pipeline_joint/facility_reference_costs.parquet,reference_cost_status,str,category
+data/results/pipeline_joint/facility_reference_costs.parquet,reference_cost_usd2024_kg,float64,2024 USD per kg H2
+data/results/pipeline_joint/facility_reference_costs.parquet,least_cost_supply_id,str,identifier
+data/results/pipeline_joint/facility_reference_costs.parquet,least_cost_candidate_id,str,identifier
+data/results/pipeline_joint/facility_reference_costs.parquet,tied_minimum_count,int64,count
+data/results/pipeline_joint/facility_reference_costs.parquet,minimum_tied_recovery,float64,dimensionless
+data/results/pipeline_joint/facility_reference_costs.parquet,facility_id,str,identifier
+data/results/pipeline_joint/facility_reference_costs.parquet,facility_name,str,text
+data/results/pipeline_joint/facility_reference_costs.parquet,country_iso3,str,ISO 3166-1 alpha-3
+data/results/pipeline_joint/facility_reference_costs.parquet,sector,str,category
+data/results/pipeline_joint/facility_reference_costs.parquet,process_type,str,category
+data/results/pipeline_joint/facility_reference_costs.parquet,lon,float64,degrees east
+data/results/pipeline_joint/facility_reference_costs.parquet,lat,float64,degrees north
+data/results/pipeline_joint/facility_reference_costs.parquet,model_demand_kg_y,float64,kg H2 yr-1
+data/results/pipeline_joint/facility_reference_costs.parquet,gross_demand_kg_y,float64,kg H2 yr-1

@@ -1,0 +1,13 @@
+from release_paths import release_root
+from dataclasses import asdict
+from reference_scale_search_v6 import EPSILON_I4, fingerprint
+
+def bilateral_record(context, supply_id, result, production_identity, release_id, *, formal):
+    answers = {}
+    for indicator in ('I3', 'I4'):
+        source = result['answers'][indicator]
+        ties = source['co_minima']
+        tie_eta = min((x['route_recovery'] for x in ties), default=None)
+        answers[indicator] = {'status': source['status'], 'certified_minimum_usd2024_kg': source['incumbent_usd2024_kg'] if source['strict_LB_stop_pass'] else None, 'incumbent_usd2024_kg': source['incumbent_usd2024_kg'], 'winner_candidate_id': source['winner_candidate_id'], 'co_minima': ties, 'co_minima_are_evaluated_subset_only_until_certified': not source['co_minimum_efficiency_certified'], 'min_remaining_lower_bound': source['min_remaining_lower_bound'], 'strict_LB_stop_pass': source['strict_LB_stop_pass'], 'epsilon_cost_usd2024_kg': EPSILON_I4, 'co_minimum_efficiency_certified': source['co_minimum_efficiency_certified'], 'co_minimum_route_efficiency_lower_bound': tie_eta if source['co_minimum_efficiency_certified'] else None, 'I5_I6_bilateral_input_certified': source['I5_I6_bilateral_input_certified'], 'pmax_used': False}
+    key = 'BILAT-' + fingerprint({'context': asdict(context), 'supply_id': supply_id})
+    return {'schema': 'V6_DUAL_BILATERAL_REFERENCE_MINIMUM_1', 'stable_key': key, 'context': asdict(context), 'context_stable_key': context.stable_key, 'supply_id': supply_id, 'answers': answers, 'logical_leaf_count': result['logical_leaf_count'], 'attempted_leaf_count': result['attempted_leaf_count'], 'certified_pruned_leaf_count': result['certified_pruned_leaf_count'], 'certified_unreachable_leaf_count': result['certified_unreachable_leaf_count'], 'unvisited_leaves': result['certified_pruned_leaf_count'], 'unresolved': result['unresolved'], 'domain_manifest_sha256': result['domain_manifest_sha256'], 'evaluated_sequence_sha256': result['evaluated_sequence_sha256'], 'winner_evidence': result['winner_evidence'], 'component_exclusion_certificates': result['component_exclusion_certificates'], 'production_input_identity': production_identity, 'execution_release_id': release_id, 'formal_global_science': bool(formal), 'domain_scope': 'COMPLETE_STAGE1_DOMAIN' if formal else 'REGISTERED_REPRESENTATIVE_BATCH', 'epsilon_cost_usd2024_kg': EPSILON_I4, 'old_LB_or_cost_used': False, 'cost_model': 'FIXED_REFERENCE_SCALE_RAW_PROXY_ROAD_EXACT_MARNET', 'stop_certificate': 'CURRENT_RAW_RELAXED_CORE_ADMISSIBLE_LB', 'timing': result['timing']}

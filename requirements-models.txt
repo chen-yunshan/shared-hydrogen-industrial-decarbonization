@@ -1,0 +1,10 @@
+-r requirements.txt
+networkit==11.2.1
+networkx==3.6.1
+shapely==2.1.2
+pyproj==3.7.2
+geopandas==1.1.4
+highspy==1.15.1
+PyYAML==6.0.3
+requests==2.34.2
+psutil==7.2.2

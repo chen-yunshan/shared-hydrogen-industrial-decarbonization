@@ -1,0 +1,29 @@
+{
+  "motor_design_floor_kw": 0.75,
+  "pressure_pairs_bar_abs": [
+    [
+      20,
+      30
+    ],
+    [
+      7,
+      30
+    ],
+    [
+      30,
+      68.901
+    ],
+    [
+      20,
+      68.901
+    ],
+    [
+      7,
+      68.901
+    ]
+  ],
+  "anchor_source_url": "https://d3pcsg2wjq9izr.cloudfront.net/files/77799/download/480349/7.pdf",
+  "anchor_source_page_one_based": 9,
+  "classification": "Minimum motor rating with annual duty adjustment",
+  "release_id": "compressor-duty-model"
+}

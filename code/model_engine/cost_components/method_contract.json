@@ -1,0 +1,25 @@
+{
+  "functional_unit": "kg of pure hydrogen delivered at the industrial facility inlet",
+  "demand_gate_bar_absolute": 30,
+  "production_gate_bar_absolute": 30,
+  "cost_currency": "USD2024",
+  "real_wacc": 0.076,
+  "reference_net_delivery_kg_y": [
+    10000000,
+    30000000,
+    100000000
+  ],
+  "reference_road_distance_factor": 1.3,
+  "reference_pipeline_distance_factor": 1.2,
+  "delivery_cost_formula": "production_cost / route_recovery + annual_transport_cost / net_reference_delivery",
+  "transport_cost_formula": "annual_transport_cost / net_reference_delivery",
+  "cost_comparison_tolerance_usd2024_kg": 2e-07,
+  "reference_supply_projects": 143,
+  "industrial_facilities": 1148,
+  "domestic_boundary": "Same-country sources and facilities with the documented land-service regions",
+  "cross_border_boundary": "International source-facility connections within the same physical and process eligibility rules",
+  "marine_distance": "Shortest navigable route on the archived maritime graph",
+  "equipment": "Integer numbers of complete equipment units",
+  "inputs": "data/reference_model",
+  "parameter_sources": "docs/supplementary_bibliography.json"
+}

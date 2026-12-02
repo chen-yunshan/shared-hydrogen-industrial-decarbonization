@@ -1,0 +1,34 @@
+{
+  "repair_id": "LH2_LIQUEFACTION_CEPCI_2007_2022_REPAIR_V6_1",
+  "source_workbook_sha256": "19074f1d87ecaf3d9e3fd23190131ee14aacc6c9deb1a0b2f83871b8fbe42b91",
+  "source_formula": "H2 Liquefier!D76",
+  "base_cost_year": 2007,
+  "target_cost_year_before_common_reporting_conversion": 2022,
+  "index_numerator_cell": "Feedstock & Utility Prices!Q136",
+  "index_numerator_decimal": "1.7428449380606579",
+  "index_denominator_cell": "Feedstock & Utility Prices!Q154",
+  "index_denominator_decimal": "1.1221700128150363",
+  "reporting_currency": "USD2024",
+  "USD2022_to_USD2024_factor_unchanged": 1.071873,
+  "fields_changed": [
+    "liquefaction_capex",
+    "associated_capital_annuity",
+    "associated_CAPEX_based_fixed_OM",
+    "component_and_chain_totals",
+    "dependent_winner_and_bound_certificates"
+  ],
+  "fields_unchanged": [
+    "mass_flows",
+    "equipment_counts",
+    "sizing",
+    "20_year_liquefaction_life",
+    "0.025_fixed_OM_rate",
+    "energy",
+    "losses",
+    "WACC",
+    "vessels",
+    "ports",
+    "nonliquefaction_component_costs"
+  ],
+  "other_component_source_reconciliation_complete": false
+}

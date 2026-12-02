@@ -1,0 +1,412 @@
+TY  - DATA
+ID  - IEA_PROJECTS_2026
+AU  - International Energy Agency
+TI  - Hydrogen Production and Infrastructure Projects Database
+PY  - 2026
+UR  - https://www.iea.org/data-and-statistics/data-product/hydrogen-production-and-infrastructure-projects-database
+PB  - International Energy Agency
+ET  - June 2026 release
+N1  - Supplementary reference 1
+ER  - 
+
+TY  - RPRT
+ID  - IEA2026GHR
+AU  - International Energy Agency
+TI  - Global Hydrogen Review 2026
+PY  - 2026
+UR  - https://www.iea.org/reports/global-hydrogen-review-2026
+PB  - International Energy Agency
+N1  - Supplementary reference 2
+ER  - 
+
+TY  - DATA
+ID  - CLIMATE_TRACE_DATA_2025
+AU  - Climate TRACE
+TI  - Climate TRACE emissions inventory: chemicals and oil-and-gas-refining source records
+PY  - 2026
+UR  - https://climatetrace.org/data
+ET  - API v7; 2025 data; snapshot retrieved 29 July 2026
+Y2  - 2026/07/29
+N1  - Supplementary reference 3
+ER  - 
+
+TY  - RPRT
+ID  - CLIMATE_TRACE_CHEM_METHOD_2025
+AU  - Crane, Verity
+AU  - Ebri, George
+AU  - Galib, Khandekar Mahammad
+AU  - Underwood, Charlotte
+TI  - Manufacturing and Industrial Processes sector: Chemicals and Pulp (Paper) Emissions
+PY  - 2025
+UR  - https://raw.githubusercontent.com/climatetracecoalition/methodology-documents/c67722d66556b36130d71dbb43680e0cf1f496fe/2025/Manufacturing%20and%20Industrial%20Processes/Chemicals%20and%20Pulp-Paper%20Emissions-ManufacturingandIndustrialProcessesSector-112025.docx.pdf
+PB  - TransitionZero and Climate TRACE
+ET  - November 2025
+N1  - Supplementary reference 4
+ER  - 
+
+TY  - RPRT
+ID  - CLIMATE_TRACE_REFINING_METHOD_2025
+AU  - Wang, Jikai
+AU  - Fallurin, Joseph
+AU  - Peltier, Meghan
+AU  - Conway, TJ
+AU  - Gordon, Deborah
+TI  - Fossil Fuel Operations Sector: Refining Emissions
+PY  - 2025
+UR  - https://raw.githubusercontent.com/climatetracecoalition/methodology-documents/c67722d66556b36130d71dbb43680e0cf1f496fe/2025/Fossil%20Fuel%20Operations/Oil%20and%20Gas%20Refining-FossilFuelOperationsSector-112025.docx.pdf
+PB  - RMI and Climate TRACE
+ET  - November 2025
+N1  - Supplementary reference 5
+ER  - 
+
+TY  - DATA
+ID  - GEM_GIST_2026
+AU  - Global Energy Monitor
+TI  - Global Iron and Steel Tracker
+PY  - 2026
+UR  - https://globalenergymonitor.org/projects/global-iron-and-steel-tracker/
+ET  - March 2026, version 1
+N1  - Supplementary reference 6
+ER  - 
+
+TY  - RPRT
+ID  - WORLDSTEEL_2026
+AU  - World Steel Association
+TI  - World Steel in Figures 2026
+PY  - 2026
+UR  - https://worldsteel.org/data/world-steel-in-figures/world-steel-in-figures-2026/
+PB  - World Steel Association
+N1  - Supplementary reference 7
+ER  - 
+
+TY  - RPRT
+ID  - IEA_GHR2024
+AU  - International Energy Agency
+TI  - Global Hydrogen Review 2024
+PY  - 2024
+UR  - https://www.iea.org/reports/global-hydrogen-review-2024
+PB  - International Energy Agency
+N1  - Supplementary reference 8
+ER  - 
+
+TY  - RPRT
+ID  - IEA_GHR2025
+AU  - International Energy Agency
+TI  - Global Hydrogen Review 2025
+PY  - 2025
+UR  - https://www.iea.org/reports/global-hydrogen-review-2025
+PB  - International Energy Agency
+N1  - Supplementary reference 9
+ER  - 
+
+TY  - RPRT
+ID  - NREL_CAPITAL_2024
+AU  - Penev, Michael
+AU  - Gilbert, Andrew
+AU  - Rustagi, Neha
+AU  - Kee, Jamie
+AU  - Koleva, Mariya
+AU  - Chung, Mark
+TI  - Capital Structure for Techno-Economic Analysis of Hydrogen Projects
+PY  - 2024
+UR  - https://doi.org/10.2172/2397248
+DO  - 10.2172/2397248
+PB  - National Renewable Energy Laboratory
+N1  - Supplementary reference 10
+ER  - 
+
+TY  - ELEC
+ID  - DOE_ALK_TARGETS
+AU  - U.S. Department of Energy
+TI  - Technical Targets for Liquid Alkaline Electrolysis
+PY  - 2026
+UR  - https://www.energy.gov/cmei/fuels/technical-targets-liquid-alkaline-electrolysis
+N1  - Supplementary reference 11
+ER  - 
+
+TY  - RPRT
+ID  - DOE_PEM24005
+AU  - Hubert, McKenzie
+AU  - Peterson, David
+AU  - Miller, Eric
+AU  - Vickers, James
+AU  - Mow, Rachel
+AU  - Howe, Campbell
+TI  - Clean Hydrogen Production Cost Scenarios with PEM Electrolyzer Technology
+PY  - 2024
+UR  - https://www.hydrogen.energy.gov/docs/hydrogenprogramlibraries/pdfs/24005-clean-hydrogen-production-cost-pem-electrolyzer.pdf
+PB  - U.S. Department of Energy
+N1  - Supplementary reference 12
+ER  - 
+
+TY  - ELEC
+ID  - DOE_SOEC_TARGETS
+AU  - U.S. Department of Energy
+TI  - Technical Targets for High Temperature Electrolysis
+PY  - 2026
+UR  - https://www.energy.gov/cmei/fuels/technical-targets-high-temperature-electrolysis
+N1  - Supplementary reference 13
+ER  - 
+
+TY  - COMP
+ID  - HDSAM_55
+AU  - Elgowainy, Amgad
+AU  - Reddi, Krishna
+AU  - Poudel, Sajag
+AU  - Tanveer, Sheik
+AU  - Fang, Zilong
+TI  - Hydrogen Delivery Scenario Analysis Model (HDSAM)
+PY  - 2025
+UR  - https://hdsam.es.anl.gov/index.php?content=hdsam
+PB  - Argonne National Laboratory
+ET  - 5.5
+N1  - Supplementary reference 14
+ER  - 
+
+TY  - RPRT
+ID  - IRENA_LCOE_2024
+AU  - International Renewable Energy Agency
+TI  - Renewable power generation costs in 2024
+PY  - 2025
+UR  - https://www.irena.org/Publications/2025/Jun/Renewable-Power-Generation-Costs-in-2024
+PB  - International Renewable Energy Agency
+N1  - Supplementary reference 15
+ER  - 
+
+TY  - COMP
+ID  - HCSAM_10
+AU  - Elgowainy, Amgad
+AU  - Reddi, Krishna
+AU  - Poudel, Sajag
+AU  - Tanveer, Sheik
+AU  - Fang, Zilong
+AU  - Lee, Kyuha
+TI  - Hydrogen Carrier Scenario Analysis Model (HCSAM)
+PY  - 2024
+UR  - https://hdsam.es.anl.gov/index.php?content=hcsam
+PB  - Argonne National Laboratory
+ET  - 1.0 (2024 beta)
+N1  - Supplementary reference 16
+ER  - 
+
+TY  - RPRT
+ID  - JRC_DELIVERY_2022
+AU  - Ortiz Cebolla, Rafael
+AU  - Dolci, Francesco
+AU  - Weidner, Eveline
+TI  - Assessment of Hydrogen Delivery Options: Feasibility of Transport of Green Hydrogen within Europe
+PY  - 2022
+DO  - 10.2760/869085
+UR  - https://publications.jrc.ec.europa.eu/repository/handle/JRC130442
+PB  - Publications Office of the European Union
+N1  - Supplementary reference 17
+ER  - 
+
+TY  - JOUR
+ID  - HURSKAINEN_2020
+AU  - Hurskainen, Markus
+AU  - Ihonen, Jari
+TI  - Techno-economic feasibility of road transport of hydrogen using liquid organic hydrogen carriers
+PY  - 2020
+JO  - International Journal of Hydrogen Energy
+VL  - 45
+IS  - 56
+SP  - 32098–32112
+DO  - 10.1016/j.ijhydene.2020.08.186
+UR  - https://doi.org/10.1016/j.ijhydene.2020.08.186
+N1  - Supplementary reference 18
+ER  - 
+
+TY  - JOUR
+ID  - HAMPP_2023
+AU  - Hampp, Johannes
+AU  - Düren, Michael
+AU  - Brown, Tom
+TI  - Import options for chemical energy carriers from renewable sources to Germany
+PY  - 2023
+JO  - PLOS ONE
+VL  - 18
+IS  - 2
+SP  - e0262340
+DO  - 10.1371/journal.pone.0281380
+UR  - https://doi.org/10.1371/journal.pone.0281380
+N1  - Supplementary reference 19
+ER  - 
+
+TY  - JOUR
+ID  - HAMPP_CORRECTION_2025
+AU  - Hampp, Johannes
+AU  - Düren, Michael
+AU  - Brown, Tom
+TI  - Correction: Import options for chemical energy carriers from renewable sources to Germany
+PY  - 2025
+JO  - PLOS ONE
+VL  - 20
+IS  - 1
+SP  - e0314578
+DO  - 10.1371/journal.pone.0314578
+UR  - https://doi.org/10.1371/journal.pone.0314578
+N1  - Supplementary reference 20
+ER  - 
+
+TY  - DATA
+ID  - OSM_ROAD_DATA
+AU  - OpenStreetMap contributors
+TI  - OpenStreetMap road data
+PY  - 2025
+UR  - https://www.openstreetmap.org/copyright
+ET  - 2025 source archive
+N1  - Supplementary reference 21
+ER  - 
+
+TY  - COMP
+ID  - SEAROUTE
+AU  - Eurostat
+TI  - SeaRoute: Compute shortest maritime routes between ports
+UR  - https://github.com/eurostat/searoute
+Y2  - 2026/11/12
+N1  - Supplementary reference 22
+ER  - 
+
+TY  - DATA
+ID  - NGA_WPI
+AU  - National Geospatial-Intelligence Agency
+TI  - World Port Index (Publication 150)
+UR  - https://msi.nga.mil/Publications/WPI
+Y2  - 2026/06/16
+N1  - Supplementary reference 23
+ER  - 
+
+TY  - JOUR
+ID  - COLLIS_2022
+AU  - Collis, Jason
+AU  - Schomäcker, Reinhard
+TI  - Determining the Production and Transport Cost for H2 on a Global Scale
+PY  - 2022
+JO  - Frontiers in Energy Research
+VL  - 10
+DO  - 10.3389/fenrg.2022.909298
+UR  - https://doi.org/10.3389/fenrg.2022.909298
+SP  - 909298
+N1  - Supplementary reference 24
+ER  - 
+
+TY  - JOUR
+ID  - ALANAZI_2025
+AU  - Alanazi, Khalid
+AU  - Mittal, Shivika
+AU  - Hawkes, Adam
+AU  - Shah, Nilay
+TI  - Renewable hydrogen trade in a global decarbonised energy system
+PY  - 2025
+JO  - International Journal of Hydrogen Energy
+VL  - 101
+SP  - 712-730
+DO  - 10.1016/j.ijhydene.2024.12.452
+UR  - https://doi.org/10.1016/j.ijhydene.2024.12.452
+N1  - Supplementary reference 25
+ER  - 
+
+TY  - ELEC
+ID  - CEEC_SONGYUAN_2025
+AU  - China Energy Engineering Corporation
+TI  - Phase I commissioning announcement for the Songyuan integrated green hydrogen, ammonia and methanol project (in Chinese)
+PY  - 2025
+UR  - https://www.ztpc.ceec.net.cn/art/2025/12/16/art_12773_2515657.html
+PB  - China Energy Engineering Corporation
+N1  - Supplementary reference 26
+LA  - Chinese
+N1  - Original Chinese title: 松原绿色氢氨醇一体化项目一期投产公告
+ER  - 
+
+TY  - ELEC
+ID  - PIB_JORHAT_2022
+AU  - Government of India, Ministry of Petroleum and Natural Gas
+TI  - India’s first pure green hydrogen plant commissioned in Jorhat
+PY  - 2022
+UR  - https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1818482&lang=2&reg=48
+PB  - Government of India, Ministry of Petroleum and Natural Gas
+N1  - Supplementary reference 27
+ER  - 
+
+TY  - ELEC
+ID  - OILINDIA_JORHAT
+AU  - Oil India Limited
+TI  - Green Hydrogen Path
+UR  - https://www.oil-india.com/integrated-energy-company/green_hydrogen
+PB  - Oil India Limited
+Y2  - 2026/11/23
+N1  - Supplementary reference 28
+ER  - 
+
+TY  - ELEC
+ID  - SINOPEC_KUQA
+AU  - Sinopec
+TI  - Kuqa green hydrogen project
+UR  - https://www.sinopecgroup.com/group/000/000/048/48644.shtml
+PB  - Sinopec
+Y2  - 2026/11/23
+N1  - Supplementary reference 29
+ER  - 
+
+TY  - ELEC
+ID  - FENIX_HYDROGEN
+AU  - Fenix Power Perú
+TI  - Hidrógeno verde
+UR  - https://www.fenix.com.pe/hidrogeno-verde/index.html
+PB  - Fenix Power Perú
+Y2  - 2026/11/23
+N1  - Supplementary reference 30
+ER  - 
+
+TY  - RPRT
+ID  - JSW_Q2_2025
+AU  - JSW Steel
+TI  - Q2 FY2025–26 results press release
+PY  - 2025
+UR  - https://www.jswsteel.in/wp-content/uploads/2025/11/Press-Release-Q2FY-26.pdf
+PB  - JSW Steel
+N1  - Supplementary reference 31
+ER  - 
+
+TY  - RPRT
+ID  - OECD_JSW_2024
+AU  - Organisation for Economic Co-operation and Development
+TI  - Case study – Karnataka project, JSW Group
+PY  - 2024
+UR  - https://www.oecd.org/content/dam/oecd/en/about/programmes/cefim/green-hydrogen/2024-case-studies/JSWGroup-case-study-2024.pdf
+PB  - Organisation for Economic Co-operation and Development
+N1  - Supplementary reference 32
+ER  - 
+
+TY  - ELEC
+ID  - JINGNENG_CHAGANNAOER
+AU  - Beijing Energy Group
+TI  - Chagannaoer wind and solar hydrogen project
+UR  - https://www.powerbeijing.com/party_s1696.html
+PB  - Beijing Energy Group
+Y2  - 2026/11/23
+N1  - Supplementary reference 33
+ER  - 
+
+TY  - ELEC
+ID  - FUSIONFUEL_EVORA_2023
+AU  - Fusion Fuel
+TI  - Fusion Fuel Signs Offtake Agreement with Portuguese Gas Utility Dourogás
+PY  - 2023
+UR  - https://www.globenewswire.com/news-release/2023/01/30/2597290/0/en/Fusion-Fuel-Signs-Offtake-Agreement-with-Portuguese-Gas-Utility-Dourog%C3%A1s.html
+PB  - Fusion Fuel
+N1  - Supplementary reference 34
+ER  - 
+
+TY  - ELEC
+ID  - CTG_NARISONG_2022
+AU  - China Three Gorges Corporation
+TI  - Construction begins on China Three Gorges Corporation’s first hydrogen production project (in Chinese)
+PY  - 2022
+UR  - https://www.ctg.com.cn/sxjt/kjkp/kycgjdt/kydt/2024081105422590068/index.html
+PB  - China Three Gorges Corporation
+N1  - Supplementary reference 35
+LA  - Chinese
+N1  - Original Chinese title: 三峡集团首个制氢项目正式开工建设
+ER  - 

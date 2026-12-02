@@ -1,0 +1,471 @@
+[
+  {
+    "source_key": "IEA_PROJECTS_2026",
+    "supplementary_reference_number": 1,
+    "title": "Hydrogen Production and Infrastructure Projects Database",
+    "authors": [
+      "International Energy Agency"
+    ],
+    "year": 2026,
+    "publisher": "International Energy Agency",
+    "version": "June 2026 release",
+    "doi": "",
+    "url": "https://www.iea.org/data-and-statistics/data-product/hydrogen-production-and-infrastructure-projects-database",
+    "formatted": "International Energy Agency. Hydrogen Production and Infrastructure Projects Database, June 2026 release (International Energy Agency, Paris, 2026). https://www.iea.org/data-and-statistics/data-product/hydrogen-production-and-infrastructure-projects-database"
+  },
+  {
+    "source_key": "IEA2026GHR",
+    "supplementary_reference_number": 2,
+    "title": "Global Hydrogen Review 2026",
+    "authors": [
+      "International Energy Agency"
+    ],
+    "year": 2026,
+    "publisher": "International Energy Agency",
+    "url": "https://www.iea.org/reports/global-hydrogen-review-2026",
+    "formatted": "International Energy Agency. Global Hydrogen Review 2026 (International Energy Agency, Paris, 2026). https://www.iea.org/reports/global-hydrogen-review-2026"
+  },
+  {
+    "source_key": "CLIMATE_TRACE_DATA_2025",
+    "supplementary_reference_number": 3,
+    "title": "Climate TRACE emissions inventory: chemicals and oil-and-gas-refining source records",
+    "authors": [
+      "Climate TRACE"
+    ],
+    "year": 2026,
+    "version": "API v7; 2025 data; snapshot retrieved 29 July 2026",
+    "doi": "",
+    "url": "https://climatetrace.org/data",
+    "formatted": "Climate TRACE. Climate TRACE emissions inventory: chemicals and oil-and-gas-refining source records, API v7; 2025 data; snapshot retrieved 29 July 2026 (2026). https://climatetrace.org/data"
+  },
+  {
+    "source_key": "CLIMATE_TRACE_CHEM_METHOD_2025",
+    "supplementary_reference_number": 4,
+    "title": "Manufacturing and Industrial Processes sector: Chemicals and Pulp (Paper) Emissions",
+    "authors": [
+      "Crane, Verity",
+      "Ebri, George",
+      "Galib, Khandekar Mahammad",
+      "Underwood, Charlotte"
+    ],
+    "year": 2025,
+    "publisher": "TransitionZero and Climate TRACE",
+    "version": "November 2025",
+    "doi": "",
+    "url": "https://raw.githubusercontent.com/climatetracecoalition/methodology-documents/main/2025/Manufacturing%20and%20Industrial%20Processes/Chemicals%20and%20Pulp-Paper%20Emissions-ManufacturingandIndustrialProcessesSector-112025.docx.pdf",
+    "formatted": "Crane, V., Ebri, G., Galib, K. M. & Underwood, C. Manufacturing and Industrial Processes sector: Chemicals and Pulp (Paper) Emissions, November 2025 (TransitionZero and Climate TRACE, 2025). https://raw.githubusercontent.com/climatetracecoalition/methodology-documents/main/2025/Manufacturing%20and%20Industrial%20Processes/Chemicals%20and%20Pulp-Paper%20Emissions-ManufacturingandIndustrialProcessesSector-112025.docx.pdf"
+  },
+  {
+    "source_key": "CLIMATE_TRACE_REFINING_METHOD_2025",
+    "supplementary_reference_number": 5,
+    "title": "Fossil Fuel Operations Sector: Refining Emissions",
+    "authors": [
+      "Wang, Jikai",
+      "Fallurin, Joseph",
+      "Peltier, Meghan",
+      "Conway, TJ",
+      "Gordon, Deborah"
+    ],
+    "year": 2025,
+    "publisher": "RMI and Climate TRACE",
+    "version": "November 2025",
+    "doi": "",
+    "url": "https://raw.githubusercontent.com/climatetracecoalition/methodology-documents/main/2025/Fossil%20Fuel%20Operations/Oil%20and%20Gas%20Refining-FossilFuelOperationsSector-112025.docx.pdf",
+    "formatted": "Wang, J., Fallurin, J., Peltier, M., Conway, T. J. & Gordon, D. Fossil Fuel Operations Sector: Refining Emissions, November 2025 (RMI and Climate TRACE, 2025). https://raw.githubusercontent.com/climatetracecoalition/methodology-documents/main/2025/Fossil%20Fuel%20Operations/Oil%20and%20Gas%20Refining-FossilFuelOperationsSector-112025.docx.pdf"
+  },
+  {
+    "source_key": "GEM_GIST_2026",
+    "supplementary_reference_number": 6,
+    "title": "Global Iron and Steel Tracker",
+    "authors": [
+      "Global Energy Monitor"
+    ],
+    "year": 2026,
+    "version": "March 2026, version 1",
+    "doi": "",
+    "url": "https://globalenergymonitor.org/projects/global-iron-and-steel-tracker/",
+    "formatted": "Global Energy Monitor. Global Iron and Steel Tracker, March 2026, version 1 (2026). https://globalenergymonitor.org/projects/global-iron-and-steel-tracker/"
+  },
+  {
+    "source_key": "WORLDSTEEL_2026",
+    "supplementary_reference_number": 7,
+    "title": "World Steel in Figures 2026",
+    "authors": [
+      "World Steel Association"
+    ],
+    "year": 2026,
+    "publisher": "World Steel Association",
+    "doi": "",
+    "url": "https://worldsteel.org/data/world-steel-in-figures/world-steel-in-figures-2026/",
+    "formatted": "World Steel Association. World Steel in Figures 2026 (World Steel Association, 2026). https://worldsteel.org/data/world-steel-in-figures/world-steel-in-figures-2026/"
+  },
+  {
+    "source_key": "IEA_GHR2024",
+    "supplementary_reference_number": 8,
+    "title": "Global Hydrogen Review 2024",
+    "authors": [
+      "International Energy Agency"
+    ],
+    "year": 2024,
+    "publisher": "International Energy Agency",
+    "doi": "",
+    "url": "https://www.iea.org/reports/global-hydrogen-review-2024"
+  },
+  {
+    "source_key": "IEA_GHR2025",
+    "supplementary_reference_number": 9,
+    "title": "Global Hydrogen Review 2025",
+    "authors": [
+      "International Energy Agency"
+    ],
+    "year": 2025,
+    "publisher": "International Energy Agency",
+    "doi": "",
+    "url": "https://www.iea.org/reports/global-hydrogen-review-2025"
+  },
+  {
+    "source_key": "NREL_CAPITAL_2024",
+    "supplementary_reference_number": 10,
+    "title": "Capital Structure for Techno-Economic Analysis of Hydrogen Projects",
+    "authors": [
+      "Penev, Michael",
+      "Gilbert, Andrew",
+      "Rustagi, Neha",
+      "Kee, Jamie",
+      "Koleva, Mariya",
+      "Chung, Mark"
+    ],
+    "year": 2024,
+    "publisher": "National Renewable Energy Laboratory",
+    "doi": "",
+    "url": "https://www.nrel.gov/docs/fy24osti/90103.pdf"
+  },
+  {
+    "source_key": "DOE_ALK_TARGETS",
+    "supplementary_reference_number": 11,
+    "title": "Technical Targets for Liquid Alkaline Electrolysis",
+    "authors": [
+      "U.S. Department of Energy"
+    ],
+    "year": 2026,
+    "doi": "",
+    "url": "https://www.energy.gov/cmei/fuels/technical-targets-liquid-alkaline-electrolysis"
+  },
+  {
+    "source_key": "DOE_PEM24005",
+    "supplementary_reference_number": 12,
+    "title": "Clean Hydrogen Production Cost Scenarios with PEM Electrolyzer Technology",
+    "authors": [
+      "Hubert, McKenzie",
+      "Peterson, David",
+      "Miller, Eric",
+      "Vickers, James",
+      "Mow, Rachel",
+      "Howe, Campbell"
+    ],
+    "year": 2024,
+    "publisher": "U.S. Department of Energy",
+    "doi": "",
+    "url": "https://www.hydrogen.energy.gov/docs/hydrogenprogramlibraries/pdfs/24005-clean-hydrogen-production-cost-pem-electrolyzer.pdf"
+  },
+  {
+    "source_key": "DOE_SOEC_TARGETS",
+    "supplementary_reference_number": 13,
+    "title": "Technical Targets for High Temperature Electrolysis",
+    "authors": [
+      "U.S. Department of Energy"
+    ],
+    "year": 2026,
+    "doi": "",
+    "url": "https://www.energy.gov/cmei/fuels/technical-targets-high-temperature-electrolysis"
+  },
+  {
+    "source_key": "HDSAM_55",
+    "supplementary_reference_number": 14,
+    "title": "Hydrogen Delivery Scenario Analysis Model (HDSAM)",
+    "authors": [
+      "Elgowainy, Amgad",
+      "Reddi, Krishna",
+      "Poudel, Sajag",
+      "Tanveer, Sheik",
+      "Fang, Zilong"
+    ],
+    "year": 2025,
+    "publisher": "Argonne National Laboratory",
+    "version": "5.5",
+    "doi": "",
+    "url": "https://hdsam.es.anl.gov/index.php?content=hdsam",
+    "formatted": "Elgowainy, A., Reddi, K., Poudel, S., Tanveer, S. & Fang, Z. Hydrogen Delivery Scenario Analysis Model (HDSAM), version 5.5 (Argonne National Laboratory, 2025). https://hdsam.es.anl.gov/index.php?content=hdsam"
+  },
+  {
+    "source_key": "IRENA_LCOE_2024",
+    "supplementary_reference_number": 15,
+    "title": "Renewable power generation costs in 2024",
+    "authors": [
+      "International Renewable Energy Agency"
+    ],
+    "year": 2025,
+    "publisher": "International Renewable Energy Agency",
+    "doi": "",
+    "url": "https://www.irena.org/Publications/2025/Jun/Renewable-Power-Generation-Costs-in-2024",
+    "formatted": "International Renewable Energy Agency. Renewable power generation costs in 2024 (International Renewable Energy Agency, Abu Dhabi, 2025). https://www.irena.org/Publications/2025/Jun/Renewable-Power-Generation-Costs-in-2024"
+  },
+  {
+    "source_key": "HCSAM_10",
+    "supplementary_reference_number": 16,
+    "title": "Hydrogen Carrier Scenario Analysis Model (HCSAM)",
+    "authors": [
+      "Elgowainy, Amgad",
+      "Reddi, Krishna",
+      "Poudel, Sajag",
+      "Tanveer, Sheik",
+      "Fang, Zilong",
+      "Lee, Kyuha"
+    ],
+    "year": 2024,
+    "publisher": "Argonne National Laboratory",
+    "version": "1.0 (2024 beta)",
+    "doi": "",
+    "url": "https://hdsam.es.anl.gov/index.php?content=hcsam",
+    "formatted": "Elgowainy, A. et al. Hydrogen Carrier Scenario Analysis Model (HCSAM), version 1.0 (2024 beta) (Argonne National Laboratory, 2024). https://hdsam.es.anl.gov/index.php?content=hcsam"
+  },
+  {
+    "source_key": "JRC_DELIVERY_2022",
+    "supplementary_reference_number": 17,
+    "title": "Assessment of Hydrogen Delivery Options: Feasibility of Transport of Green Hydrogen within Europe",
+    "authors": [
+      "Ortiz Cebolla, Rafael",
+      "Dolci, Francesco",
+      "Weidner, Eveline"
+    ],
+    "year": 2022,
+    "publisher": "Publications Office of the European Union",
+    "doi": "10.2760/869085",
+    "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC130442",
+    "formatted": "Ortiz Cebolla, R., Dolci, F. & Weidner, E. Assessment of Hydrogen Delivery Options: Feasibility of Transport of Green Hydrogen within Europe, EUR 31199 EN; JRC130442 (Publications Office of the European Union, Luxembourg, 2022). https://doi.org/10.2760/869085"
+  },
+  {
+    "source_key": "HURSKAINEN_2020",
+    "supplementary_reference_number": 18,
+    "title": "Techno-economic feasibility of road transport of hydrogen using liquid organic hydrogen carriers",
+    "authors": [
+      "Hurskainen, Markus",
+      "Ihonen, Jari"
+    ],
+    "year": 2020,
+    "doi": "10.1016/j.ijhydene.2020.08.186",
+    "url": "https://doi.org/10.1016/j.ijhydene.2020.08.186",
+    "formatted": "Hurskainen, M. & Ihonen, J. Techno-economic feasibility of road transport of hydrogen using liquid organic hydrogen carriers. International Journal of Hydrogen Energy 45, 32098–32112 (2020). https://doi.org/10.1016/j.ijhydene.2020.08.186"
+  },
+  {
+    "source_key": "HAMPP_2023",
+    "supplementary_reference_number": 19,
+    "title": "Import options for chemical energy carriers from renewable sources to Germany",
+    "authors": [
+      "Hampp, Johannes",
+      "Düren, Michael",
+      "Brown, Tom"
+    ],
+    "year": 2023,
+    "doi": "10.1371/journal.pone.0281380",
+    "url": "https://doi.org/10.1371/journal.pone.0281380",
+    "formatted": "Hampp, J., Düren, M. & Brown, T. Import options for chemical energy carriers from renewable sources to Germany. PLOS ONE 18, e0262340 (2023). https://doi.org/10.1371/journal.pone.0281380"
+  },
+  {
+    "source_key": "HAMPP_CORRECTION_2025",
+    "supplementary_reference_number": 20,
+    "title": "Correction: Import options for chemical energy carriers from renewable sources to Germany",
+    "authors": [
+      "Hampp, Johannes",
+      "Düren, Michael",
+      "Brown, Tom"
+    ],
+    "year": 2025,
+    "doi": "10.1371/journal.pone.0314578",
+    "url": "https://doi.org/10.1371/journal.pone.0314578",
+    "formatted": "Hampp, J., Düren, M. & Brown, T. Correction: Import options for chemical energy carriers from renewable sources to Germany. PLOS ONE 20, e0314578 (2025). https://doi.org/10.1371/journal.pone.0314578"
+  },
+  {
+    "source_key": "OSM_ROAD_DATA",
+    "supplementary_reference_number": 21,
+    "title": "OpenStreetMap road data",
+    "authors": [
+      "OpenStreetMap contributors"
+    ],
+    "year": 2025,
+    "version": "2025 source archive",
+    "doi": "",
+    "url": "https://www.openstreetmap.org/copyright",
+    "formatted": "OpenStreetMap contributors. OpenStreetMap road data, version 2025 source archive (2025). https://www.openstreetmap.org/copyright"
+  },
+  {
+    "source_key": "SEAROUTE",
+    "supplementary_reference_number": 22,
+    "title": "SeaRoute: Compute shortest maritime routes between ports",
+    "authors": [
+      "Eurostat"
+    ],
+    "year": null,
+    "doi": "",
+    "url": "https://github.com/eurostat/searoute",
+    "formatted": "Eurostat. SeaRoute: Compute shortest maritime routes between ports. https://github.com/eurostat/searoute (accessed 12 November 2026)."
+  },
+  {
+    "source_key": "NGA_WPI",
+    "supplementary_reference_number": 23,
+    "title": "World Port Index (Publication 150)",
+    "authors": [
+      "National Geospatial-Intelligence Agency"
+    ],
+    "year": null,
+    "doi": "",
+    "url": "https://msi.nga.mil/Publications/WPI",
+    "formatted": "National Geospatial-Intelligence Agency. World Port Index (Publication 150). https://msi.nga.mil/Publications/WPI (accessed 16 June 2026)."
+  },
+  {
+    "source_key": "COLLIS_2022",
+    "supplementary_reference_number": 24,
+    "title": "Determining the Production and Transport Cost for H2 on a Global Scale",
+    "authors": [
+      "Collis, Jason",
+      "Schomäcker, Reinhard"
+    ],
+    "year": 2022,
+    "doi": "10.3389/fenrg.2022.909298",
+    "url": "https://doi.org/10.3389/fenrg.2022.909298"
+  },
+  {
+    "source_key": "ALANAZI_2025",
+    "supplementary_reference_number": 25,
+    "title": "Renewable hydrogen trade in a global decarbonised energy system",
+    "authors": [
+      "Alanazi, Khalid",
+      "Mittal, Shivika",
+      "Hawkes, Adam",
+      "Shah, Nilay"
+    ],
+    "year": 2025,
+    "doi": "10.1016/j.ijhydene.2024.12.452",
+    "url": "https://doi.org/10.1016/j.ijhydene.2024.12.452"
+  },
+  {
+    "source_key": "CEEC_SONGYUAN_2025",
+    "supplementary_reference_number": 26,
+    "title": "Phase I commissioning announcement for the Songyuan integrated green hydrogen, ammonia and methanol project (in Chinese)",
+    "authors": [
+      "China Energy Engineering Corporation"
+    ],
+    "year": 2025,
+    "publisher": "China Energy Engineering Corporation",
+    "doi": "",
+    "url": "https://www.ztpc.ceec.net.cn/art/2025/12/16/art_12773_2515657.html"
+  },
+  {
+    "source_key": "PIB_JORHAT_2022",
+    "supplementary_reference_number": 27,
+    "title": "India’s first pure green hydrogen plant commissioned in Jorhat",
+    "authors": [
+      "Government of India, Ministry of Petroleum and Natural Gas"
+    ],
+    "year": 2022,
+    "publisher": "Government of India, Ministry of Petroleum and Natural Gas",
+    "doi": "",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1818482&lang=2&reg=48"
+  },
+  {
+    "source_key": "OILINDIA_JORHAT",
+    "supplementary_reference_number": 28,
+    "title": "Green Hydrogen Path",
+    "authors": [
+      "Oil India Limited"
+    ],
+    "year": null,
+    "publisher": "Oil India Limited",
+    "doi": "",
+    "url": "https://www.oil-india.com/integrated-energy-company/green_hydrogen"
+  },
+  {
+    "source_key": "SINOPEC_KUQA",
+    "supplementary_reference_number": 29,
+    "title": "Kuqa green hydrogen project",
+    "authors": [
+      "Sinopec"
+    ],
+    "year": null,
+    "publisher": "Sinopec",
+    "doi": "",
+    "url": "https://www.sinopecgroup.com/group/000/000/048/48644.shtml"
+  },
+  {
+    "source_key": "FENIX_HYDROGEN",
+    "supplementary_reference_number": 30,
+    "title": "Hidrógeno verde",
+    "authors": [
+      "Fenix Power Perú"
+    ],
+    "year": null,
+    "publisher": "Fenix Power Perú",
+    "doi": "",
+    "url": "https://www.fenix.com.pe/hidrogeno-verde/index.html"
+  },
+  {
+    "source_key": "JSW_Q2_2025",
+    "supplementary_reference_number": 31,
+    "title": "Q2 FY2025–26 results press release",
+    "authors": [
+      "JSW Steel"
+    ],
+    "year": 2025,
+    "publisher": "JSW Steel",
+    "doi": "",
+    "url": "https://www.jswsteel.in/wp-content/uploads/2025/11/Press-Release-Q2FY-26.pdf"
+  },
+  {
+    "source_key": "OECD_JSW_2024",
+    "supplementary_reference_number": 32,
+    "title": "Case study – Karnataka project, JSW Group",
+    "authors": [
+      "Organisation for Economic Co-operation and Development"
+    ],
+    "year": 2024,
+    "publisher": "Organisation for Economic Co-operation and Development",
+    "doi": "",
+    "url": "https://www.oecd.org/content/dam/oecd/en/about/programmes/cefim/green-hydrogen/2024-case-studies/JSWGroup-case-study-2024.pdf"
+  },
+  {
+    "source_key": "JINGNENG_CHAGANNAOER",
+    "supplementary_reference_number": 33,
+    "title": "Chagannaoer wind and solar hydrogen project",
+    "authors": [
+      "Beijing Energy Group"
+    ],
+    "year": null,
+    "publisher": "Beijing Energy Group",
+    "doi": "",
+    "url": "https://www.powerbeijing.com/party_s1696.html"
+  },
+  {
+    "source_key": "FUSIONFUEL_EVORA_2023",
+    "supplementary_reference_number": 34,
+    "title": "Fusion Fuel Signs Offtake Agreement with Portuguese Gas Utility Dourogás",
+    "authors": [
+      "Fusion Fuel"
+    ],
+    "year": 2023,
+    "publisher": "Fusion Fuel",
+    "doi": "",
+    "url": "https://www.globenewswire.com/news-release/2023/01/30/2597290/0/en/Fusion-Fuel-Signs-Offtake-Agreement-with-Portuguese-Gas-Utility-Dourog%C3%A1s.html"
+  },
+  {
+    "source_key": "CTG_NARISONG_2022",
+    "supplementary_reference_number": 35,
+    "title": "Construction begins on China Three Gorges Corporation’s first hydrogen production project (in Chinese)",
+    "authors": [
+      "China Three Gorges Corporation"
+    ],
+    "year": 2022,
+    "publisher": "China Three Gorges Corporation",
+    "doi": "",
+    "url": "https://www.ctg.com.cn/sxjt/kjkp/kycgjdt/kydt/2024081105422590068/index.html"
+  }
+]

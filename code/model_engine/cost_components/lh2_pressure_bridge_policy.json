@@ -1,0 +1,20 @@
+{
+  "policy_id": "LH2_INHERITED_VAPORISER_70BAR_INDUSTRIAL_BRIDGE_V6",
+  "classification": "PROJECT_SPECIFIC_HARMONISATION",
+  "source_native_joint_parameter_certification_claimed": false,
+  "pressure_bar_absolute": 70.0,
+  "demand_gate_bar_absolute": 30.0,
+  "vessel_case_selects_output_pressure": false,
+  "retained_vaporiser": {
+    "capex_eur2020_per_kw_h2": 143.64,
+    "electricity_kwh_per_kg_h2": 0.6,
+    "life_years": 20,
+    "aggregate_fom_fraction_y": 0.025,
+    "real_wacc": 0.076
+  },
+  "pressure_interpretation": "The adopted liquid-hydrogen vaporiser outlet is 70 bar absolute. Downstream compression uses the required inlet pressure of the following component.",
+  "existing_fees_changed_by_pressure_bridge": false,
+  "noncompressor_equipment_may_be_removed": false,
+  "surplus_pressure_energy_credit": false,
+  "downstream_compression": "Compare actual recovered-H2 inlet with required next-component inlet using absolute units. No boost means no additional boost compressor energy, CAPEX or its compression loss; retain independently required storage, connections and their sourced losses/costs."
+}

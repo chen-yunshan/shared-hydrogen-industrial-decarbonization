@@ -1,0 +1,130 @@
+{
+  "policy_id": "C0_SIX_EXPLICIT_LAND_SERVICE_REGIONS_V6_20260918",
+  "scope": "ENDPOINT_AND_LAND_ACCESS_ELIGIBILITY_ONLY_NOT_PHYSICAL_REACHABILITY",
+  "country_seeds": {
+    "USA": [
+      "USA_AK",
+      -150,
+      65
+    ],
+    "RUS": [
+      "RUS_KGD",
+      21,
+      54.8
+    ],
+    "AZE": [
+      "AZE_NAX",
+      45.5,
+      39.2
+    ],
+    "OMN": [
+      "OMN_MUS",
+      56.25,
+      26.1
+    ],
+    "AGO": [
+      "AGO_CAB",
+      12.5,
+      -5.2
+    ],
+    "TLS": [
+      "TLS_OEC",
+      124.3,
+      -9.3
+    ]
+  },
+  "usa_special_wpi_regions": [
+    "Alaska -- 19080",
+    "Alaska Continued -- 20185",
+    "Aleutian Islands -- 20095"
+  ],
+  "usa_rest_wpi_regions": [
+    "United States E Coast -- 6585",
+    "United States W Coast -- 16000",
+    "US Gulf Coast -- 8650",
+    "US Lake Michigan -- 4570",
+    "Hawaiian Islands -- 56050",
+    "US Lake Huron -- 4300",
+    "US Lake Superior -- 5230",
+    "US Lake Erie -- 3400",
+    "US Lake Ontario -- 3120",
+    "US St Lawrence R -- 2750",
+    "United States -- 56045"
+  ],
+  "explicit_overrides": {
+    "DEM-926404446d1ecc30": {
+      "iso3": "USA",
+      "region": "USA_REST",
+      "name": "Tesoro Anacortes Refinery",
+      "source": "https://ecology.wa.gov/regulations-permits/permits-certifications/industrial-facilities-permits/tesoro-refinery",
+      "reason": "Facility and operator records locate the refinery in Anacortes, Washington."
+    },
+    "DEM-c9500d128bee368a": {
+      "iso3": "USA",
+      "region": "USA_REST",
+      "name": "Delta Airlines Trainer Refinery",
+      "source": "https://www.monroe-energy.com/contact-us/",
+      "reason": "The operator locates Trainer Refinery in Trainer, Pennsylvania."
+    },
+    "NGA_WPI_48257.0_R01079": {
+      "iso3": "OMN",
+      "region": "OMN_REST",
+      "name": "Port Of Sohar",
+      "source": "https://soharportandfreezone.om/contact-us/",
+      "reason": "The port is located in Sohar, on the main Omani coast."
+    },
+    "NGA_WPI_48235.0_R01230": {
+      "iso3": "OMN",
+      "region": "OMN_REST",
+      "name": "Duqm",
+      "source": "https://portofduqm.om/terminals/",
+      "reason": "The operator identifies the port as Al Wusta, central Oman."
+    },
+    "NGA_WPI_48230.0_R01233": {
+      "iso3": "OMN",
+      "region": "OMN_REST",
+      "name": "Mina Raysut",
+      "source": "https://salalahport.com.om/our-story",
+      "reason": "The operator identifies Raysut as part of Salalah in Dhofar."
+    },
+    "NGA_WPI_46485.0_R01444": {
+      "iso3": "AGO",
+      "region": "AGO_CAB",
+      "name": "Takula Terminal",
+      "source": "https://angola.chevron.com/en/who-we-are/our-history-in-angola",
+      "reason": "The operator places Takula in offshore Block 0 near Cabinda."
+    },
+    "NGA_WPI_46487.0_R01447": {
+      "iso3": "AGO",
+      "region": "AGO_CAB",
+      "name": "Malongo Oil Terminal",
+      "source": "https://www.chevron.com/-/media/chevron/annual-report/supplement-maps/Angola-map-2021.pdf",
+      "reason": "The operator map places Malongo Terminal on the Cabinda coast."
+    },
+    "NGA_WPI_46490.0_R01472": {
+      "iso3": "AGO",
+      "region": "AGO_CAB",
+      "name": "Cabinda",
+      "source": "https://msi.nga.mil/Publications/WPI; World Port Index Number=46490",
+      "reason": "The World Port Index identifies the port as Cabinda within the Angola 46478 group."
+    },
+    "NGA_WPI_46590.0_R01467": {
+      "iso3": "AGO",
+      "region": "AGO_REST",
+      "name": "Lobito",
+      "source": "https://msi.nga.mil/Publications/WPI; World Port Index Number=46590",
+      "reason": "The World Port Index places Lobito on the Benguela coast."
+    },
+    "NGA_WPI_62670.0_R03000": {
+      "iso3": "RUS",
+      "region": "RUS_REST",
+      "name": "Tiksi",
+      "source": "https://msi.nga.mil/Publications/WPI; World Port Index Number=62670",
+      "reason": "The World Port Index identifies Tiksi on the Russian Arctic coast."
+    }
+  },
+  "offshore_without_evidence_status": "REGION_UNRESOLVED",
+  "nearest_polygon_fallback": false,
+  "Madha_part_of_OMN_MUS": false,
+  "C1_rule_change": false
+}

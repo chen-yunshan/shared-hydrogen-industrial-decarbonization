@@ -1,0 +1,20 @@
+{
+  "policy_id": "COLOCATED_INDUSTRIAL_FINAL_GAS_CONDITIONING_V6",
+  "classification": "ADAPTED_FROM_HDSAM_PROJECT_SPECIFIC_HARMONISATION",
+  "scope": "COLOCATED_INCREMENTAL_BOOST_AT_PRODUCTION_OR_CARRIER_RECOVERY; COMMON30BAR_GATE_OR_FROZEN68ATM_PIPELINE_INLET; NOT_A_NEW_GAS_TERMINAL",
+  "NH3_outlet_bar_abs": 20,
+  "DBT_outlet_bar_abs": 7,
+  "source_pressure_evidence": "pressure_sources.json",
+  "target_bar_abs": 30,
+  "pipeline_inlet_atm_abs": 68,
+  "pipeline_outlet_atm_abs": 48,
+  "true_loss_per_active_train": 0.005,
+  "integer_equipment": "ceil pressure stages at max2.1 per stage; serial blocks<=3; minimum2operating+1backup per block; parallel expansion keeps eachmotor<=16000kW",
+  "cost_kernel_source": "Frozen HDSAM H2 Compressor and adopted production compressor kernel;1962.2*motor_kW^0.8225 with third-stage1.2, W136/W154, installation2",
+  "financial_boundary": "15year equipment;4%installed maintenance;2.1%total insurance_propertytax_permit;labor288h*(kg_day/100000)^0.25 and50%overhead; indirect40%installed",
+  "land_boundary": "COLOCATED_WITH_EXISTING_RECOVERY_PLANT; DO_NOT_ADD_SECOND1HA_SITE_OR_DUPLICATE_RECOVERY_STORAGE",
+  "zero_flow_or_sufficient_pressure": "NO_BOOST_CAPITAL_ENERGY_OR_ADDITIONAL_LOSS",
+  "LH2_changed": false,
+  "NH3_Option2_or_DBT_native_internal_rules_changed": false,
+  "global_full_sensitivity_added": false
+}

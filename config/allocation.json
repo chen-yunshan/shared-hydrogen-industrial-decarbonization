@@ -1,0 +1,84 @@
+{
+  "stage": 1,
+  "scenarios": [
+    "S1-ALK-imputation",
+    "S1-PEM-imputation"
+  ],
+  "boundaries": [
+    "C0",
+    "C1"
+  ],
+  "reference_rule": "CAPACITY_1",
+  "alpha": 1,
+  "epsilon_G_kg_y": 1.0,
+  "epsilon_AC_USD2024_kg": 1e-08,
+  "scientific_capacity_excess_allowed_kg_y": 0,
+  "A_seconds_per_source": 900,
+  "pricing_seconds_per_OD": 600,
+  "resource_base": {
+    "host_available_start_gib": 64,
+    "host_available_soft_gib": 40,
+    "host_available_hard_gib": 32,
+    "host_hard_duration_seconds": 30,
+    "task_swap_hard_gib": 0.125,
+    "psi_full_avg10_hard_percent": 5,
+    "psi_hard_duration_seconds": 30,
+    "psi_recovery_percent": 1,
+    "disk_soft_gib": 32,
+    "disk_hard_gib": 16,
+    "hard_exit_grace_seconds": 10,
+    "historical_hwm_is_report_only": true,
+    "system_swap_occupancy_is_not_task_swap": true
+  },
+  "phase_resources": {
+    "P": {
+      "workers": 8,
+      "task_rss_soft_gib": 32,
+      "task_rss_hard_gib": 40,
+      "worker_session_seconds": 43200
+    },
+    "routes": {
+      "workers": 1,
+      "task_rss_soft_gib": 24,
+      "task_rss_hard_gib": 32,
+      "worker_session_seconds": 14400
+    },
+    "A": {
+      "workers": 8,
+      "task_rss_soft_gib": 12,
+      "task_rss_hard_gib": 24,
+      "worker_session_seconds": 43200,
+      "worker_rss_hard_gib": 4
+    },
+    "I10": {
+      "workers": 8,
+      "task_rss_soft_gib": 32,
+      "task_rss_hard_gib": 40,
+      "worker_session_seconds": 43200
+    },
+    "assemble": {
+      "workers": 1,
+      "task_rss_soft_gib": 8,
+      "task_rss_hard_gib": 16,
+      "worker_session_seconds": 7200
+    }
+  },
+  "restart": {
+    "max_resource_restarts_per_invocation": 3,
+    "stable_recovery_seconds": 60,
+    "poll_seconds": 5,
+    "maximum_external_resource_wait_seconds": 3600
+  },
+  "phase_order": [
+    "P",
+    "routes",
+    "A",
+    "I10",
+    "assemble"
+  ],
+  "optimality_regime": "tight",
+  "P_optimality_absolute_USD2024_kg": 1e-08,
+  "A_optimality_relative": 0.001,
+  "A_optimality_absolute_USD2024_kg": 0.01,
+  "A_max_search_nodes_per_source": 25600
+}

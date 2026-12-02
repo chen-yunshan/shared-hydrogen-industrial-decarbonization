@@ -1,0 +1,128 @@
+{
+  "schema": "EIGHT_MODE_REQUEST_V1",
+  "entry": "code/model_engine/delivery_cost/executor.py::evaluate_request(raw, request)",
+  "python_api": "transport_model.prepare_imports(); import executor; raw = executor.create_executor(); executor.evaluate_request(raw, request)",
+  "request_fields": [
+    "schema",
+    "context",
+    "candidate"
+  ],
+  "context_required": [
+    "stage",
+    "scenario_id",
+    "technology_case",
+    "boundary_case",
+    "demand_id",
+    "q_ref_net_kg_y",
+    "supply_contract_hash",
+    "power_contract_hash",
+    "distance_contract_hash",
+    "c0_policy_hash"
+  ],
+  "context_optional": [
+    "formula_dependency_hash",
+    "method_id"
+  ],
+  "candidate_required": [
+    "candidate_id",
+    "supply_id",
+    "production_usd2024_per_kg_gate",
+    "route_inputs"
+  ],
+  "route_schema": "V6_RAW_REFERENCE_ROUTE_INPUT_1",
+  "route_required": [
+    "schema",
+    "mode",
+    "supply_id",
+    "demand_id",
+    "production_contract_sha256",
+    "route_identity_sha256",
+    "electricity_usd2024_kwh",
+    "power_contracts",
+    "source_pressure_bar_absolute",
+    "demand_pressure_bar_absolute",
+    "diesel_usd2024_l"
+  ],
+  "land_required": [
+    "direct_distance_km"
+  ],
+  "sea_required": [
+    "export_port_id",
+    "import_port_id",
+    "origin_access",
+    "destination_access",
+    "vessel_id",
+    "origin_access_km",
+    "destination_access_km",
+    "sea_km"
+  ],
+  "power_sites": [
+    "SUPPLY",
+    "EXPORT_PORT",
+    "IMPORT_PORT",
+    "DEMAND"
+  ],
+  "modes": [
+    "GH2_ROAD",
+    "LH2_ROAD",
+    "NH3_ROAD",
+    "LOHC_ROAD",
+    "GH2_PIPELINE_NEW",
+    "LH2_SEA_CHAIN",
+    "NH3_SEA_CHAIN",
+    "LOHC_SEA_CHAIN"
+  ],
+  "access_modes": [
+    "CARRIER_ROAD",
+    "GH2_ROAD",
+    "GH2_PIPELINE_NEW"
+  ],
+  "vessels": {
+    "NH3_SEA_CHAIN": [
+      "SMALL_38000_M3",
+      "MEDIUM_85000_M3",
+      "LARGE_160000_M3"
+    ],
+    "LH2_SEA_CHAIN": [
+      "BULK_B_FIXED_4200T",
+      "BULK_A_FIXED_8700T"
+    ],
+    "LOHC_SEA_CHAIN": [
+      "A",
+      "B"
+    ]
+  },
+  "result_schema": "V6_RAW_REFERENCE_RESULT_1 with release_id, request_hash, cache_key, unit cost projections",
+  "statuses": [
+    "EVALUATED_RAW",
+    "cost_method_unresolved"
+  ],
+  "invalid_input": "EXCEPTION_FAIL_CLOSED_NO_CACHE_WRITE",
+  "stable_keys": "Inherited Context.stable_key and candidate_input_hash; formula_dependency_hash binds this release; no legacy cost/LCM/PWL/winner/checkpoint reuse",
+  "currency": "USD2024",
+  "pressure_source_and_demand_bar_absolute": 30,
+  "scales_net_h2_kg_y": [
+    10000000,
+    30000000,
+    100000000
+  ],
+  "production": "Transport excludes annual feed-H2 purchases; I4 adds upstream_H2*plant_gate_LCOH exactly once. Inventory finance can depend on LCOH.",
+  "eligibility": "Outer certified candidate builder supplies all allowed options and frozen distances/ports; hashes alone do not certify physical eligibility or real power prices",
+  "distance_semantics": "Reference road distance is 1.30 times great-circle distance; pipeline distance is 1.20 times great-circle distance; maritime distance follows the archived MARNET network.",
+  "qc": [
+    "source_hashes",
+    "ASU_once",
+    "electricity_unchanged",
+    "mass_unchanged",
+    "production_once",
+    "unchanged_components",
+    "GH2_access_binding",
+    "3scales_7vessels_9access_pairs",
+    "determinism",
+    "cache_integrity",
+    "strict_LB_interface"
+  ],
+  "public_command": "python code/transport_model.py --request route.json --output results/route_cost.json",
+  "public_request_documentation": "docs/transport_and_reference_models.md (simplified route request)",
+  "scope": "Complete cost evaluation for a supplied route; route search and allocation use separate entry points."
+}

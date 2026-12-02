@@ -1,0 +1,14 @@
+{
+  "schema": "reference_array_runtime_compatibility_v1",
+  "binding": {
+    "runtime_raw_dependency_hash": "2f92ef1a823841f118b585b171fb270813646037af28d4dbfee9d52ba443a79e",
+    "archived_raw_dependency_hash": "d7e8721b4ebc047f122c0fc7496211b29326b8c96996f4637146c8bfd945d877",
+    "table_identity_sha256": "945bd74a575813995e136a77bda19c9a8392efea2fd99b4479cb111aa5f92cc7",
+    "files": {
+      "annual_core_cost.npy": "bcff7fd8a2dac9fdbee3236b9227579c562f33485a36b4aa60cd9c237a01ece1",
+      "upstream_floor.npy": "8ed2af2e0724c053de40fcb5c54657403e8e4d85339a91206d8313c9ac5c2607"
+    }
+  },
+  "change_scope": "Interface descriptions and result-scope metadata; scientific formulas, parameters and numerical arrays are unchanged.",
+  "array_provenance": "data/reference_model/marine_lower_bounds/metadata.json"
+}

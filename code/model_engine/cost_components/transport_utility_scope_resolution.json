@@ -1,0 +1,19 @@
+{
+  "id": "V6_INHERITED_TRANSPORT_CENTRAL_UTILITY_BOUNDARY_20260919",
+  "classification": "RETAINED_EXISTING_STANDARDIZED_TRANSPORT_PRICE_ASSUMPTION",
+  "source": "Baseline transport utility assumptions in Supplementary Methods",
+  "source_use": "Read-only literal/source review, not an import or reuse of LCM/PWL or old costs",
+  "electricity_usd2024_per_kwh": {
+    "SUPPLY": 0.05,
+    "EXPORT_PORT": 0.05,
+    "IMPORT_PORT": 0.05,
+    "DEMAND": 0.05
+  },
+  "road_diesel_usd2024_l": 1.2,
+  "production_power_prices": "Separate project/source-bound production contracts; never overwrite them with the standardized transport-energy input",
+  "interpretation": "Transport uses common techno-economic utility prices for global comparability. It does not claim each project's or port's actual electricity bill. Keep location-explicit inputs so source-condition benchmarks may vary both ends without silently repricing the main scenario.",
+  "marine_fuel": "V3.3 source-native values and currency conversions, not inherited generic15USD/GJ",
+  "NH3_natural_gas": "Zero under adopted HCSAM Option2",
+  "DBT_heat": "Approved electric main scenario; no inherited generic heat/NG surcharge",
+  "inventory": "Plant-gate hydrogen valuation still reads the correct new production LCOH; transport startup electricity follows this transport boundary"
+}

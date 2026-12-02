@@ -1,0 +1,719 @@
+file,field,unit_or_type,definition
+data/figures/figure_1/illustrative_connections.csv,source,identifier,Illustrative supply-node label.
+data/figures/figure_1/illustrative_connections.csv,facility,identifier,Illustrative facility-node label.
+data/figures/figure_1/illustrative_connections.csv,illustrative_eligible_connection,boolean,Illustrative candidate edge.
+data/figures/figure_1/illustrative_connections.csv,illustrative_selected_allocation,boolean,Illustrative selected allocation edge.
+data/figures/figure_1/illustrative_connections.csv,quantitative_model_result,boolean,False for all conceptual-network entries.
+data/figures/figure_1/illustrative_nodes.csv,panel,panel letter,Panel of the conceptual diagram.
+data/figures/figure_1/illustrative_nodes.csv,node,identifier,Illustrative network-node label.
+data/figures/figure_1/illustrative_nodes.csv,role,category,Supply or facility role in the illustrative network.
+data/figures/figure_1/illustrative_nodes.csv,x_mm,mm,Illustrative horizontal canvas coordinate.
+data/figures/figure_1/illustrative_nodes.csv,y_mm,mm,Illustrative vertical canvas coordinate.
+data/figures/figure_1/illustrative_nodes.csv,illustrative,boolean,True for conceptual coordinates.
+data/figures/figure_1/illustrative_nodes.csv,illustrative_service_fill,dimensionless,Schematic filled fraction with no quantitative model interpretation.
+data/figures/figure_2/all_facilities.csv,demand_id,identifier,Stable identifier of an industrial demand facility.
+data/figures/figure_2/all_facilities.csv,facility_name,text,Facility name retained from the processed inventory.
+data/figures/figure_2/all_facilities.csv,country_iso3,ISO 3166-1 alpha-3,Three-letter country code for the facility or supply project identified in this row.
+data/figures/figure_2/all_facilities.csv,sector,category,Industrial sector.
+data/figures/figure_2/all_facilities.csv,lon,degrees east,Longitude of the facility or project identified in this row.
+data/figures/figure_2/all_facilities.csv,lat,degrees north,Latitude of the facility or project identified in this row.
+data/figures/figure_2/all_facilities.csv,reference_status,category,Reference-cost search outcome; finite_cost denotes a finite minimum and no_eligible_route denotes no eligible connection.
+data/figures/figure_2/all_facilities.csv,reference_cost_usd2024_kg,2024 USD per kg H2,Minimum complete delivery cost at the stated reference transport scale.
+data/figures/figure_2/all_facilities.csv,reference_winner_candidate_id,identifier,Identifier of the selected transport-chain candidate.
+data/figures/figure_2/all_facilities.csv,reference_winner_supply_id,identifier,Identifier of the supply project giving the minimum reference delivery cost.
+data/figures/figure_2/all_facilities.csv,candidate_id,identifier,Identifier of the selected transport-chain candidate.
+data/figures/figure_2/all_facilities.csv,mode,category,Transport mode of the selected delivery chain.
+data/figures/figure_2/all_facilities.csv,production_with_loss_usd2024_kg,2024 USD per kg H2,"Production cost per net delivered kilogram, including hydrogen replaced because of route losses."
+data/figures/figure_2/all_facilities.csv,transport_usd2024_kg,2024 USD per kg H2,Complete transport-chain cost per net delivered kilogram.
+data/figures/figure_2/all_facilities.csv,total_usd2024_kg,2024 USD per kg H2,Complete reference delivery cost per net delivered kilogram.
+data/figures/figure_2/cost_group_components.csv,group,category,Value of the grouping variable.
+data/figures/figure_2/cost_group_components.csv,n,count,Number of facilities or observations in the stated group.
+data/figures/figure_2/cost_group_components.csv,production_with_loss_mean,2024 USD kg-1,Unweighted mean production component including route losses.
+data/figures/figure_2/cost_group_components.csv,transport_mean,2024 USD kg-1,Unweighted mean complete transport-chain component.
+data/figures/figure_2/cost_group_components.csv,total_mean,2024 USD kg-1,Unweighted mean reference delivered cost.
+data/figures/figure_2/country_cost_components.csv,group,category,Value of the grouping variable.
+data/figures/figure_2/country_cost_components.csv,n,count,Number of facilities or observations in the stated group.
+data/figures/figure_2/country_cost_components.csv,production_with_loss_mean,2024 USD kg-1,Unweighted mean production component including route losses.
+data/figures/figure_2/country_cost_components.csv,transport_mean,2024 USD kg-1,Unweighted mean complete transport-chain component.
+data/figures/figure_2/country_cost_components.csv,total_mean,2024 USD kg-1,Unweighted mean reference delivered cost.
+data/figures/figure_2/country_cost_summary.csv,group,category,Value of the grouping variable.
+data/figures/figure_2/country_cost_summary.csv,n,count,Number of facilities or observations in the stated group.
+data/figures/figure_2/country_cost_summary.csv,q25,2024 USD kg-1,Unweighted 25th percentile of reference delivery costs.
+data/figures/figure_2/country_cost_summary.csv,median,2024 USD kg-1,Unweighted median reference delivery cost.
+data/figures/figure_2/country_cost_summary.csv,q75,2024 USD kg-1,Unweighted 75th percentile of reference delivery costs.
+data/figures/figure_2/country_cost_summary.csv,whisker_low,2024 USD kg-1,Smallest observed value within 1.5 interquartile ranges below the first quartile.
+data/figures/figure_2/country_cost_summary.csv,whisker_high,2024 USD kg-1,Largest observed value within 1.5 interquartile ranges above the third quartile.
+data/figures/figure_2/country_cost_summary.csv,min,2024 USD kg-1,Minimum observed reference cost.
+data/figures/figure_2/country_cost_summary.csv,max,2024 USD kg-1,Maximum observed reference cost.
+data/figures/figure_2/finite_cost_facilities.csv,demand_id,identifier,Stable identifier of an industrial demand facility.
+data/figures/figure_2/finite_cost_facilities.csv,facility_name,text,Facility name retained from the processed inventory.
+data/figures/figure_2/finite_cost_facilities.csv,country_iso3,ISO 3166-1 alpha-3,Three-letter country code for the facility or supply project identified in this row.
+data/figures/figure_2/finite_cost_facilities.csv,sector,category,Industrial sector.
+data/figures/figure_2/finite_cost_facilities.csv,lon,degrees east,Longitude of the facility or project identified in this row.
+data/figures/figure_2/finite_cost_facilities.csv,lat,degrees north,Latitude of the facility or project identified in this row.
+data/figures/figure_2/finite_cost_facilities.csv,reference_status,category,Reference-cost search outcome; finite_cost denotes a finite minimum and no_eligible_route denotes no eligible connection.
+data/figures/figure_2/finite_cost_facilities.csv,reference_cost_usd2024_kg,2024 USD per kg H2,Minimum complete delivery cost at the stated reference transport scale.
+data/figures/figure_2/finite_cost_facilities.csv,reference_winner_candidate_id,identifier,Identifier of the selected transport-chain candidate.
+data/figures/figure_2/finite_cost_facilities.csv,reference_winner_supply_id,identifier,Identifier of the supply project giving the minimum reference delivery cost.
+data/figures/figure_2/finite_cost_facilities.csv,candidate_id,identifier,Identifier of the selected transport-chain candidate.
+data/figures/figure_2/finite_cost_facilities.csv,mode,category,Transport mode of the selected delivery chain.
+data/figures/figure_2/finite_cost_facilities.csv,production_with_loss_usd2024_kg,2024 USD per kg H2,"Production cost per net delivered kilogram, including hydrogen replaced because of route losses."
+data/figures/figure_2/finite_cost_facilities.csv,transport_usd2024_kg,2024 USD per kg H2,Complete transport-chain cost per net delivered kilogram.
+data/figures/figure_2/finite_cost_facilities.csv,total_usd2024_kg,2024 USD per kg H2,Complete reference delivery cost per net delivered kilogram.
+data/figures/figure_2/reference_cost_ecdf.csv,reference_cost_usd2024_kg,2024 USD per kg H2,Minimum complete delivery cost at the stated reference transport scale.
+data/figures/figure_2/reference_cost_ecdf.csv,cumulative_facility_percent,%,"Cumulative number of finite-cost facilities divided by the 1,143 finite-cost facilities, multiplied by 100."
+data/figures/figure_2/sector_cost_summary.csv,group,category,Value of the grouping variable.
+data/figures/figure_2/sector_cost_summary.csv,n,count,Number of facilities or observations in the stated group.
+data/figures/figure_2/sector_cost_summary.csv,q25,2024 USD kg-1,Unweighted 25th percentile of reference delivery costs.
+data/figures/figure_2/sector_cost_summary.csv,median,2024 USD kg-1,Unweighted median reference delivery cost.
+data/figures/figure_2/sector_cost_summary.csv,q75,2024 USD kg-1,Unweighted 75th percentile of reference delivery costs.
+data/figures/figure_2/sector_cost_summary.csv,whisker_low,2024 USD kg-1,Smallest observed value within 1.5 interquartile ranges below the first quartile.
+data/figures/figure_2/sector_cost_summary.csv,whisker_high,2024 USD kg-1,Largest observed value within 1.5 interquartile ranges above the third quartile.
+data/figures/figure_2/sector_cost_summary.csv,min,2024 USD kg-1,Minimum observed reference cost.
+data/figures/figure_2/sector_cost_summary.csv,max,2024 USD kg-1,Maximum observed reference cost.
+data/figures/figure_3/candidate_connections.csv,source_bilateral_key,identifier,Stable identifier of the bilateral source-facility record.
+data/figures/figure_3/candidate_connections.csv,supply_id,identifier,Stable identifier of a hydrogen supply project.
+data/figures/figure_3/candidate_connections.csv,scenario_id,category,"Technology used to fill unspecified electrolysers, ALK or PEM; specified project technologies are retained."
+data/figures/figure_3/candidate_connections.csv,technology_case,category,"Technology used to fill unspecified electrolysers, ALK or PEM; specified project technologies are retained."
+data/figures/figure_3/candidate_connections.csv,boundary_case,category,"Connection boundary, C0 for domestic connections or C1 for cross-border-enabled connections."
+data/figures/figure_3/candidate_connections.csv,demand_id,identifier,Stable identifier of an industrial demand facility.
+data/figures/figure_3/candidate_connections.csv,q_ref_net_kg_y,kg H2 yr-1,Annual net delivery used as the reference transport scale.
+data/figures/figure_3/candidate_connections.csv,reference_min_delivered_cost_usd2024_kg,2024 USD per kg H2,Minimum bilateral complete delivery cost across eligible transport choices.
+data/figures/figure_3/candidate_connections.csv,eta_reference_cominimum_lower_bound,dimensionless,Net delivered hydrogen divided by source hydrogen; the minimum is retained among tied minimum-cost reference routes where applicable.
+data/figures/figure_3/candidate_connections.csv,in_p10,boolean,Whether the bilateral reference cost is within the common p10 threshold.
+data/figures/figure_3/candidate_connections.csv,in_p25,boolean,Whether the bilateral reference cost is within the common p25 threshold.
+data/figures/figure_3/candidate_connections.csv,in_p50,boolean,Whether the bilateral reference cost is within the common p50 threshold.
+data/figures/figure_3/candidate_connections.csv,in_p75,boolean,Whether the bilateral reference cost is within the common p75 threshold.
+data/figures/figure_3/candidate_connections.csv,in_p90,boolean,Whether the bilateral reference cost is within the common p90 threshold.
+data/figures/figure_3/candidate_connections.csv,in_p95,boolean,Whether the bilateral reference cost is within the common p95 threshold.
+data/figures/figure_3/candidate_connections.csv,threshold_mask,integer bit mask,"Threshold membership encoded with bits 1, 2, 4, 8, 16 and 32 for p10, p25, p50, p75, p90 and p95."
+data/figures/figure_3/candidate_connections.csv,first_included_threshold,category,Lowest listed common cost threshold that includes the bilateral connection.
+data/figures/figure_3/candidate_connections.csv,activation_status,category,Whether the bilateral connection enters at least one of the listed common cost thresholds.
+data/figures/figure_3/candidate_connections.csv,facility_name,text,Facility name retained from the processed inventory.
+data/figures/figure_3/candidate_connections.csv,demand_country_iso3,ISO 3166-1 alpha-3,Three-letter country code for the facility or supply project identified in this row.
+data/figures/figure_3/candidate_connections.csv,sector,category,Industrial sector.
+data/figures/figure_3/candidate_connections.csv,demand_lon,degrees east,Longitude of the facility or project identified in this row.
+data/figures/figure_3/candidate_connections.csv,demand_lat,degrees north,Latitude of the facility or project identified in this row.
+data/figures/figure_3/candidate_connections.csv,model_demand_kg_y,kg H2 yr-1,Annual hydrogen demand of the facility used in the model.
+data/figures/figure_3/candidate_connections.csv,reachable_supply_count,count,Number of candidate supply projects within the common cost threshold for the facility.
+data/figures/figure_3/candidate_connections.csv,potential_supply_to_demand_ratio,dimensionless,Per-facility potential net supply divided by annual facility demand.
+data/figures/figure_3/candidate_connections.csv,project_name,text,Hydrogen project name.
+data/figures/figure_3/candidate_connections.csv,supply_country_iso3,ISO 3166-1 alpha-3,Three-letter country code for the facility or supply project identified in this row.
+data/figures/figure_3/candidate_connections.csv,supply_lon,degrees east,Longitude of the facility or project identified in this row.
+data/figures/figure_3/candidate_connections.csv,supply_lat,degrees north,Latitude of the facility or project identified in this row.
+data/figures/figure_3/candidate_connections.csv,model_available_kg_y,kg H2 yr-1,Annual hydrogen supply available at the project gate.
+data/figures/figure_3/candidate_connections.csv,reachable_demand_count,count,Number of candidate demand facilities within the common cost threshold for the source.
+data/figures/figure_3/candidate_connections.csv,opportunity_contribution_kg_y,kg H2 yr-1,"Project capacity multiplied by bilateral route recovery, contributing to the facility's potential net supply."
+data/figures/figure_3/candidate_connections.csv,cross_border,boolean,Whether the supply project and facility are in different countries.
+data/figures/figure_3/candidate_connections.csv,supply_shared_by_multiple_facilities,boolean,Whether the source is a candidate for more than one facility.
+data/figures/figure_3/candidate_supply_projects.csv,supply_id,identifier,Stable identifier of a hydrogen supply project.
+data/figures/figure_3/candidate_supply_projects.csv,country_iso3,ISO 3166-1 alpha-3,Three-letter country code for the facility or supply project identified in this row.
+data/figures/figure_3/candidate_supply_projects.csv,lon,degrees east,Longitude of the facility or project identified in this row.
+data/figures/figure_3/candidate_supply_projects.csv,lat,degrees north,Latitude of the facility or project identified in this row.
+data/figures/figure_3/candidate_supply_projects.csv,model_available_kg_y,kg H2 yr-1,Annual hydrogen supply available at the project gate.
+data/figures/figure_3/candidate_supply_projects.csv,scenario_id,category,"Technology used to fill unspecified electrolysers, ALK or PEM; specified project technologies are retained."
+data/figures/figure_3/candidate_supply_projects.csv,technology_case,category,"Technology used to fill unspecified electrolysers, ALK or PEM; specified project technologies are retained."
+data/figures/figure_3/candidate_supply_projects.csv,boundary_case,category,"Connection boundary, C0 for domestic connections or C1 for cross-border-enabled connections."
+data/figures/figure_3/candidate_supply_projects.csv,q_ref_net_kg_y,kg H2 yr-1,Annual net delivery used as the reference transport scale.
+data/figures/figure_3/candidate_supply_projects.csv,threshold_label,category,"Common cost-threshold label, p10, p25, p50, p75, p90 or p95."
+data/figures/figure_3/candidate_supply_projects.csv,threshold_usd2024_kg,2024 USD per kg H2,Common cost threshold derived from the demand-weighted reference-cost distribution.
+data/figures/figure_3/candidate_supply_projects.csv,reachable_demand_count,count,Number of candidate demand facilities within the common cost threshold for the source.
+data/figures/figure_3/candidate_supply_projects.csv,potential_demand_kg_y,kg H2 yr-1,Sum of annual demands of the facilities linked by candidate connections in this row or group.
+data/figures/figure_3/candidate_supply_projects.csv,potential_source_equivalent_demand_kg_y,kg H2 yr-1,Candidate facility demand converted to hydrogen required at the source using route recovery.
+data/figures/figure_3/candidate_supply_projects.csv,status,category,Connection status under the stated common cost threshold.
+data/figures/figure_3/candidate_supply_projects.csv,project_name,text,Hydrogen project name.
+data/figures/figure_3/candidate_supply_projects.csv,connected_demand_country_count,count,Number of countries represented by the source's candidate demand facilities.
+data/figures/figure_3/candidate_supply_projects.csv,cross_border_edge_count,count,Number of candidate source-facility connections across country borders.
+data/figures/figure_3/candidate_supply_projects.csv,connected_demand_kg_y,kg H2 yr-1,Sum of annual demands of the facilities linked by candidate connections in this row or group.
+data/figures/figure_3/candidate_supply_projects.csv,shared_by_multiple_facilities,boolean,Whether the source is a candidate for more than one facility.
+data/figures/figure_3/candidate_supply_projects.csv,shared_across_multiple_demand_countries,boolean,Whether candidate facilities for the source span more than one country.
+data/figures/figure_3/candidate_supply_projects.csv,model_available_kt_y,kt H2 yr-1,Annual hydrogen supply available at the project gate.
+data/figures/figure_3/connected_facilities.csv,demand_id,identifier,Stable identifier of an industrial demand facility.
+data/figures/figure_3/connected_facilities.csv,country_iso3,ISO 3166-1 alpha-3,Three-letter country code for the facility or supply project identified in this row.
+data/figures/figure_3/connected_facilities.csv,sector,category,Industrial sector.
+data/figures/figure_3/connected_facilities.csv,lon,degrees east,Longitude of the facility or project identified in this row.
+data/figures/figure_3/connected_facilities.csv,lat,degrees north,Latitude of the facility or project identified in this row.
+data/figures/figure_3/connected_facilities.csv,model_demand_kg_y,kg H2 yr-1,Annual hydrogen demand of the facility used in the model.
+data/figures/figure_3/connected_facilities.csv,scenario_id,category,"Technology used to fill unspecified electrolysers, ALK or PEM; specified project technologies are retained."
+data/figures/figure_3/connected_facilities.csv,technology_case,category,"Technology used to fill unspecified electrolysers, ALK or PEM; specified project technologies are retained."
+data/figures/figure_3/connected_facilities.csv,boundary_case,category,"Connection boundary, C0 for domestic connections or C1 for cross-border-enabled connections."
+data/figures/figure_3/connected_facilities.csv,q_ref_net_kg_y,kg H2 yr-1,Annual net delivery used as the reference transport scale.
+data/figures/figure_3/connected_facilities.csv,threshold_label,category,"Common cost-threshold label, p10, p25, p50, p75, p90 or p95."
+data/figures/figure_3/connected_facilities.csv,threshold_usd2024_kg,2024 USD per kg H2,Common cost threshold derived from the demand-weighted reference-cost distribution.
+data/figures/figure_3/connected_facilities.csv,reachable_supply_count,count,Number of candidate supply projects within the common cost threshold for the facility.
+data/figures/figure_3/connected_facilities.csv,potential_deliverable_supply_kg_y,kg H2 yr-1,"Sum of candidate project capacities adjusted for route losses, considered separately for this facility."
+data/figures/figure_3/connected_facilities.csv,potential_supply_to_demand_ratio,dimensionless,Per-facility potential net supply divided by annual facility demand.
+data/figures/figure_3/connected_facilities.csv,status,category,Connection status under the stated common cost threshold.
+data/figures/figure_3/connected_facilities.csv,facility_id,identifier,Facility identifier retained from the source inventory.
+data/figures/figure_3/connected_facilities.csv,facility_name,text,Facility name retained from the processed inventory.
+data/figures/figure_3/connected_facilities.csv,reference_status,category,Reference-cost search outcome; finite_cost denotes a finite minimum and no_eligible_route denotes no eligible connection.
+data/figures/figure_3/connected_facilities.csv,reference_cost_usd2024_kg,2024 USD per kg H2,Minimum complete delivery cost at the stated reference transport scale.
+data/figures/figure_3/connected_facilities.csv,reference_winner_supply_id,identifier,Identifier of the supply project giving the minimum reference delivery cost.
+data/figures/figure_3/connected_facilities.csv,connected,boolean,Whether the facility has at least one source within the stated common cost threshold.
+data/figures/figure_3/connected_facilities.csv,finite_reference_cost,boolean,Whether the facility has a finite minimum reference cost.
+data/figures/figure_3/connected_facilities.csv,opportunity_state,category,Facility classification by candidate access and whether potential net supply reaches facility demand.
+data/figures/figure_3/connected_facilities.csv,potential_supply_kt_y,kt H2 yr-1,Potential net supply considered separately for this facility.
+data/figures/figure_3/connected_facilities.csv,demand_kt_y,kt H2 yr-1,Sum of annual hydrogen demand across the stated facility population.
+data/figures/figure_3/connection_matrix.csv,supply_id,identifier,Stable identifier of a hydrogen supply project.
+data/figures/figure_3/connection_matrix.csv,DEM-*,0 or 1,Candidate incidence for the facility identified by this column; rows identify supply projects.
+data/figures/figure_3/country_summary.csv,scenario_id,category,"Technology used to fill unspecified electrolysers, ALK or PEM; specified project technologies are retained."
+data/figures/figure_3/country_summary.csv,threshold_label,category,"Common cost-threshold label, p10, p25, p50, p75, p90 or p95."
+data/figures/figure_3/country_summary.csv,grouping,category,"Variable used to group facilities, such as country or industrial sector."
+data/figures/figure_3/country_summary.csv,group,category,Value of the grouping variable.
+data/figures/figure_3/country_summary.csv,all_facility_count,count,Number of facilities in the stated population or group.
+data/figures/figure_3/country_summary.csv,connected_facility_count,count,Number of facilities with at least one candidate source within the common cost threshold.
+data/figures/figure_3/country_summary.csv,connected_percent_all,%,"Connected facilities divided by all facilities in the stated population, multiplied by 100."
+data/figures/figure_3/country_summary.csv,multiple_candidate_count,count,Number of facilities with at least two candidate sources within the common cost threshold.
+data/figures/figure_3/country_summary.csv,single_candidate_count,count,Number of facilities with exactly one candidate source within the common cost threshold.
+data/figures/figure_3/country_summary.csv,potential_ratio_ge_one_count,count,Number of facilities whose potential net supply is at least their annual demand.
+data/figures/figure_3/country_summary.csv,potential_ratio_below_one_connected_count,count,Number of connected facilities whose potential net supply is below their annual demand.
+data/figures/figure_3/country_summary.csv,all_demand_kg_y,kg H2 yr-1,Sum of annual hydrogen demand across all facilities in the stated group.
+data/figures/figure_3/country_summary.csv,connected_demand_kg_y,kg H2 yr-1,Sum of annual demands of the facilities linked by candidate connections in this row or group.
+data/figures/figure_3/country_summary.csv,ratio_ge_one_facilities_demand_kg_y,kg H2 yr-1,Total demand of facilities whose potential net supply is at least their annual demand.
+data/figures/figure_3/country_summary.csv,connected_reference_cost_usd2024_kg_p10,2024 USD kg-1,p10 among facilities with at least one candidate. Minimum reference delivered cost at the stated annual reference scale.
+data/figures/figure_3/country_summary.csv,connected_reference_cost_usd2024_kg_p25,2024 USD kg-1,p25 among facilities with at least one candidate. Minimum reference delivered cost at the stated annual reference scale.
+data/figures/figure_3/country_summary.csv,connected_reference_cost_usd2024_kg_median,2024 USD kg-1,median among facilities with at least one candidate. Minimum reference delivered cost at the stated annual reference scale.
+data/figures/figure_3/country_summary.csv,connected_reference_cost_usd2024_kg_p75,2024 USD kg-1,p75 among facilities with at least one candidate. Minimum reference delivered cost at the stated annual reference scale.
+data/figures/figure_3/country_summary.csv,connected_reference_cost_usd2024_kg_p90,2024 USD kg-1,p90 among facilities with at least one candidate. Minimum reference delivered cost at the stated annual reference scale.
+data/figures/figure_3/country_summary.csv,connected_reference_cost_usd2024_kg_min,2024 USD kg-1,min among facilities with at least one candidate. Minimum reference delivered cost at the stated annual reference scale.
+data/figures/figure_3/country_summary.csv,connected_reference_cost_usd2024_kg_max,2024 USD kg-1,max among facilities with at least one candidate. Minimum reference delivered cost at the stated annual reference scale.
+data/figures/figure_3/country_summary.csv,connected_reachable_supply_count_p10,count,10th percentile among facilities with at least one candidate source. Number of candidate supply projects within the common cost threshold for the facility.
+data/figures/figure_3/country_summary.csv,connected_reachable_supply_count_p25,count,25th percentile among facilities with at least one candidate source. Number of candidate supply projects within the common cost threshold for the facility.
+data/figures/figure_3/country_summary.csv,connected_reachable_supply_count_median,count,Median among facilities with at least one candidate source. Number of candidate supply projects within the common cost threshold for the facility.
+data/figures/figure_3/country_summary.csv,connected_reachable_supply_count_p75,count,75th percentile among facilities with at least one candidate source. Number of candidate supply projects within the common cost threshold for the facility.
+data/figures/figure_3/country_summary.csv,connected_reachable_supply_count_p90,count,90th percentile among facilities with at least one candidate source. Number of candidate supply projects within the common cost threshold for the facility.
+data/figures/figure_3/country_summary.csv,connected_reachable_supply_count_min,count,Minimum among facilities with at least one candidate source. Number of candidate supply projects within the common cost threshold for the facility.
+data/figures/figure_3/country_summary.csv,connected_reachable_supply_count_max,count,Maximum among facilities with at least one candidate source. Number of candidate supply projects within the common cost threshold for the facility.
+data/figures/figure_3/country_summary.csv,connected_potential_deliverable_supply_kg_y_p10,kg yr-1,p10 among facilities with at least one candidate. Per-facility potential net supply from candidates within the common cost threshold.
+data/figures/figure_3/country_summary.csv,connected_potential_deliverable_supply_kg_y_p25,kg yr-1,p25 among facilities with at least one candidate. Per-facility potential net supply from candidates within the common cost threshold.
+data/figures/figure_3/country_summary.csv,connected_potential_deliverable_supply_kg_y_median,kg yr-1,median among facilities with at least one candidate. Per-facility potential net supply from candidates within the common cost threshold.
+data/figures/figure_3/country_summary.csv,connected_potential_deliverable_supply_kg_y_p75,kg yr-1,p75 among facilities with at least one candidate. Per-facility potential net supply from candidates within the common cost threshold.
+data/figures/figure_3/country_summary.csv,connected_potential_deliverable_supply_kg_y_p90,kg yr-1,p90 among facilities with at least one candidate. Per-facility potential net supply from candidates within the common cost threshold.
+data/figures/figure_3/country_summary.csv,connected_potential_deliverable_supply_kg_y_min,kg yr-1,min among facilities with at least one candidate. Per-facility potential net supply from candidates within the common cost threshold.
+data/figures/figure_3/country_summary.csv,connected_potential_deliverable_supply_kg_y_max,kg yr-1,max among facilities with at least one candidate. Per-facility potential net supply from candidates within the common cost threshold.
+data/figures/figure_3/country_summary.csv,connected_potential_supply_to_demand_ratio_p10,dimensionless,p10 among facilities with at least one candidate. Potential net supply divided by annual facility demand.
+data/figures/figure_3/country_summary.csv,connected_potential_supply_to_demand_ratio_p25,dimensionless,p25 among facilities with at least one candidate. Potential net supply divided by annual facility demand.
+data/figures/figure_3/country_summary.csv,connected_potential_supply_to_demand_ratio_median,dimensionless,Median potential net supply divided by facility demand among connected facilities.
+data/figures/figure_3/country_summary.csv,connected_potential_supply_to_demand_ratio_p75,dimensionless,p75 among facilities with at least one candidate. Potential net supply divided by annual facility demand.
+data/figures/figure_3/country_summary.csv,connected_potential_supply_to_demand_ratio_p90,dimensionless,p90 among facilities with at least one candidate. Potential net supply divided by annual facility demand.
+data/figures/figure_3/country_summary.csv,connected_potential_supply_to_demand_ratio_min,dimensionless,min among facilities with at least one candidate. Potential net supply divided by annual facility demand.
+data/figures/figure_3/country_summary.csv,connected_potential_supply_to_demand_ratio_max,dimensionless,max among facilities with at least one candidate. Potential net supply divided by annual facility demand.
+data/figures/figure_3/country_summary.csv,connected_model_demand_kg_y_p10,kg yr-1,p10 among facilities with at least one candidate. Annual hydrogen demand of the facility.
+data/figures/figure_3/country_summary.csv,connected_model_demand_kg_y_p25,kg yr-1,p25 among facilities with at least one candidate. Annual hydrogen demand of the facility.
+data/figures/figure_3/country_summary.csv,connected_model_demand_kg_y_median,kg yr-1,median among facilities with at least one candidate. Annual hydrogen demand of the facility.
+data/figures/figure_3/country_summary.csv,connected_model_demand_kg_y_p75,kg yr-1,p75 among facilities with at least one candidate. Annual hydrogen demand of the facility.
+data/figures/figure_3/country_summary.csv,connected_model_demand_kg_y_p90,kg yr-1,p90 among facilities with at least one candidate. Annual hydrogen demand of the facility.
+data/figures/figure_3/country_summary.csv,connected_model_demand_kg_y_min,kg yr-1,min among facilities with at least one candidate. Annual hydrogen demand of the facility.
+data/figures/figure_3/country_summary.csv,connected_model_demand_kg_y_max,kg yr-1,max among facilities with at least one candidate. Annual hydrogen demand of the facility.
+data/figures/figure_3/country_supply_comparison.csv,country,category,"Country name, country code or explicitly labelled country grouping."
+data/figures/figure_3/country_supply_comparison.csv,n,count,Number of facilities or observations in the stated group.
+data/figures/figure_3/country_supply_comparison.csv,ratio_ge1,count,Number of facilities whose potential net supply is at least their annual demand.
+data/figures/figure_3/country_supply_comparison.csv,ratio_below1,count,Number of connected facilities whose potential net supply is below their annual demand.
+data/figures/figure_3/country_supply_comparison.csv,country_count,count,Number of countries represented in the displayed group.
+data/figures/figure_3/country_supply_comparison.csv,ratio_p25,dimensionless,25th percentile of potential-supply-to-demand ratios among connected facilities in the group.
+data/figures/figure_3/country_supply_comparison.csv,ratio_median,dimensionless,Median potential-supply-to-demand ratio among connected facilities in the group.
+data/figures/figure_3/country_supply_comparison.csv,ratio_p75,dimensionless,75th percentile of potential-supply-to-demand ratios among connected facilities in the group.
+data/figures/figure_3/facility_order.csv,column_zero_based,index,Zero-based facility-column position in the candidate connection matrix.
+data/figures/figure_3/facility_order.csv,demand_id,identifier,Stable identifier of an industrial demand facility.
+data/figures/figure_3/facility_order.csv,country_iso3,ISO 3166-1 alpha-3,Three-letter country code for the facility or supply project identified in this row.
+data/figures/figure_3/facility_order.csv,reference_cost_usd2024_kg,2024 USD per kg H2,Minimum complete delivery cost at the stated reference transport scale.
+data/figures/figure_3/facility_order.csv,block,index,Contiguous display block used to group facility columns in the candidate connection matrix.
+data/figures/figure_3/project_order.csv,row_zero_based,index,Zero-based supply-project row position in the candidate connection matrix.
+data/figures/figure_3/project_order.csv,supply_id,identifier,Stable identifier of a hydrogen supply project.
+data/figures/figure_3/project_order.csv,country_iso3,ISO 3166-1 alpha-3,Three-letter country code for the facility or supply project identified in this row.
+data/figures/figure_3/project_order.csv,model_available_kt_y,kt H2 yr-1,Annual hydrogen supply available at the project gate.
+data/figures/figure_3/project_order.csv,reachable_demand_count,count,Number of candidate demand facilities within the common cost threshold for the source.
+data/figures/figure_3/rank_correlations.csv,scenario_id,category,"Technology used to fill unspecified electrolysers, ALK or PEM; specified project technologies are retained."
+data/figures/figure_3/rank_correlations.csv,threshold_label,category,"Common cost-threshold label, p10, p25, p50, p75, p90 or p95."
+data/figures/figure_3/rank_correlations.csv,n,count,Number of paired facilities used to calculate the correlation.
+data/figures/figure_3/rank_correlations.csv,x,field name,First variable in the descriptive correlation.
+data/figures/figure_3/rank_correlations.csv,y,field name,Second variable in the descriptive correlation.
+data/figures/figure_3/rank_correlations.csv,spearman_rho,dimensionless,"Spearman rank correlation of the paired variables, with equal facility weights."
+data/figures/figure_3/threshold_response.csv,scenario_id,category,"Technology used to fill unspecified electrolysers, ALK or PEM; specified project technologies are retained."
+data/figures/figure_3/threshold_response.csv,boundary_case,category,"Connection boundary, C0 for domestic connections or C1 for cross-border-enabled connections."
+data/figures/figure_3/threshold_response.csv,q_ref_net_kg_y,kg H2 yr-1,Annual net delivery used as the reference transport scale.
+data/figures/figure_3/threshold_response.csv,threshold_label,category,"Common cost-threshold label, p10, p25, p50, p75, p90 or p95."
+data/figures/figure_3/threshold_response.csv,threshold_usd2024_kg,2024 USD per kg H2,Common cost threshold derived from the demand-weighted reference-cost distribution.
+data/figures/figure_3/threshold_response.csv,all_facility_count,count,Number of facilities in the stated population or group.
+data/figures/figure_3/threshold_response.csv,connected_facility_count,count,Number of facilities with at least one candidate source within the common cost threshold.
+data/figures/figure_3/threshold_response.csv,connected_percent_all,%,"Connected facilities divided by all facilities in the stated population, multiplied by 100."
+data/figures/figure_3/threshold_response.csv,multiple_candidate_count,count,Number of facilities with at least two candidate sources within the common cost threshold.
+data/figures/figure_3/threshold_response.csv,single_candidate_count,count,Number of facilities with exactly one candidate source within the common cost threshold.
+data/figures/figure_3/threshold_response.csv,potential_ratio_ge_one_count,count,Number of facilities whose potential net supply is at least their annual demand.
+data/figures/figure_3/threshold_response.csv,potential_ratio_below_one_connected_count,count,Number of connected facilities whose potential net supply is below their annual demand.
+data/figures/figure_3/threshold_response.csv,all_demand_kg_y,kg H2 yr-1,Sum of annual hydrogen demand across all facilities in the stated group.
+data/figures/figure_3/threshold_response.csv,connected_demand_kg_y,kg H2 yr-1,Sum of annual demands of the facilities linked by candidate connections in this row or group.
+data/figures/figure_3/threshold_response.csv,ratio_ge_one_facilities_demand_kg_y,kg H2 yr-1,Total demand of facilities whose potential net supply is at least their annual demand.
+data/figures/figure_3/threshold_response.csv,connected_reference_cost_usd2024_kg_p10,2024 USD kg-1,p10 among facilities with at least one candidate. Minimum reference delivered cost at the stated annual reference scale.
+data/figures/figure_3/threshold_response.csv,connected_reference_cost_usd2024_kg_p25,2024 USD kg-1,p25 among facilities with at least one candidate. Minimum reference delivered cost at the stated annual reference scale.
+data/figures/figure_3/threshold_response.csv,connected_reference_cost_usd2024_kg_median,2024 USD kg-1,median among facilities with at least one candidate. Minimum reference delivered cost at the stated annual reference scale.
+data/figures/figure_3/threshold_response.csv,connected_reference_cost_usd2024_kg_p75,2024 USD kg-1,p75 among facilities with at least one candidate. Minimum reference delivered cost at the stated annual reference scale.
+data/figures/figure_3/threshold_response.csv,connected_reference_cost_usd2024_kg_p90,2024 USD kg-1,p90 among facilities with at least one candidate. Minimum reference delivered cost at the stated annual reference scale.
+data/figures/figure_3/threshold_response.csv,connected_reference_cost_usd2024_kg_min,2024 USD kg-1,min among facilities with at least one candidate. Minimum reference delivered cost at the stated annual reference scale.
+data/figures/figure_3/threshold_response.csv,connected_reference_cost_usd2024_kg_max,2024 USD kg-1,max among facilities with at least one candidate. Minimum reference delivered cost at the stated annual reference scale.
+data/figures/figure_3/threshold_response.csv,connected_reachable_supply_count_p10,count,10th percentile among facilities with at least one candidate source. Number of candidate supply projects within the common cost threshold for the facility.
+data/figures/figure_3/threshold_response.csv,connected_reachable_supply_count_p25,count,25th percentile among facilities with at least one candidate source. Number of candidate supply projects within the common cost threshold for the facility.
+data/figures/figure_3/threshold_response.csv,connected_reachable_supply_count_median,count,Median among facilities with at least one candidate source. Number of candidate supply projects within the common cost threshold for the facility.
+data/figures/figure_3/threshold_response.csv,connected_reachable_supply_count_p75,count,75th percentile among facilities with at least one candidate source. Number of candidate supply projects within the common cost threshold for the facility.
+data/figures/figure_3/threshold_response.csv,connected_reachable_supply_count_p90,count,90th percentile among facilities with at least one candidate source. Number of candidate supply projects within the common cost threshold for the facility.
+data/figures/figure_3/threshold_response.csv,connected_reachable_supply_count_min,count,Minimum among facilities with at least one candidate source. Number of candidate supply projects within the common cost threshold for the facility.
+data/figures/figure_3/threshold_response.csv,connected_reachable_supply_count_max,count,Maximum among facilities with at least one candidate source. Number of candidate supply projects within the common cost threshold for the facility.
+data/figures/figure_3/threshold_response.csv,connected_potential_deliverable_supply_kg_y_p10,kg yr-1,p10 among facilities with at least one candidate. Per-facility potential net supply from candidates within the common cost threshold.
+data/figures/figure_3/threshold_response.csv,connected_potential_deliverable_supply_kg_y_p25,kg yr-1,p25 among facilities with at least one candidate. Per-facility potential net supply from candidates within the common cost threshold.
+data/figures/figure_3/threshold_response.csv,connected_potential_deliverable_supply_kg_y_median,kg yr-1,median among facilities with at least one candidate. Per-facility potential net supply from candidates within the common cost threshold.
+data/figures/figure_3/threshold_response.csv,connected_potential_deliverable_supply_kg_y_p75,kg yr-1,p75 among facilities with at least one candidate. Per-facility potential net supply from candidates within the common cost threshold.
+data/figures/figure_3/threshold_response.csv,connected_potential_deliverable_supply_kg_y_p90,kg yr-1,p90 among facilities with at least one candidate. Per-facility potential net supply from candidates within the common cost threshold.
+data/figures/figure_3/threshold_response.csv,connected_potential_deliverable_supply_kg_y_min,kg yr-1,min among facilities with at least one candidate. Per-facility potential net supply from candidates within the common cost threshold.
+data/figures/figure_3/threshold_response.csv,connected_potential_deliverable_supply_kg_y_max,kg yr-1,max among facilities with at least one candidate. Per-facility potential net supply from candidates within the common cost threshold.
+data/figures/figure_3/threshold_response.csv,connected_potential_supply_to_demand_ratio_p10,dimensionless,p10 among facilities with at least one candidate. Potential net supply divided by annual facility demand.
+data/figures/figure_3/threshold_response.csv,connected_potential_supply_to_demand_ratio_p25,dimensionless,p25 among facilities with at least one candidate. Potential net supply divided by annual facility demand.
+data/figures/figure_3/threshold_response.csv,connected_potential_supply_to_demand_ratio_median,dimensionless,Median potential net supply divided by facility demand among connected facilities.
+data/figures/figure_3/threshold_response.csv,connected_potential_supply_to_demand_ratio_p75,dimensionless,p75 among facilities with at least one candidate. Potential net supply divided by annual facility demand.
+data/figures/figure_3/threshold_response.csv,connected_potential_supply_to_demand_ratio_p90,dimensionless,p90 among facilities with at least one candidate. Potential net supply divided by annual facility demand.
+data/figures/figure_3/threshold_response.csv,connected_potential_supply_to_demand_ratio_min,dimensionless,min among facilities with at least one candidate. Potential net supply divided by annual facility demand.
+data/figures/figure_3/threshold_response.csv,connected_potential_supply_to_demand_ratio_max,dimensionless,max among facilities with at least one candidate. Potential net supply divided by annual facility demand.
+data/figures/figure_3/threshold_response.csv,connected_model_demand_kg_y_p10,kg yr-1,p10 among facilities with at least one candidate. Annual hydrogen demand of the facility.
+data/figures/figure_3/threshold_response.csv,connected_model_demand_kg_y_p25,kg yr-1,p25 among facilities with at least one candidate. Annual hydrogen demand of the facility.
+data/figures/figure_3/threshold_response.csv,connected_model_demand_kg_y_median,kg yr-1,median among facilities with at least one candidate. Annual hydrogen demand of the facility.
+data/figures/figure_3/threshold_response.csv,connected_model_demand_kg_y_p75,kg yr-1,p75 among facilities with at least one candidate. Annual hydrogen demand of the facility.
+data/figures/figure_3/threshold_response.csv,connected_model_demand_kg_y_p90,kg yr-1,p90 among facilities with at least one candidate. Annual hydrogen demand of the facility.
+data/figures/figure_3/threshold_response.csv,connected_model_demand_kg_y_min,kg yr-1,min among facilities with at least one candidate. Annual hydrogen demand of the facility.
+data/figures/figure_3/threshold_response.csv,connected_model_demand_kg_y_max,kg yr-1,max among facilities with at least one candidate. Annual hydrogen demand of the facility.
+data/figures/figure_3/threshold_response.csv,active_supply_count,count,Number of sources with at least one candidate facility under the stated cost threshold.
+data/figures/figure_3/threshold_response.csv,shared_supply_count,count,Number of sources with more than one candidate facility under the stated cost threshold.
+data/figures/figure_4/all_facilities.csv,boundary,category,"Connection boundary, C0 for domestic connections or C1 for cross-border-enabled connections."
+data/figures/figure_4/all_facilities.csv,scenario,category,"Technology used to fill unspecified electrolysers, ALK or PEM; specified project technologies are retained."
+data/figures/figure_4/all_facilities.csv,actual_net_kg_y,kg H2 yr-1,Annual net hydrogen delivered after route losses.
+data/figures/figure_4/all_facilities.csv,annual_complete_usd2024,2024 USD yr-1,Annual production and complete transport-chain cost.
+data/figures/figure_4/all_facilities.csv,average_delivery_usd2024_kg,2024 USD per kg H2,Complete annual cost divided by allocated annual net delivery.
+data/figures/figure_4/all_facilities.csv,demand_cap_kg_y,kg H2 yr-1,Annual hydrogen demand of the facility used in the model.
+data/figures/figure_4/all_facilities.csv,demand_id,identifier,Stable identifier of an industrial demand facility.
+data/figures/figure_4/all_facilities.csv,service_status,category,"Allocation status, UNSERVED, PARTIAL or FULL."
+data/figures/figure_4/all_facilities.csv,unserved_kg_y,kg H2 yr-1,Annual facility demand minus allocated net hydrogen delivery.
+data/figures/figure_4/all_facilities.csv,selected_net_kg_y,kg H2 yr-1,Annual net delivery represented by the allocation approximation.
+data/figures/figure_4/all_facilities.csv,selected_average_usd2024_kg,2024 USD per kg H2,Average delivery cost represented by the allocation approximation.
+data/figures/figure_4/all_facilities.csv,annual_transport_usd2024_y,2024 USD yr-1,Annual complete transport-chain cost.
+data/figures/figure_4/all_facilities.csv,annual_production_usd2024_y,2024 USD yr-1,Annual production cost for hydrogen withdrawn at the source.
+data/figures/figure_4/all_facilities.csv,allocated_minus_selected_usd2024_kg,2024 USD per kg H2,Recomputed complete-chain cost per kilogram minus the allocation approximation.
+data/figures/figure_4/all_facilities.csv,allocated_minus_selected_relative,dimensionless,"Complete-chain minus approximate average delivery cost, divided by the approximate cost."
+data/figures/figure_4/all_facilities.csv,lon,degrees east,Longitude of the facility or project identified in this row.
+data/figures/figure_4/all_facilities.csv,lat,degrees north,Latitude of the facility or project identified in this row.
+data/figures/figure_4/all_facilities.csv,iso3,ISO 3166-1 alpha-3,Three-letter country code for the facility or supply project identified in this row.
+data/figures/figure_4/all_facilities.csv,facility_id,identifier,Facility identifier retained from the source inventory.
+data/figures/figure_4/all_facilities.csv,facility_name,text,Facility name retained from the processed inventory.
+data/figures/figure_4/all_facilities.csv,sector,category,Industrial sector.
+data/figures/figure_4/all_facilities.csv,process_type,category,Industrial process classification retained from the inventory.
+data/figures/figure_4/all_facilities.csv,model_demand_kg_y,kg H2 yr-1,Annual hydrogen demand of the facility used in the model.
+data/figures/figure_4/all_facilities.csv,reference_cost_usd2024_kg,2024 USD per kg H2,Minimum complete delivery cost at the stated reference transport scale.
+data/figures/figure_4/all_facilities.csv,reference_winner_supply_id,identifier,Identifier of the supply project giving the minimum reference delivery cost.
+data/figures/figure_4/all_facilities.csv,threshold_usd2024_kg,2024 USD per kg H2,Common cost threshold derived from the demand-weighted reference-cost distribution.
+data/figures/figure_4/all_facilities.csv,reachable_supply_count,count,Number of candidate supply projects within the common cost threshold for the facility.
+data/figures/figure_4/all_facilities.csv,potential_deliverable_supply_kg_y,kg H2 yr-1,"Sum of candidate project capacities adjusted for route losses, considered separately for this facility."
+data/figures/figure_4/all_facilities.csv,potential_supply_to_demand_ratio,dimensionless,Per-facility potential net supply divided by annual facility demand.
+data/figures/figure_4/all_facilities.csv,served,boolean,Whether allocated net delivery exceeds the numerical zero criterion.
+data/figures/figure_4/all_facilities.csv,service_ratio,dimensionless,Allocated annual net delivery divided by annual demand for the facility or group.
+data/figures/figure_4/all_facilities.csv,service_pct,%,"Allocated annual net delivery divided by annual demand for the facility or group, multiplied by 100."
+data/figures/figure_4/all_facilities.csv,net_kt_y,kt H2 yr-1,Annual net hydrogen delivered after route losses.
+data/figures/figure_4/all_facilities.csv,threshold_connected,boolean,Whether the facility has at least one source within the stated common cost threshold.
+data/figures/figure_4/all_facilities.csv,potential_ratio_ge1,boolean,Whether per-facility potential supply is at least as large as facility demand.
+data/figures/figure_4/all_facilities.csv,below10_actual_cost,boolean,Whether the facility is supplied at an allocated delivery cost below 10 USD kg-1.
+data/figures/figure_4/all_facilities.csv,actual_supply_count,count,Number of sources with positive allocated delivery to the facility.
+data/figures/figure_4/all_facilities.csv,actual_supply_country_count,count,Number of source countries with positive allocated delivery to the facility.
+data/figures/figure_4/all_facilities.csv,net_from_threshold_candidates_kg_y,kg H2 yr-1,Allocated net delivery from source-facility pairs also contained in the common-threshold candidate set.
+data/figures/figure_4/allocated_cost_cdf.csv,boundary,category,"Connection boundary, C0 for domestic connections or C1 for cross-border-enabled connections."
+data/figures/figure_4/allocated_cost_cdf.csv,scenario,category,"Technology used to fill unspecified electrolysers, ALK or PEM; specified project technologies are retained."
+data/figures/figure_4/allocated_cost_cdf.csv,actual_net_kg_y,kg H2 yr-1,Annual net hydrogen delivered after route losses.
+data/figures/figure_4/allocated_cost_cdf.csv,annual_complete_usd2024,2024 USD yr-1,Annual production and complete transport-chain cost.
+data/figures/figure_4/allocated_cost_cdf.csv,average_delivery_usd2024_kg,2024 USD per kg H2,Complete annual cost divided by allocated annual net delivery.
+data/figures/figure_4/allocated_cost_cdf.csv,demand_cap_kg_y,kg H2 yr-1,Annual hydrogen demand of the facility used in the model.
+data/figures/figure_4/allocated_cost_cdf.csv,demand_id,identifier,Stable identifier of an industrial demand facility.
+data/figures/figure_4/allocated_cost_cdf.csv,service_status,category,"Allocation status, UNSERVED, PARTIAL or FULL."
+data/figures/figure_4/allocated_cost_cdf.csv,unserved_kg_y,kg H2 yr-1,Annual facility demand minus allocated net hydrogen delivery.
+data/figures/figure_4/allocated_cost_cdf.csv,selected_net_kg_y,kg H2 yr-1,Annual net delivery represented by the allocation approximation.
+data/figures/figure_4/allocated_cost_cdf.csv,selected_average_usd2024_kg,2024 USD per kg H2,Average delivery cost represented by the allocation approximation.
+data/figures/figure_4/allocated_cost_cdf.csv,annual_transport_usd2024_y,2024 USD yr-1,Annual complete transport-chain cost.
+data/figures/figure_4/allocated_cost_cdf.csv,annual_production_usd2024_y,2024 USD yr-1,Annual production cost for hydrogen withdrawn at the source.
+data/figures/figure_4/allocated_cost_cdf.csv,allocated_minus_selected_usd2024_kg,2024 USD per kg H2,Recomputed complete-chain cost per kilogram minus the allocation approximation.
+data/figures/figure_4/allocated_cost_cdf.csv,allocated_minus_selected_relative,dimensionless,"Complete-chain minus approximate average delivery cost, divided by the approximate cost."
+data/figures/figure_4/allocated_cost_cdf.csv,lon,degrees east,Longitude of the facility or project identified in this row.
+data/figures/figure_4/allocated_cost_cdf.csv,lat,degrees north,Latitude of the facility or project identified in this row.
+data/figures/figure_4/allocated_cost_cdf.csv,iso3,ISO 3166-1 alpha-3,Three-letter country code for the facility or supply project identified in this row.
+data/figures/figure_4/allocated_cost_cdf.csv,facility_id,identifier,Facility identifier retained from the source inventory.
+data/figures/figure_4/allocated_cost_cdf.csv,facility_name,text,Facility name retained from the processed inventory.
+data/figures/figure_4/allocated_cost_cdf.csv,sector,category,Industrial sector.
+data/figures/figure_4/allocated_cost_cdf.csv,process_type,category,Industrial process classification retained from the inventory.
+data/figures/figure_4/allocated_cost_cdf.csv,model_demand_kg_y,kg H2 yr-1,Annual hydrogen demand of the facility used in the model.
+data/figures/figure_4/allocated_cost_cdf.csv,reference_cost_usd2024_kg,2024 USD per kg H2,Minimum complete delivery cost at the stated reference transport scale.
+data/figures/figure_4/allocated_cost_cdf.csv,reference_winner_supply_id,identifier,Identifier of the supply project giving the minimum reference delivery cost.
+data/figures/figure_4/allocated_cost_cdf.csv,threshold_usd2024_kg,2024 USD per kg H2,Common cost threshold derived from the demand-weighted reference-cost distribution.
+data/figures/figure_4/allocated_cost_cdf.csv,reachable_supply_count,count,Number of candidate supply projects within the common cost threshold for the facility.
+data/figures/figure_4/allocated_cost_cdf.csv,potential_deliverable_supply_kg_y,kg H2 yr-1,"Sum of candidate project capacities adjusted for route losses, considered separately for this facility."
+data/figures/figure_4/allocated_cost_cdf.csv,potential_supply_to_demand_ratio,dimensionless,Per-facility potential net supply divided by annual facility demand.
+data/figures/figure_4/allocated_cost_cdf.csv,served,boolean,Whether allocated net delivery exceeds the numerical zero criterion.
+data/figures/figure_4/allocated_cost_cdf.csv,service_ratio,dimensionless,Allocated annual net delivery divided by annual demand for the facility or group.
+data/figures/figure_4/allocated_cost_cdf.csv,service_pct,%,"Allocated annual net delivery divided by annual demand for the facility or group, multiplied by 100."
+data/figures/figure_4/allocated_cost_cdf.csv,net_kt_y,kt H2 yr-1,Annual net hydrogen delivered after route losses.
+data/figures/figure_4/allocated_cost_cdf.csv,threshold_connected,boolean,Whether the facility has at least one source within the stated common cost threshold.
+data/figures/figure_4/allocated_cost_cdf.csv,potential_ratio_ge1,boolean,Whether per-facility potential supply is at least as large as facility demand.
+data/figures/figure_4/allocated_cost_cdf.csv,below10_actual_cost,boolean,Whether the facility is supplied at an allocated delivery cost below 10 USD kg-1.
+data/figures/figure_4/allocated_cost_cdf.csv,actual_supply_count,count,Number of sources with positive allocated delivery to the facility.
+data/figures/figure_4/allocated_cost_cdf.csv,actual_supply_country_count,count,Number of source countries with positive allocated delivery to the facility.
+data/figures/figure_4/allocated_cost_cdf.csv,net_from_threshold_candidates_kg_y,kg H2 yr-1,Allocated net delivery from source-facility pairs also contained in the common-threshold candidate set.
+data/figures/figure_4/allocated_cost_cdf.csv,cumulative_facility_pct,%,"Cumulative supplied-facility count in ascending allocated cost, divided by all supplied facilities, multiplied by 100."
+data/figures/figure_4/allocated_cost_cdf.csv,cumulative_net_delivery_pct,%,"Cumulative net delivery divided by total net delivery in the stated case, multiplied by 100."
+data/figures/figure_4/low_cost_countries.csv,iso3,ISO 3166-1 alpha-3,Three-letter country code for the facility or supply project identified in this row.
+data/figures/figure_4/low_cost_countries.csv,facilities,count,Number of facilities in the stated population or group.
+data/figures/figure_4/low_cost_countries.csv,net_kg_y,kg H2 yr-1,Annual net delivery to supplied facilities below 10 USD kg-1 in the stated group.
+data/figures/figure_4/low_cost_countries.csv,facility_share_pct,%,"Number of facilities in the group divided by all supplied facilities below 10 USD kg-1, multiplied by 100."
+data/figures/figure_4/low_cost_countries.csv,net_delivery_share_pct,%,"Net delivery to the group divided by net delivery to all facilities below 10 USD kg-1, multiplied by 100."
+data/figures/figure_4/low_cost_sectors.csv,sector,category,Industrial sector.
+data/figures/figure_4/low_cost_sectors.csv,facilities,count,Number of facilities in the stated population or group.
+data/figures/figure_4/low_cost_sectors.csv,net_kg_y,kg H2 yr-1,Annual net delivery to supplied facilities below 10 USD kg-1 in the stated group.
+data/figures/figure_4/low_cost_sectors.csv,facility_share_pct,%,"Number of facilities in the group divided by all supplied facilities below 10 USD kg-1, multiplied by 100."
+data/figures/figure_4/low_cost_sectors.csv,net_delivery_share_pct,%,"Net delivery to the group divided by net delivery to all facilities below 10 USD kg-1, multiplied by 100."
+data/figures/figure_4/potential_supply_and_service.csv,boundary,category,"Connection boundary, C0 for domestic connections or C1 for cross-border-enabled connections."
+data/figures/figure_4/potential_supply_and_service.csv,scenario,category,"Technology used to fill unspecified electrolysers, ALK or PEM; specified project technologies are retained."
+data/figures/figure_4/potential_supply_and_service.csv,actual_net_kg_y,kg H2 yr-1,Annual net hydrogen delivered after route losses.
+data/figures/figure_4/potential_supply_and_service.csv,annual_complete_usd2024,2024 USD yr-1,Annual production and complete transport-chain cost.
+data/figures/figure_4/potential_supply_and_service.csv,average_delivery_usd2024_kg,2024 USD per kg H2,Complete annual cost divided by allocated annual net delivery.
+data/figures/figure_4/potential_supply_and_service.csv,demand_cap_kg_y,kg H2 yr-1,Annual hydrogen demand of the facility used in the model.
+data/figures/figure_4/potential_supply_and_service.csv,demand_id,identifier,Stable identifier of an industrial demand facility.
+data/figures/figure_4/potential_supply_and_service.csv,service_status,category,"Allocation status, UNSERVED, PARTIAL or FULL."
+data/figures/figure_4/potential_supply_and_service.csv,unserved_kg_y,kg H2 yr-1,Annual facility demand minus allocated net hydrogen delivery.
+data/figures/figure_4/potential_supply_and_service.csv,selected_net_kg_y,kg H2 yr-1,Annual net delivery represented by the allocation approximation.
+data/figures/figure_4/potential_supply_and_service.csv,selected_average_usd2024_kg,2024 USD per kg H2,Average delivery cost represented by the allocation approximation.
+data/figures/figure_4/potential_supply_and_service.csv,annual_transport_usd2024_y,2024 USD yr-1,Annual complete transport-chain cost.
+data/figures/figure_4/potential_supply_and_service.csv,annual_production_usd2024_y,2024 USD yr-1,Annual production cost for hydrogen withdrawn at the source.
+data/figures/figure_4/potential_supply_and_service.csv,allocated_minus_selected_usd2024_kg,2024 USD per kg H2,Recomputed complete-chain cost per kilogram minus the allocation approximation.
+data/figures/figure_4/potential_supply_and_service.csv,allocated_minus_selected_relative,dimensionless,"Complete-chain minus approximate average delivery cost, divided by the approximate cost."
+data/figures/figure_4/potential_supply_and_service.csv,lon,degrees east,Longitude of the facility or project identified in this row.
+data/figures/figure_4/potential_supply_and_service.csv,lat,degrees north,Latitude of the facility or project identified in this row.
+data/figures/figure_4/potential_supply_and_service.csv,iso3,ISO 3166-1 alpha-3,Three-letter country code for the facility or supply project identified in this row.
+data/figures/figure_4/potential_supply_and_service.csv,facility_id,identifier,Facility identifier retained from the source inventory.
+data/figures/figure_4/potential_supply_and_service.csv,facility_name,text,Facility name retained from the processed inventory.
+data/figures/figure_4/potential_supply_and_service.csv,sector,category,Industrial sector.
+data/figures/figure_4/potential_supply_and_service.csv,process_type,category,Industrial process classification retained from the inventory.
+data/figures/figure_4/potential_supply_and_service.csv,model_demand_kg_y,kg H2 yr-1,Annual hydrogen demand of the facility used in the model.
+data/figures/figure_4/potential_supply_and_service.csv,reference_cost_usd2024_kg,2024 USD per kg H2,Minimum complete delivery cost at the stated reference transport scale.
+data/figures/figure_4/potential_supply_and_service.csv,reference_winner_supply_id,identifier,Identifier of the supply project giving the minimum reference delivery cost.
+data/figures/figure_4/potential_supply_and_service.csv,threshold_usd2024_kg,2024 USD per kg H2,Common cost threshold derived from the demand-weighted reference-cost distribution.
+data/figures/figure_4/potential_supply_and_service.csv,reachable_supply_count,count,Number of candidate supply projects within the common cost threshold for the facility.
+data/figures/figure_4/potential_supply_and_service.csv,potential_deliverable_supply_kg_y,kg H2 yr-1,"Sum of candidate project capacities adjusted for route losses, considered separately for this facility."
+data/figures/figure_4/potential_supply_and_service.csv,potential_supply_to_demand_ratio,dimensionless,Per-facility potential net supply divided by annual facility demand.
+data/figures/figure_4/potential_supply_and_service.csv,served,boolean,Whether allocated net delivery exceeds the numerical zero criterion.
+data/figures/figure_4/potential_supply_and_service.csv,service_ratio,dimensionless,Allocated annual net delivery divided by annual demand for the facility or group.
+data/figures/figure_4/potential_supply_and_service.csv,service_pct,%,"Allocated annual net delivery divided by annual demand for the facility or group, multiplied by 100."
+data/figures/figure_4/potential_supply_and_service.csv,net_kt_y,kt H2 yr-1,Annual net hydrogen delivered after route losses.
+data/figures/figure_4/potential_supply_and_service.csv,threshold_connected,boolean,Whether the facility has at least one source within the stated common cost threshold.
+data/figures/figure_4/potential_supply_and_service.csv,potential_ratio_ge1,boolean,Whether per-facility potential supply is at least as large as facility demand.
+data/figures/figure_4/potential_supply_and_service.csv,below10_actual_cost,boolean,Whether the facility is supplied at an allocated delivery cost below 10 USD kg-1.
+data/figures/figure_4/potential_supply_and_service.csv,actual_supply_count,count,Number of sources with positive allocated delivery to the facility.
+data/figures/figure_4/potential_supply_and_service.csv,actual_supply_country_count,count,Number of source countries with positive allocated delivery to the facility.
+data/figures/figure_4/potential_supply_and_service.csv,net_from_threshold_candidates_kg_y,kg H2 yr-1,Allocated net delivery from source-facility pairs also contained in the common-threshold candidate set.
+data/figures/figure_4/reference_cost_and_service.csv,boundary,category,"Connection boundary, C0 for domestic connections or C1 for cross-border-enabled connections."
+data/figures/figure_4/reference_cost_and_service.csv,scenario,category,"Technology used to fill unspecified electrolysers, ALK or PEM; specified project technologies are retained."
+data/figures/figure_4/reference_cost_and_service.csv,actual_net_kg_y,kg H2 yr-1,Annual net hydrogen delivered after route losses.
+data/figures/figure_4/reference_cost_and_service.csv,annual_complete_usd2024,2024 USD yr-1,Annual production and complete transport-chain cost.
+data/figures/figure_4/reference_cost_and_service.csv,average_delivery_usd2024_kg,2024 USD per kg H2,Complete annual cost divided by allocated annual net delivery.
+data/figures/figure_4/reference_cost_and_service.csv,demand_cap_kg_y,kg H2 yr-1,Annual hydrogen demand of the facility used in the model.
+data/figures/figure_4/reference_cost_and_service.csv,demand_id,identifier,Stable identifier of an industrial demand facility.
+data/figures/figure_4/reference_cost_and_service.csv,service_status,category,"Allocation status, UNSERVED, PARTIAL or FULL."
+data/figures/figure_4/reference_cost_and_service.csv,unserved_kg_y,kg H2 yr-1,Annual facility demand minus allocated net hydrogen delivery.
+data/figures/figure_4/reference_cost_and_service.csv,selected_net_kg_y,kg H2 yr-1,Annual net delivery represented by the allocation approximation.
+data/figures/figure_4/reference_cost_and_service.csv,selected_average_usd2024_kg,2024 USD per kg H2,Average delivery cost represented by the allocation approximation.
+data/figures/figure_4/reference_cost_and_service.csv,annual_transport_usd2024_y,2024 USD yr-1,Annual complete transport-chain cost.
+data/figures/figure_4/reference_cost_and_service.csv,annual_production_usd2024_y,2024 USD yr-1,Annual production cost for hydrogen withdrawn at the source.
+data/figures/figure_4/reference_cost_and_service.csv,allocated_minus_selected_usd2024_kg,2024 USD per kg H2,Recomputed complete-chain cost per kilogram minus the allocation approximation.
+data/figures/figure_4/reference_cost_and_service.csv,allocated_minus_selected_relative,dimensionless,"Complete-chain minus approximate average delivery cost, divided by the approximate cost."
+data/figures/figure_4/reference_cost_and_service.csv,lon,degrees east,Longitude of the facility or project identified in this row.
+data/figures/figure_4/reference_cost_and_service.csv,lat,degrees north,Latitude of the facility or project identified in this row.
+data/figures/figure_4/reference_cost_and_service.csv,iso3,ISO 3166-1 alpha-3,Three-letter country code for the facility or supply project identified in this row.
+data/figures/figure_4/reference_cost_and_service.csv,facility_id,identifier,Facility identifier retained from the source inventory.
+data/figures/figure_4/reference_cost_and_service.csv,facility_name,text,Facility name retained from the processed inventory.
+data/figures/figure_4/reference_cost_and_service.csv,sector,category,Industrial sector.
+data/figures/figure_4/reference_cost_and_service.csv,process_type,category,Industrial process classification retained from the inventory.
+data/figures/figure_4/reference_cost_and_service.csv,model_demand_kg_y,kg H2 yr-1,Annual hydrogen demand of the facility used in the model.
+data/figures/figure_4/reference_cost_and_service.csv,reference_cost_usd2024_kg,2024 USD per kg H2,Minimum complete delivery cost at the stated reference transport scale.
+data/figures/figure_4/reference_cost_and_service.csv,reference_winner_supply_id,identifier,Identifier of the supply project giving the minimum reference delivery cost.
+data/figures/figure_4/reference_cost_and_service.csv,threshold_usd2024_kg,2024 USD per kg H2,Common cost threshold derived from the demand-weighted reference-cost distribution.
+data/figures/figure_4/reference_cost_and_service.csv,reachable_supply_count,count,Number of candidate supply projects within the common cost threshold for the facility.
+data/figures/figure_4/reference_cost_and_service.csv,potential_deliverable_supply_kg_y,kg H2 yr-1,"Sum of candidate project capacities adjusted for route losses, considered separately for this facility."
+data/figures/figure_4/reference_cost_and_service.csv,potential_supply_to_demand_ratio,dimensionless,Per-facility potential net supply divided by annual facility demand.
+data/figures/figure_4/reference_cost_and_service.csv,served,boolean,Whether allocated net delivery exceeds the numerical zero criterion.
+data/figures/figure_4/reference_cost_and_service.csv,service_ratio,dimensionless,Allocated annual net delivery divided by annual demand for the facility or group.
+data/figures/figure_4/reference_cost_and_service.csv,service_pct,%,"Allocated annual net delivery divided by annual demand for the facility or group, multiplied by 100."
+data/figures/figure_4/reference_cost_and_service.csv,net_kt_y,kt H2 yr-1,Annual net hydrogen delivered after route losses.
+data/figures/figure_4/reference_cost_and_service.csv,threshold_connected,boolean,Whether the facility has at least one source within the stated common cost threshold.
+data/figures/figure_4/reference_cost_and_service.csv,potential_ratio_ge1,boolean,Whether per-facility potential supply is at least as large as facility demand.
+data/figures/figure_4/reference_cost_and_service.csv,below10_actual_cost,boolean,Whether the facility is supplied at an allocated delivery cost below 10 USD kg-1.
+data/figures/figure_4/reference_cost_and_service.csv,actual_supply_count,count,Number of sources with positive allocated delivery to the facility.
+data/figures/figure_4/reference_cost_and_service.csv,actual_supply_country_count,count,Number of source countries with positive allocated delivery to the facility.
+data/figures/figure_4/reference_cost_and_service.csv,net_from_threshold_candidates_kg_y,kg H2 yr-1,Allocated net delivery from source-facility pairs also contained in the common-threshold candidate set.
+data/figures/figure_5/allocation_boundary_comparison.csv,demand_id,identifier,Stable identifier of an industrial demand facility.
+data/figures/figure_5/allocation_boundary_comparison.csv,facility_id,identifier,Facility identifier retained from the source inventory.
+data/figures/figure_5/allocation_boundary_comparison.csv,facility_name,text,Facility name retained from the processed inventory.
+data/figures/figure_5/allocation_boundary_comparison.csv,country_iso3,ISO 3166-1 alpha-3,Three-letter country code for the facility or supply project identified in this row.
+data/figures/figure_5/allocation_boundary_comparison.csv,sector,category,Industrial sector.
+data/figures/figure_5/allocation_boundary_comparison.csv,process_type,category,Industrial process classification retained from the inventory.
+data/figures/figure_5/allocation_boundary_comparison.csv,lon,degrees east,Longitude of the facility or project identified in this row.
+data/figures/figure_5/allocation_boundary_comparison.csv,lat,degrees north,Latitude of the facility or project identified in this row.
+data/figures/figure_5/allocation_boundary_comparison.csv,model_demand_kg_y,kg H2 yr-1,Annual hydrogen demand of the facility used in the model.
+data/figures/figure_5/allocation_boundary_comparison.csv,exact_coordinate_member_n,count,Number of facility inventory members located at exactly the same coordinates.
+data/figures/figure_5/allocation_boundary_comparison.csv,actual_net_kg_y_C0,kg yr-1,Allocated annual hydrogen delivery after route losses. Case: domestic.
+data/figures/figure_5/allocation_boundary_comparison.csv,average_delivery_usd2024_kg_C0,2024 USD kg-1,Complete annual cost divided by allocated net delivery. Case: domestic.
+data/figures/figure_5/allocation_boundary_comparison.csv,service_pct_C0,%,"Allocated annual net delivery divided by annual facility demand, multiplied by 100. Case: domestic."
+data/figures/figure_5/allocation_boundary_comparison.csv,service_status_C0,category,"Allocation status, UNSERVED, PARTIAL or FULL. Case domestic connections."
+data/figures/figure_5/allocation_boundary_comparison.csv,served_C0,boolean,Whether allocated net delivery exceeds the numerical zero criterion. Case domestic connections.
+data/figures/figure_5/allocation_boundary_comparison.csv,low10_C0,boolean,Whether the facility is supplied at an allocated delivery cost below 10 USD kg-1. Case domestic connections.
+data/figures/figure_5/allocation_boundary_comparison.csv,actual_net_kg_y_C1,kg yr-1,Allocated annual hydrogen delivery after route losses. Case: cross-border-enabled.
+data/figures/figure_5/allocation_boundary_comparison.csv,average_delivery_usd2024_kg_C1,2024 USD kg-1,Complete annual cost divided by allocated net delivery. Case: cross-border-enabled.
+data/figures/figure_5/allocation_boundary_comparison.csv,service_pct_C1,%,"Allocated annual net delivery divided by annual facility demand, multiplied by 100. Case: cross-border-enabled."
+data/figures/figure_5/allocation_boundary_comparison.csv,service_status_C1,category,"Allocation status, UNSERVED, PARTIAL or FULL. Case cross-border-enabled connections."
+data/figures/figure_5/allocation_boundary_comparison.csv,served_C1,boolean,Whether allocated net delivery exceeds the numerical zero criterion. Case cross-border-enabled connections.
+data/figures/figure_5/allocation_boundary_comparison.csv,low10_C1,boolean,Whether the facility is supplied at an allocated delivery cost below 10 USD kg-1. Case cross-border-enabled connections.
+data/figures/figure_5/allocation_boundary_comparison.csv,scenario,category,"Technology used to fill unspecified electrolysers, ALK or PEM; specified project technologies are retained."
+data/figures/figure_5/allocation_boundary_comparison.csv,transition,category,Facility allocation-status transition from domestic to cross-border-enabled connections.
+data/figures/figure_5/allocation_boundary_comparison.csv,delta_net_kg_y,kg H2 yr-1,Cross-border-enabled net delivery minus domestic net delivery for the same facility.
+data/figures/figure_5/allocation_boundary_comparison.csv,delta_service_pp,percentage points,Cross-border-enabled demand-service percentage minus the domestic percentage.
+data/figures/figure_5/allocation_boundary_comparison.csv,delta_cost_usd2024_kg,2024 USD per kg H2,Cross-border-enabled allocated delivery cost minus the domestic cost for a facility supplied in both cases.
+data/figures/figure_5/paired_reference_costs.csv,demand_id,identifier,Stable identifier of an industrial demand facility.
+data/figures/figure_5/paired_reference_costs.csv,facility_id,identifier,Facility identifier retained from the source inventory.
+data/figures/figure_5/paired_reference_costs.csv,facility_name,text,Facility name retained from the processed inventory.
+data/figures/figure_5/paired_reference_costs.csv,country_iso3,ISO 3166-1 alpha-3,Three-letter country code for the facility or supply project identified in this row.
+data/figures/figure_5/paired_reference_costs.csv,sector,category,Industrial sector.
+data/figures/figure_5/paired_reference_costs.csv,process_type,category,Industrial process classification retained from the inventory.
+data/figures/figure_5/paired_reference_costs.csv,lon,degrees east,Longitude of the facility or project identified in this row.
+data/figures/figure_5/paired_reference_costs.csv,lat,degrees north,Latitude of the facility or project identified in this row.
+data/figures/figure_5/paired_reference_costs.csv,model_demand_kg_y,kg H2 yr-1,Annual hydrogen demand of the facility used in the model.
+data/figures/figure_5/paired_reference_costs.csv,exact_coordinate_member_n,count,Number of facility inventory members located at exactly the same coordinates.
+data/figures/figure_5/paired_reference_costs.csv,cost_C0,2024 USD per kg H2,Minimum reference delivery cost under domestic connections.
+data/figures/figure_5/paired_reference_costs.csv,winner_supply_id_C0,identifier,Identifier of the supply project giving the minimum reference delivery cost. Case domestic connections.
+data/figures/figure_5/paired_reference_costs.csv,cost_C1,2024 USD per kg H2,Minimum reference delivery cost under cross-border-enabled connections.
+data/figures/figure_5/paired_reference_costs.csv,winner_supply_id_C1,identifier,Identifier of the supply project giving the minimum reference delivery cost. Case cross-border-enabled connections.
+data/figures/figure_5/paired_reference_costs.csv,scenario,category,"Technology used to fill unspecified electrolysers, ALK or PEM; specified project technologies are retained."
+data/figures/figure_5/paired_reference_costs.csv,q_ref_kt_y,kt H2 yr-1,Annual net delivery used as the reference transport scale.
+data/figures/figure_5/paired_reference_costs.csv,cost_reduction_usd2024_kg,2024 USD per kg H2,Domestic minus cross-border-enabled reference cost for a facility with finite costs in both cases.
+data/figures/figure_5/paired_reference_costs.csv,cost_reduction_pct,%,"Domestic minus cross-border-enabled reference cost divided by domestic cost, multiplied by 100."
+data/figures/figure_5/paired_reference_costs.csv,boundary_change,category,Classification of paired domestic and cross-border reference-cost access and cost changes.
+data/figures/figure_5/reference_cost_boundary_comparison.csv,demand_id,identifier,Stable identifier of an industrial demand facility.
+data/figures/figure_5/reference_cost_boundary_comparison.csv,facility_id,identifier,Facility identifier retained from the source inventory.
+data/figures/figure_5/reference_cost_boundary_comparison.csv,facility_name,text,Facility name retained from the processed inventory.
+data/figures/figure_5/reference_cost_boundary_comparison.csv,country_iso3,ISO 3166-1 alpha-3,Three-letter country code for the facility or supply project identified in this row.
+data/figures/figure_5/reference_cost_boundary_comparison.csv,sector,category,Industrial sector.
+data/figures/figure_5/reference_cost_boundary_comparison.csv,process_type,category,Industrial process classification retained from the inventory.
+data/figures/figure_5/reference_cost_boundary_comparison.csv,lon,degrees east,Longitude of the facility or project identified in this row.
+data/figures/figure_5/reference_cost_boundary_comparison.csv,lat,degrees north,Latitude of the facility or project identified in this row.
+data/figures/figure_5/reference_cost_boundary_comparison.csv,model_demand_kg_y,kg H2 yr-1,Annual hydrogen demand of the facility used in the model.
+data/figures/figure_5/reference_cost_boundary_comparison.csv,exact_coordinate_member_n,count,Number of facility inventory members located at exactly the same coordinates.
+data/figures/figure_5/reference_cost_boundary_comparison.csv,cost_C0,2024 USD per kg H2,Minimum reference delivery cost under domestic connections.
+data/figures/figure_5/reference_cost_boundary_comparison.csv,winner_supply_id_C0,identifier,Identifier of the supply project giving the minimum reference delivery cost. Case domestic connections.
+data/figures/figure_5/reference_cost_boundary_comparison.csv,cost_C1,2024 USD per kg H2,Minimum reference delivery cost under cross-border-enabled connections.
+data/figures/figure_5/reference_cost_boundary_comparison.csv,winner_supply_id_C1,identifier,Identifier of the supply project giving the minimum reference delivery cost. Case cross-border-enabled connections.
+data/figures/figure_5/reference_cost_boundary_comparison.csv,scenario,category,"Technology used to fill unspecified electrolysers, ALK or PEM; specified project technologies are retained."
+data/figures/figure_5/reference_cost_boundary_comparison.csv,q_ref_kt_y,kt H2 yr-1,Annual net delivery used as the reference transport scale.
+data/figures/figure_5/reference_cost_boundary_comparison.csv,cost_reduction_usd2024_kg,2024 USD per kg H2,Domestic minus cross-border-enabled reference cost for a facility with finite costs in both cases.
+data/figures/figure_5/reference_cost_boundary_comparison.csv,cost_reduction_pct,%,"Domestic minus cross-border-enabled reference cost divided by domestic cost, multiplied by 100."
+data/figures/figure_5/reference_cost_boundary_comparison.csv,boundary_change,category,Classification of paired domestic and cross-border reference-cost access and cost changes.
+data/figures/figure_5/scale_country_composition.csv,cohort_order,index,Ordered position or change in position in the stated grouping or ranking.
+data/figures/figure_5/scale_country_composition.csv,membership_pattern,binary string,"Membership at 10, 30 and 100 kt yr-1 in that order."
+data/figures/figure_5/scale_country_composition.csv,cohort_label,category,"Transport-scale cohort identified from membership at 10, 30 and 100 kt yr-1."
+data/figures/figure_5/scale_country_composition.csv,cohort_count,count,Number of facilities in the mutually exclusive transport-scale cohort.
+data/figures/figure_5/scale_country_composition.csv,country_order,index,Ordered position or change in position in the stated grouping or ranking.
+data/figures/figure_5/scale_country_composition.csv,country,category,"Country name, country code or explicitly labelled country grouping."
+data/figures/figure_5/scale_country_composition.csv,country_count,count,Number of facilities from the displayed country group in this cohort.
+data/figures/figure_5/scale_country_composition.csv,full_country_count,count,"Total number of facilities in the country or grouped countries, before restricting to a cohort."
+data/figures/figure_5/scale_country_composition.csv,within_cohort_fraction,dimensionless,Country-group facility count divided by all facilities in the cohort.
+data/figures/figure_5/scale_country_composition.csv,width_fraction,dimensionless,"Cohort facility count divided by all 1,148 facilities."
+data/figures/figure_5/scale_country_composition.csv,x_left,relative panel coordinate,Boundary of the country-cohort cell in normalized panel coordinates.
+data/figures/figure_5/scale_country_composition.csv,x_right,relative panel coordinate,Boundary of the country-cohort cell in normalized panel coordinates.
+data/figures/figure_5/scale_country_composition.csv,y_bottom,relative panel coordinate,Boundary of the country-cohort cell in normalized panel coordinates.
+data/figures/figure_5/scale_country_composition.csv,y_top,relative panel coordinate,Boundary of the country-cohort cell in normalized panel coordinates.
+data/figures/figure_5/scale_country_composition.csv,area_fraction,dimensionless,"Country-cohort facility count divided by all 1,148 facilities."
+data/figures/figure_5/scale_coverage.csv,scenario,category,"Technology used to fill unspecified electrolysers, ALK or PEM; specified project technologies are retained."
+data/figures/figure_5/scale_coverage.csv,boundary,category,"Connection boundary, C0 for domestic connections or C1 for cross-border-enabled connections."
+data/figures/figure_5/scale_coverage.csv,q_ref_kt_y,kt H2 yr-1,Annual net delivery used as the reference transport scale.
+data/figures/figure_5/scale_coverage.csv,threshold_label,category,"Common cost-threshold label, p10, p25, p50, p75, p90 or p95."
+data/figures/figure_5/scale_coverage.csv,threshold_usd2024_kg,2024 USD per kg H2,Common cost threshold derived from the demand-weighted reference-cost distribution.
+data/figures/figure_5/scale_coverage.csv,facility_n,count,Number of facilities in the stated population or group.
+data/figures/figure_5/scale_coverage.csv,connected_n,count,Number of facilities with at least one candidate source within the common cost threshold.
+data/figures/figure_5/scale_coverage.csv,connected_facility_pct,%,"Connected facilities divided by all facilities in the stated population, multiplied by 100."
+data/figures/figure_5/scale_coverage.csv,connected_demand_kg_y,kg H2 yr-1,Sum of annual demands of the facilities linked by candidate connections in this row or group.
+data/figures/figure_5/scale_coverage.csv,total_demand_kg_y,kg H2 yr-1,Sum of annual hydrogen demand across all facilities in the stated group.
+data/figures/figure_5/scale_coverage.csv,demand_weighted_coverage_pct,%,"Demand of connected facilities divided by total demand of the stated population, multiplied by 100."
+data/figures/figure_5/scale_coverage.csv,potential_ratio_ge1_n,count,Number of facilities whose potential net supply is at least their annual demand.
+data/figures/figure_5/service_comparison.csv,row_index,index,Ordered position or change in position in the stated grouping or ranking.
+data/figures/figure_5/service_comparison.csv,demand_id,identifier,Stable identifier of an industrial demand facility.
+data/figures/figure_5/service_comparison.csv,facility_id,identifier,Facility identifier retained from the source inventory.
+data/figures/figure_5/service_comparison.csv,facility_name,text,Facility name retained from the processed inventory.
+data/figures/figure_5/service_comparison.csv,country_iso3,ISO 3166-1 alpha-3,Three-letter country code for the facility or supply project identified in this row.
+data/figures/figure_5/service_comparison.csv,sector,category,Industrial sector.
+data/figures/figure_5/service_comparison.csv,process_type,category,Industrial process classification retained from the inventory.
+data/figures/figure_5/service_comparison.csv,lon,degrees east,Longitude of the facility or project identified in this row.
+data/figures/figure_5/service_comparison.csv,lat,degrees north,Latitude of the facility or project identified in this row.
+data/figures/figure_5/service_comparison.csv,model_demand_kg_y,kg H2 yr-1,Annual hydrogen demand of the facility used in the model.
+data/figures/figure_5/service_comparison.csv,exact_coordinate_member_n,count,Number of facility inventory members located at exactly the same coordinates.
+data/figures/figure_5/service_comparison.csv,actual_net_kg_y_C0,kg yr-1,Allocated annual hydrogen delivery after route losses. Case: domestic.
+data/figures/figure_5/service_comparison.csv,average_delivery_usd2024_kg_C0,2024 USD kg-1,Complete annual cost divided by allocated net delivery. Case: domestic.
+data/figures/figure_5/service_comparison.csv,service_pct_C0,%,"Allocated annual net delivery divided by annual facility demand, multiplied by 100. Case: domestic."
+data/figures/figure_5/service_comparison.csv,service_status_C0,category,"Allocation status, UNSERVED, PARTIAL or FULL. Case domestic connections."
+data/figures/figure_5/service_comparison.csv,served_C0,boolean,Whether allocated net delivery exceeds the numerical zero criterion. Case domestic connections.
+data/figures/figure_5/service_comparison.csv,low10_C0,boolean,Whether the facility is supplied at an allocated delivery cost below 10 USD kg-1. Case domestic connections.
+data/figures/figure_5/service_comparison.csv,actual_net_kg_y_C1,kg yr-1,Allocated annual hydrogen delivery after route losses. Case: cross-border-enabled.
+data/figures/figure_5/service_comparison.csv,average_delivery_usd2024_kg_C1,2024 USD kg-1,Complete annual cost divided by allocated net delivery. Case: cross-border-enabled.
+data/figures/figure_5/service_comparison.csv,service_pct_C1,%,"Allocated annual net delivery divided by annual facility demand, multiplied by 100. Case: cross-border-enabled."
+data/figures/figure_5/service_comparison.csv,service_status_C1,category,"Allocation status, UNSERVED, PARTIAL or FULL. Case cross-border-enabled connections."
+data/figures/figure_5/service_comparison.csv,served_C1,boolean,Whether allocated net delivery exceeds the numerical zero criterion. Case cross-border-enabled connections.
+data/figures/figure_5/service_comparison.csv,low10_C1,boolean,Whether the facility is supplied at an allocated delivery cost below 10 USD kg-1. Case cross-border-enabled connections.
+data/figures/figure_5/service_comparison.csv,scenario,category,"Technology used to fill unspecified electrolysers, ALK or PEM; specified project technologies are retained."
+data/figures/figure_5/service_comparison.csv,transition,category,Facility allocation-status transition from domestic to cross-border-enabled connections.
+data/figures/figure_5/service_comparison.csv,delta_net_kg_y,kg H2 yr-1,Cross-border-enabled net delivery minus domestic net delivery for the same facility.
+data/figures/figure_5/service_comparison.csv,delta_service_pp,percentage points,Cross-border-enabled demand-service percentage minus the domestic percentage.
+data/figures/figure_5/service_comparison.csv,delta_cost_usd2024_kg,2024 USD per kg H2,Cross-border-enabled allocated delivery cost minus the domestic cost for a facility supplied in both cases.
+data/figures/figure_5/service_comparison.csv,zero_C0,boolean,Whether the facility has no positive allocated net delivery under the numerical zero criterion. Case domestic connections.
+data/figures/figure_5/service_comparison.csv,zero_C1,boolean,Whether the facility has no positive allocated net delivery under the numerical zero criterion. Case cross-border-enabled connections.
+data/figures/figure_5/service_comparison.csv,net_change_tolerance_kg_y,kg H2 yr-1,Numerical tolerance used to classify paired net-delivery changes.
+data/figures/figure_5/service_comparison.csv,unchanged_net,boolean,Whether the paired net-delivery difference lies within the numerical tolerance.
+data/figures/figure_5/service_comparison.csv,plot_group,category,Group used to display paired facility-service outcomes.
+data/figures/figure_5/service_comparison.csv,sort_service_pct,%,Service percentage used to order facilities within the displayed comparison.
+data/figures/figure_5/service_comparison.csv,service_group,category,Group used to display paired facility-service outcomes.
+data/figures/figure_5/service_comparison.csv,group_number,index,Ordered position or change in position in the stated grouping or ranking.
+data/figures/figure_5/service_comparison.csv,within_group_rank,index,Ordered position or change in position in the stated grouping or ranking.
+data/figures/figure_5/service_palette.csv,r,0-1,Red channel of the display palette.
+data/figures/figure_5/service_palette.csv,g,0-1,Green channel of the display palette.
+data/figures/figure_5/service_palette.csv,b,0-1,Blue channel of the display palette.
+data/figures/figure_5/transport_scale_cohorts.csv,demand_id,identifier,Stable identifier of an industrial demand facility.
+data/figures/figure_5/transport_scale_cohorts.csv,facility_id,identifier,Facility identifier retained from the source inventory.
+data/figures/figure_5/transport_scale_cohorts.csv,facility_name,text,Facility name retained from the processed inventory.
+data/figures/figure_5/transport_scale_cohorts.csv,country_iso3,ISO 3166-1 alpha-3,Three-letter country code for the facility or supply project identified in this row.
+data/figures/figure_5/transport_scale_cohorts.csv,sector,category,Industrial sector.
+data/figures/figure_5/transport_scale_cohorts.csv,process_type,category,Industrial process classification retained from the inventory.
+data/figures/figure_5/transport_scale_cohorts.csv,lon,degrees east,Longitude of the facility or project identified in this row.
+data/figures/figure_5/transport_scale_cohorts.csv,lat,degrees north,Latitude of the facility or project identified in this row.
+data/figures/figure_5/transport_scale_cohorts.csv,model_demand_kg_y,kg H2 yr-1,Annual hydrogen demand of the facility used in the model.
+data/figures/figure_5/transport_scale_cohorts.csv,exact_coordinate_member_n,count,Number of facility inventory members located at exactly the same coordinates.
+data/figures/figure_5/transport_scale_cohorts.csv,candidate_n_10,count,Number of candidate sources within the common cost threshold at 10 kt yr-1 reference scale.
+data/figures/figure_5/transport_scale_cohorts.csv,potential_ratio_10,dimensionless,Potential net supply divided by facility demand at 10 kt yr-1 reference scale.
+data/figures/figure_5/transport_scale_cohorts.csv,connected_10,boolean,Whether the facility has at least one threshold-eligible source at 10 kt yr-1 reference scale.
+data/figures/figure_5/transport_scale_cohorts.csv,candidate_n_30,count,Number of candidate sources within the common cost threshold at 30 kt yr-1 reference scale.
+data/figures/figure_5/transport_scale_cohorts.csv,potential_ratio_30,dimensionless,Potential net supply divided by facility demand at 30 kt yr-1 reference scale.
+data/figures/figure_5/transport_scale_cohorts.csv,connected_30,boolean,Whether the facility has at least one threshold-eligible source at 30 kt yr-1 reference scale.
+data/figures/figure_5/transport_scale_cohorts.csv,candidate_n_100,count,Number of candidate sources within the common cost threshold at 100 kt yr-1 reference scale.
+data/figures/figure_5/transport_scale_cohorts.csv,potential_ratio_100,dimensionless,Potential net supply divided by facility demand at 100 kt yr-1 reference scale.
+data/figures/figure_5/transport_scale_cohorts.csv,connected_100,boolean,Whether the facility has at least one threshold-eligible source at 100 kt yr-1 reference scale.
+data/figures/figure_5/transport_scale_cohorts.csv,scenario,category,"Technology used to fill unspecified electrolysers, ALK or PEM; specified project technologies are retained."
+data/figures/figure_5/transport_scale_cohorts.csv,boundary,category,"Connection boundary, C0 for domestic connections or C1 for cross-border-enabled connections."
+data/figures/figure_5/transport_scale_cohorts.csv,membership_pattern,binary string,"Membership at 10, 30 and 100 kt yr-1 in that order."
+data/figures/figure_5/transport_scale_cohorts.csv,membership_class,category,"Transport-scale cohort identified from membership at 10, 30 and 100 kt yr-1."
+data/figures/supplementary_figure_1/allocation_changes.csv,sensitivity_id,category,"Recorded baseline, operating-hour or pipeline-assumption case; values label cases rather than numeric annual hours."
+data/figures/supplementary_figure_1/allocation_changes.csv,boundary,category,"Connection boundary, C0 for domestic connections or C1 for cross-border-enabled connections."
+data/figures/supplementary_figure_1/allocation_changes.csv,scenario,category,"Technology used to fill unspecified electrolysers, ALK or PEM; specified project technologies are retained."
+data/figures/supplementary_figure_1/allocation_changes.csv,net_kt_y_change,kt H2 yr-1,Comparison-case minus baseline value of annual net hydrogen delivered after route losses.
+data/figures/supplementary_figure_1/allocation_changes.csv,system_service_pct_change,percentage points,"Comparison-case minus baseline value of allocated annual net delivery divided by annual demand for the facility or group, multiplied by 100."
+data/figures/supplementary_figure_1/allocation_changes.csv,served_n_change,count,Comparison-case minus baseline value of number of facilities receiving positive net hydrogen delivery.
+data/figures/supplementary_figure_1/allocation_changes.csv,weighted_cost_usd2024_kg_change,2024 USD per kg H2,Comparison-case minus baseline value of mean allocated delivery cost weighted by allocated net hydrogen delivery.
+data/figures/supplementary_figure_1/allocation_changes.csv,top3_country_net_pct_change,percentage points,"Comparison-case minus baseline value of combined net delivery to the three largest receiving countries divided by global net delivery, multiplied by 100."
+data/figures/supplementary_figure_1/allocation_changes.csv,pipeline_main_mode_share_net_pct_change,percentage points,"Comparison-case minus baseline value of net delivery using pipeline as the main route mode divided by total net delivery, multiplied by 100."
+data/figures/supplementary_figure_1/allocation_changes.csv,net_relative_change_pct,%,"Comparison-minus-reference net delivery divided by reference net delivery, multiplied by 100."
+data/figures/supplementary_figure_1/allocation_changes.csv,weighted_cost_relative_change_pct,%,"Comparison-minus-reference delivery-weighted cost divided by reference cost, multiplied by 100."
+data/figures/supplementary_figure_1/cost_increase_ecdf.csv,boundary,category,"Connection boundary, C0 for domestic connections or C1 for cross-border-enabled connections."
+data/figures/supplementary_figure_1/cost_increase_ecdf.csv,scenario,category,"Technology used to fill unspecified electrolysers, ALK or PEM; specified project technologies are retained."
+data/figures/supplementary_figure_1/cost_increase_ecdf.csv,cost_increase_usd2024_kg,2024 USD per kg H2,Joint pipeline-stress reference cost minus baseline reference cost for the matched facility.
+data/figures/supplementary_figure_1/cost_increase_ecdf.csv,cumulative_facility_percent,%,"Cumulative common-finite facility count within the stated comparison divided by its common-finite population, multiplied by 100."
+data/figures/supplementary_figure_1/cost_rank_pairs.csv,demand_id,identifier,Stable identifier of an industrial demand facility.
+data/figures/supplementary_figure_1/cost_rank_pairs.csv,boundary,category,"Connection boundary, C0 for domestic connections or C1 for cross-border-enabled connections."
+data/figures/supplementary_figure_1/cost_rank_pairs.csv,scenario,category,"Technology used to fill unspecified electrolysers, ALK or PEM; specified project technologies are retained."
+data/figures/supplementary_figure_1/cost_rank_pairs.csv,baseline_percentile,percentile,Facility reference-cost percentile under baseline assumptions.
+data/figures/supplementary_figure_1/cost_rank_pairs.csv,stress_percentile,percentile,Facility reference-cost percentile under pipeline joint stress.
+data/figures/supplementary_figure_1/country_cumulative_shares.csv,boundary,category,"Connection boundary, C0 for domestic connections or C1 for cross-border-enabled connections."
+data/figures/supplementary_figure_1/country_cumulative_shares.csv,scenario,category,"Technology used to fill unspecified electrolysers, ALK or PEM; specified project technologies are retained."
+data/figures/supplementary_figure_1/country_cumulative_shares.csv,sensitivity_id,category,"Recorded baseline, operating-hour or pipeline-assumption case; values label cases rather than numeric annual hours."
+data/figures/supplementary_figure_1/country_cumulative_shares.csv,country_position,index,Ordered position or change in position in the stated grouping or ranking.
+data/figures/supplementary_figure_1/country_cumulative_shares.csv,iso3,ISO 3166-1 alpha-3,Three-letter country code for the facility or supply project identified in this row.
+data/figures/supplementary_figure_1/country_cumulative_shares.csv,cumulative_net_share_percent,%,"Cumulative net delivery divided by total net delivery in the stated case, multiplied by 100."
+data/figures/supplementary_figure_1/country_deliveries.csv,sensitivity_id,category,"Recorded baseline, operating-hour or pipeline-assumption case; values label cases rather than numeric annual hours."
+data/figures/supplementary_figure_1/country_deliveries.csv,boundary,category,"Connection boundary, C0 for domestic connections or C1 for cross-border-enabled connections."
+data/figures/supplementary_figure_1/country_deliveries.csv,scenario,category,"Technology used to fill unspecified electrolysers, ALK or PEM; specified project technologies are retained."
+data/figures/supplementary_figure_1/country_deliveries.csv,iso3,ISO 3166-1 alpha-3,Three-letter country code for the facility or supply project identified in this row.
+data/figures/supplementary_figure_1/country_deliveries.csv,net_rank,rank,Country rank in descending annual net hydrogen delivery.
+data/figures/supplementary_figure_1/country_deliveries.csv,net_kt_y,kt H2 yr-1,Annual net hydrogen delivered after route losses.
+data/figures/supplementary_figure_1/country_deliveries.csv,share_global_net_pct,%,"Net delivery to the group divided by the stated total net delivery, multiplied by 100."
+data/figures/supplementary_figure_1/country_deliveries.csv,facilities,count,Number of facilities in the stated population or group.
+data/figures/supplementary_figure_1/country_deliveries.csv,served_facilities,count,Number of facilities receiving positive net hydrogen delivery.
+data/figures/supplementary_figure_1/country_deliveries.csv,demand_kt_y,kt H2 yr-1,Sum of annual hydrogen demand across the stated facility population.
+data/figures/supplementary_figure_1/country_deliveries.csv,service_pct,%,"Country net delivery divided by annual country demand, multiplied by 100."
+data/figures/supplementary_figure_1/paired_reference_costs.csv,demand_id,identifier,Stable identifier of an industrial demand facility.
+data/figures/supplementary_figure_1/paired_reference_costs.csv,country_iso3_a,ISO 3166-1 alpha-3,Country code. Case: baseline.
+data/figures/supplementary_figure_1/paired_reference_costs.csv,sector_a,category,Industrial sector. Case: baseline.
+data/figures/supplementary_figure_1/paired_reference_costs.csv,model_demand_kg_y_a,kg yr-1,Annual hydrogen demand of the facility. Case: baseline.
+data/figures/supplementary_figure_1/paired_reference_costs.csv,reference_cost_usd2024_kg_a,2024 USD kg-1,Minimum reference delivered cost at the stated annual reference scale. Case: baseline.
+data/figures/supplementary_figure_1/paired_reference_costs.csv,reference_cost_usd2024_kg_b,2024 USD kg-1,Minimum reference delivered cost at the stated annual reference scale. Case: joint pipeline stress.
+data/figures/supplementary_figure_1/paired_reference_costs.csv,winner_mode_a,category,Transport mode of the selected delivery chain. Case baseline pipeline assumptions.
+data/figures/supplementary_figure_1/paired_reference_costs.csv,winner_mode_b,category,Transport mode of the selected delivery chain. Case joint pipeline stress.
+data/figures/supplementary_figure_1/paired_reference_costs.csv,reference_winner_supply_id_a,identifier,Identifier of the supply project giving the minimum reference delivery cost. Case baseline pipeline assumptions.
+data/figures/supplementary_figure_1/paired_reference_costs.csv,reference_winner_supply_id_b,identifier,Identifier of the supply project giving the minimum reference delivery cost. Case joint pipeline stress.
+data/figures/supplementary_figure_1/paired_reference_costs.csv,reference_comin_count_a,count,Number of transport candidates tied at the minimum reference cost. Case baseline pipeline assumptions.
+data/figures/supplementary_figure_1/paired_reference_costs.csv,reference_comin_count_b,count,Number of transport candidates tied at the minimum reference cost. Case joint pipeline stress.
+data/figures/supplementary_figure_1/paired_reference_costs.csv,cost_change,2024 USD per kg H2,Joint pipeline-stress reference cost minus baseline reference cost for the matched facility.
+data/figures/supplementary_figure_1/paired_reference_costs.csv,mode_changed,boolean,Whether the named attribute differs between the paired cases.
+data/figures/supplementary_figure_1/paired_reference_costs.csv,source_changed,boolean,Whether the named attribute differs between the paired cases.
+data/figures/supplementary_figure_1/paired_reference_costs.csv,scenario,category,"Technology used to fill unspecified electrolysers, ALK or PEM; specified project technologies are retained."
+data/figures/supplementary_figure_1/paired_reference_costs.csv,boundary,category,"Connection boundary, C0 for domestic connections or C1 for cross-border-enabled connections."
+data/figures/supplementary_figure_1/paired_reference_costs.csv,q_ref_kt_y,kt H2 yr-1,Annual net delivery used as the reference transport scale.
+data/figures/supplementary_figure_1/reference_cost_summary.csv,scenario,category,"Technology used to fill unspecified electrolysers, ALK or PEM; specified project technologies are retained."
+data/figures/supplementary_figure_1/reference_cost_summary.csv,boundary,category,"Connection boundary, C0 for domestic connections or C1 for cross-border-enabled connections."
+data/figures/supplementary_figure_1/reference_cost_summary.csv,q_ref_kt_y,kt H2 yr-1,Annual net delivery used as the reference transport scale.
+data/figures/supplementary_figure_1/reference_cost_summary.csv,matched_total_n,count,Number of facility identifiers matched across the compared cases.
+data/figures/supplementary_figure_1/reference_cost_summary.csv,common_finite_n,count,Number of matched facilities with finite reference costs in both cases.
+data/figures/supplementary_figure_1/reference_cost_summary.csv,became_finite_n,count,Number of facilities with a finite reference cost only in the comparison case.
+data/figures/supplementary_figure_1/reference_cost_summary.csv,became_nonfinite_n,count,Number of facilities with a finite reference cost only in the reference case.
+data/figures/supplementary_figure_1/reference_cost_summary.csv,cost_lower_n,count,Number of common-finite facilities with lower costs in the comparison case.
+data/figures/supplementary_figure_1/reference_cost_summary.csv,cost_equal_within_tolerance_n,count,Number of common-finite facilities whose cost change is within the numerical tolerance.
+data/figures/supplementary_figure_1/reference_cost_summary.csv,cost_higher_n,count,Number of common-finite facilities with higher costs in the comparison case.
+data/figures/supplementary_figure_1/reference_cost_summary.csv,mean_cost_change,2024 USD per kg H2,Unweighted mean of comparison-minus-reference costs across common-finite facilities.
+data/figures/supplementary_figure_1/reference_cost_summary.csv,median_cost_change,2024 USD per kg H2,Median of paired comparison-minus-reference costs across common-finite facilities.
+data/figures/supplementary_figure_1/reference_cost_summary.csv,p10_cost_change,2024 USD per kg H2,10th percentile of paired comparison-minus-reference costs across common-finite facilities.
+data/figures/supplementary_figure_1/reference_cost_summary.csv,p90_cost_change,2024 USD per kg H2,90th percentile of paired comparison-minus-reference costs across common-finite facilities.
+data/figures/supplementary_figure_1/reference_cost_summary.csv,demand_weighted_mean_cost_change,2024 USD per kg H2,Mean paired reference-cost change weighted by facility hydrogen demand.
+data/figures/supplementary_figure_1/reference_cost_summary.csv,median_relative_cost_change_pct,%,"Median of facility-level comparison-minus-reference costs divided by reference costs, multiplied by 100."
+data/figures/supplementary_figure_1/reference_cost_summary.csv,spearman_rho,dimensionless,"Spearman rank correlation of the paired variables, with equal facility weights."
+data/figures/supplementary_figure_1/reference_cost_summary.csv,mode_changed_n,count,Number of common-finite facilities whose minimum-cost transport mode changes.
+data/figures/supplementary_figure_1/reference_cost_summary.csv,source_changed_n,count,Number of common-finite facilities whose minimum-cost supply project changes.
+data/figures/supplementary_figure_1/reference_cost_summary.csv,mode_or_source_changed_n,count,Number of common-finite facilities whose selected mode or source changes.
+data/figures/supplementary_figure_1/reference_cost_summary.csv,tied_minimum_either_n,count,Number of common-finite facilities with tied cost minima in either compared case.
+data/figures/supplementary_figure_1/reference_cost_summary.csv,baseline_gate_n,count,"Number of facilities inside the common cost threshold under baseline or joint pipeline stress, respectively."
+data/figures/supplementary_figure_1/reference_cost_summary.csv,stress_gate_n,count,"Number of facilities inside the common cost threshold under baseline or joint pipeline stress, respectively."
+data/figures/supplementary_figure_1/reference_cost_summary.csv,baseline_gate_demand_pct,%,"Demand within the common cost threshold divided by global demand under the named case, multiplied by 100."
+data/figures/supplementary_figure_1/reference_cost_summary.csv,stress_gate_demand_pct,%,"Demand within the common cost threshold divided by global demand under the named case, multiplied by 100."
+data/figures/supplementary_figure_1/reference_cost_summary.csv,baseline_equal_weight_mean,2024 USD per kg H2,"Unweighted mean finite reference cost under baseline or joint pipeline stress, respectively."
+data/figures/supplementary_figure_1/reference_cost_summary.csv,stress_equal_weight_mean,2024 USD per kg H2,"Unweighted mean finite reference cost under baseline or joint pipeline stress, respectively."
+data/figures/supplementary_figure_1/reference_cost_summary.csv,baseline_demand_weighted_mean,2024 USD per kg H2,"Demand-weighted mean finite reference cost under baseline or joint pipeline stress, respectively."
+data/figures/supplementary_figure_1/reference_cost_summary.csv,stress_demand_weighted_mean,2024 USD per kg H2,"Demand-weighted mean finite reference cost under baseline or joint pipeline stress, respectively."
+data/figures/supplementary_figure_2/cost_supply_rank_correlation.csv,sensitivity_id,category,"Recorded baseline, operating-hour or pipeline-assumption case; values label cases rather than numeric annual hours."
+data/figures/supplementary_figure_2/cost_supply_rank_correlation.csv,technology,category,"Technology used to fill unspecified electrolysers, ALK or PEM; specified project technologies are retained."
+data/figures/supplementary_figure_2/cost_supply_rank_correlation.csv,boundary_case,category,"Connection boundary, C0 for domestic connections or C1 for cross-border-enabled connections."
+data/figures/supplementary_figure_2/cost_supply_rank_correlation.csv,connected_facilities,count,Number of facilities with at least one candidate source within the common cost threshold.
+data/figures/supplementary_figure_2/cost_supply_rank_correlation.csv,threshold_usd2024_kg,2024 USD per kg H2,Common cost threshold derived from the demand-weighted reference-cost distribution.
+data/figures/supplementary_figure_2/cost_supply_rank_correlation.csv,p50_cost_ratio_spearman,dimensionless,Spearman correlation of reference cost and potential-supply-to-demand ratio among common-threshold connected facilities.
+data/figures/supplementary_figure_2/country_net_delivery.csv,sensitivity_id,category,"Recorded baseline, operating-hour or pipeline-assumption case; values label cases rather than numeric annual hours."
+data/figures/supplementary_figure_2/country_net_delivery.csv,technology,category,"Technology used to fill unspecified electrolysers, ALK or PEM; specified project technologies are retained."
+data/figures/supplementary_figure_2/country_net_delivery.csv,boundary_case,category,"Connection boundary, C0 for domestic connections or C1 for cross-border-enabled connections."
+data/figures/supplementary_figure_2/country_net_delivery.csv,country_group,category,Displayed country or combined group of remaining countries.
+data/figures/supplementary_figure_2/country_net_delivery.csv,net_kg_y,kg H2 yr-1,Annual net hydrogen delivered after route losses.
+data/figures/supplementary_figure_2/country_net_delivery.csv,total_net_kg_y,kg H2 yr-1,Annual net hydrogen delivered after route losses.
+data/figures/supplementary_figure_2/country_net_delivery.csv,net_share_pct,%,"Net delivery to the group divided by the stated total net delivery, multiplied by 100."
+data/figures/supplementary_figure_2/low_cost_concentration.csv,sensitivity_id,category,"Recorded baseline, operating-hour or pipeline-assumption case; values label cases rather than numeric annual hours."
+data/figures/supplementary_figure_2/low_cost_concentration.csv,technology,category,"Technology used to fill unspecified electrolysers, ALK or PEM; specified project technologies are retained."
+data/figures/supplementary_figure_2/low_cost_concentration.csv,boundary_case,category,"Connection boundary, C0 for domestic connections or C1 for cross-border-enabled connections."
+data/figures/supplementary_figure_2/low_cost_concentration.csv,served_facilities,count,Number of facilities receiving positive net hydrogen delivery.
+data/figures/supplementary_figure_2/low_cost_concentration.csv,below10_facilities,count,Number of supplied facilities with allocated delivery costs below 10 USD kg-1.
+data/figures/supplementary_figure_2/low_cost_concentration.csv,total_net_kg_y,kg H2 yr-1,Annual net hydrogen delivered after route losses.
+data/figures/supplementary_figure_2/low_cost_concentration.csv,below10_net_kg_y,kg H2 yr-1,Annual net delivery to facilities with allocated delivery costs below 10 USD kg-1.
+data/figures/supplementary_figure_2/low_cost_concentration.csv,below10_facility_pct,%,"Supplied facilities below 10 USD kg-1 divided by all supplied facilities, multiplied by 100."
+data/figures/supplementary_figure_2/low_cost_concentration.csv,below10_net_pct,%,"Net delivery below 10 USD kg-1 divided by total net delivery, multiplied by 100."
+data/figures/supplementary_figure_2/reference_cost_ecdf.csv,demand_id,identifier,Stable identifier of an industrial demand facility.
+data/figures/supplementary_figure_2/reference_cost_ecdf.csv,reference_cost_usd2024_kg,2024 USD per kg H2,Minimum complete delivery cost at the stated reference transport scale.
+data/figures/supplementary_figure_2/reference_cost_ecdf.csv,technology,category,"Technology used to fill unspecified electrolysers, ALK or PEM; specified project technologies are retained."
+data/figures/supplementary_figure_2/reference_cost_ecdf.csv,boundary_case,category,"Connection boundary, C0 for domestic connections or C1 for cross-border-enabled connections."
+data/figures/supplementary_figure_2/reference_cost_ecdf.csv,hours_assumption,category,"Operating-hour assumption, baseline project-specific hours or uniform 3,750 h yr-1; these are scenario labels rather than numeric hours."
+data/figures/supplementary_figure_2/reference_cost_ecdf.csv,cumulative_facility_pct,%,"Cumulative finite-cost facility count divided by all finite-cost facilities in the stated case, multiplied by 100."
+data/figures/supplementary_figure_2/reference_cost_ecdf.csv,finite_facilities,count,Number of finite-cost facilities forming the empirical distribution denominator.

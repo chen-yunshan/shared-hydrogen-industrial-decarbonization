@@ -1,0 +1,17 @@
+{
+  "sources": {
+    "HCSAM": {
+      "name": "Hydrogen Carrier Scenario Analysis Model, 2024 beta",
+      "url": "https://hdsam.es.anl.gov/index.php?content=hcsam",
+      "locator": "NH3 - Decomposition Plant, A52/B52 and A59/B59",
+      "pressure_bar_absolute": 20
+    },
+    "JRC": {
+      "name": "Assessment of hydrogen delivery options, 2022",
+      "doi": "10.2760/869085",
+      "locator": "Sections 5.5.5.4 and 5.5.2.4",
+      "lohc_pressure_bar_absolute": 7,
+      "liquid_hydrogen_industrial_outlet_bar_absolute": 70
+    }
+  }
+}

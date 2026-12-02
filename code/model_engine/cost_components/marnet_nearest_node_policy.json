@@ -1,0 +1,13 @@
+{
+  "source_edges_sha256": "1902a03f74e1f766ddaa235a1d9d25fcd78f8ee8412e7d3b768ed7f35345c586",
+  "source_port_audit_sha256": "ecc835c1a7f63a2c518b3dd21eca5bf95096aed829eea53df0b194e942aaff24",
+  "distance": "GC(portO,nearest_nodeO) + exact_frozen_MARNET(nodeO,nodeD) + GC(nearest_nodeD,portD)",
+  "direction": "UNDIRECTED",
+  "coordinate_identity": "INHERITED_ROUND_6_DECIMAL_DEGREES_NODE_MERGE",
+  "parallel_edges": "MINIMUM_FROZEN_LENGTH_KM; STABLE_SOURCE_EDGE_ID_FOR_EQUAL_WEIGHT",
+  "water_side_eligibility": "RETAIN_CERTIFIED_FULL_SMALL_PLUS_PORT_DOMAIN; LINE_5KM_TEST_FOR_INLAND_QUALIFICATION_IS_NOT_ROUTING_ATTACHMENT",
+  "port_attachment": "FROZEN_SEA_ANCHOR_LON_LAT; VERIFY_NEAREST_EXISTING_NODE_AND_GC_CONNECTOR_BEFORE_ACCEPTANCE",
+  "connector_factor": 1.0,
+  "projection_virtual_nodes_in_routing_graph": false,
+  "comparison_tolerance_km": 0.0001
+}

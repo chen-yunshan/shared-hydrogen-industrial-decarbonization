@@ -1,0 +1,6 @@
+{
+  "maximum_source_input_kg_y": 44775000,
+  "source_capacity": "Sum of loss-adjusted route inputs",
+  "zero_flow": "Inactive equipment",
+  "route_capacity": "Minimum of facility demand and source supply divided by route input-to-output ratio"
+}

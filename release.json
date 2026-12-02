@@ -1,0 +1,15 @@
+{
+  "name": "shared-hydrogen-industrial-decarbonization",
+  "version": "1.0.0",
+  "title": "Industrial decarbonization opportunities compete for shared green hydrogen supply",
+  "authors": [
+    "Yunshan Chen",
+    "Haoran Zhang"
+  ],
+  "repository_url": "https://github.com/chen-yunshan/shared-hydrogen-industrial-decarbonization",
+  "archive_doi": "10.5281/zenodo.24757044",
+  "original_code_license": "MIT",
+  "generated_data_license": "CC-BY-4.0",
+  "copyright": "Copyright (c) 2026 Yunshan Chen and Haoran Zhang",
+  "license_scope": "Only rights held by the authors in their original code and generated results; third-party components retain their original terms."
+}
